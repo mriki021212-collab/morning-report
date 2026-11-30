@@ -1,8 +1,8 @@
 {
- "as_of": "2026-11-30 16:00",
- "generated_at_jst": "2026-11-30T16:00:02.931352+09:00",
+ "as_of": "2026-12-01 08:30",
+ "generated_at_jst": "2026-12-01T08:30:04.543303+09:00",
  "market_asof": "2026-11-30",
- "session": "afternoon",
+ "session": "morning",
  "holds": [
   {
    "code": "7974.T",
@@ -859,7 +859,7 @@
    "ma25": -22.2175,
    "vol": "71.0M",
    "candle": "大陽線",
-   "flag": null,
+   "flag": "自己株式 開示",
    "s": [
     5368.0,
     5598.0,
@@ -1690,7 +1690,8 @@
      70976300
     ]
    },
-   "asof": "2026-11-30"
+   "asof": "2026-11-30",
+   "hot": true
   }
  ],
  "watch": [
@@ -3386,85 +3387,85 @@
  "macro": [
   {
    "k": "日経225",
-   "v": "60,070.75",
-   "c": 2.3158,
-   "asof": "2026-11-30",
+   "v": "58,711.11",
+   "c": 2.1078,
+   "asof": "2026-11-27",
    "warn": null
   },
   {
    "k": "TOPIX",
-   "v": "3,815.20",
-   "c": 1.7278,
-   "asof": "2026-11-27",
+   "v": "3,878.66",
+   "c": 1.6633,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "SOX 半導体指数",
-   "v": "9,186.71",
-   "c": null,
-   "asof": "2026-11-27",
+   "v": "9,438.71",
+   "c": 2.7431,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "NASDAQ",
-   "v": "24,129.50",
-   "c": null,
-   "asof": "2026-11-27",
+   "v": "24,479.21",
+   "c": 1.4493,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "S&P 500",
-   "v": "7,297.49",
-   "c": null,
-   "asof": "2026-11-27",
+   "v": "7,344.73",
+   "c": 0.6473,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "NYダウ",
-   "v": "50,774.94",
-   "c": null,
-   "asof": "2026-11-27",
+   "v": "50,823.73",
+   "c": 0.0961,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "VIX 恐怖指数",
-   "v": "23.81",
-   "c": -11.1567,
-   "asof": "2026-11-27",
+   "v": "21.96",
+   "c": -7.7698,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "USD/JPY",
-   "v": "159.28",
-   "c": 0.0415,
-   "asof": "2026-11-27",
+   "v": "159.61",
+   "c": 0.2059,
+   "asof": "2026-11-30",
    "warn": "この終値は Yahoo の JPY=X 日足の Close で、実際の引けではない（始値直後の値。実測で最大約2.8円の乖離）。fx ブロックが使用不可（算出不可（1時間足が揃っていない日があり、その日の確定足を組めない: 2026-10-30（21本、最終 10-31 05:00 JST）））なため、1時間足から組んだ確定日足に置き換えられていない。前日終値として読まないこと。"
   },
   {
    "k": "米10年債利回り",
-   "v": "4.94",
-   "c": null,
-   "asof": "2026-11-27",
+   "v": "4.92",
+   "c": -0.2634,
+   "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "WTI原油",
-   "v": "84.38",
-   "c": 1.5648,
+   "v": "82.43",
+   "c": -0.7824,
    "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "金(GOLD)",
-   "v": "3,686.70",
-   "c": 1.2941,
+   "v": "3,659.00",
+   "c": 0.533,
    "asof": "2026-11-30",
    "warn": null
   },
   {
    "k": "日経平均先物(CME円建)",
-   "v": "60,145.00",
-   "c": 1.9925,
+   "v": "60,150.00",
+   "c": 2.001,
    "asof": "2026-11-30",
    "warn": null
   }
@@ -3532,13 +3533,13 @@
   ],
   [
    "NVDA",
-   150.49,
-   null
+   152.55,
+   1.3689
   ],
   [
    "SNDK",
-   85.36,
-   null
+   89.83,
+   5.2366
   ],
   [
    "000660.KS",
@@ -3552,16 +3553,82 @@
   ],
   [
    "AMD",
-   424.54,
-   null
+   427.78,
+   0.7632
   ],
   [
    "INTC",
-   57.4,
-   null
+   59.2,
+   3.1359
   ]
  ],
  "feed": [
+  {
+   "tm": "16:30",
+   "tag": "td",
+   "hot": true,
+   "matched": [
+    "自己株式"
+   ],
+   "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588370.pdf",
+   "source": "TDnet",
+   "html": "<b>フジクラ</b> 従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分の払込完了及び一部失権に関するお知らせ"
+  },
+  {
+   "tm": "11:15",
+   "tag": "mk",
+   "hot": false,
+   "matched": [
+    "キオクシア"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94NW96NFd1U3RuYktxZDZFV0pvb3R1cEQ2VHZ3dU9rbERvSDlyb2g4eUpoU2hCY1kwTWdYYkVnYWJrcGxaekFZdVFWVEdFS2htemp3Q204Vl9SZlBDbTQ3OA?oc=5",
+   "source": "エルミタージュ秋葉原",
+   "html": "<b>キオクシア</b> 【ブラックフライデーセール】キオクシアのPCIe 5.0 SSD「EXCERIA PRO G2」の1TBが32％オフ"
+  },
+  {
+   "tm": "08:00",
+   "tag": "mk",
+   "hot": false,
+   "matched": [
+    "フジクラ"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55SkpseTlDTFlfV1NrUmV4c25VS1VHemdlWDZocFU2cm9sdVlHQm42QzJ6X094NmNURUhRMjFhMmxzS3QwVktQVTdfbW8?oc=5",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "html": "<b>フジクラ</b> キオクシア+12.38％高、フジクラ+9.21％高など「半導体・AI関連株7選」30日の終値・騰落まとめ（11月30日）"
+  },
+  {
+   "tm": "07:46",
+   "tag": "mk",
+   "hot": false,
+   "matched": [
+    "キオクシア"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlI1NDVTSWp1WTQ5SGFtSUthS2tibDdyZDRvTFFLVy1CZkd1YkNnVUN3aGcxZnN5a1RnQzNPQmJ2dWw2S2VNYVlyYnV3ZlRDLTdKSXVMQkZseVVmTzJhckpPVjJ1OEplRV9RbFNqaExnVkRwWWdxaU95eDdpRjlPcWtHbHlmeUU?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "html": "<b>キオクシア</b> 明日の戦略－キオクシアが急騰し日経平均は6万円台回復、AI関連の復活なるか(トレーダーズ・ウェブ)"
+  },
+  {
+   "tm": "07:30",
+   "tag": "mk",
+   "hot": false,
+   "matched": [
+    "フジクラ"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN256Zjlhc2lEOTJaa0JFak9CbEh5R1dDX1EteWJhY0lLRGlLeEZnaENyZ0hJRXdUWG5tUndGbndiUDBiY2JweElGb3R3cVJSMWtrQU5ZU21LUVl3S18zZkpibC00aEc2a3l0dUZzQm1Pc1lvZ3hSZm04d01OWmoxaDY0UG1JODZ2akJ4YjlURTU1N1RiRUFxNkdubnNwS0wyQTZRSHZKNUxrM0R5QzFQUDJ4WHNOM2hPR0E5RXJuMWczLS1DanB1bGtTOXM?oc=5",
+   "source": "日本経済新聞",
+   "html": "<b>フジクラ</b> フジクラ[5803]：従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分の払込完了及び一部失権に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL"
+  },
+  {
+   "tm": "06:43",
+   "tag": "mk",
+   "hot": false,
+   "matched": [
+    "キオクシア"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBteG5jcTd2Q2FxUzBLWTlaaUk3ZmpJRXR5T1FZeURJUDNnelFwOExnc2ozWEo1UUdLdFVOaWE1bkpjT3dfa0tITnJXUmRkdjhZR2JWQklRNzBoYWc?oc=5",
+   "source": "下野新聞社",
+   "html": "<b>キオクシア</b> キオクシア：当社技術者が2026年度「JWEF女性技術者に贈る奨励賞」を受賞"
+  },
   {
    "tm": "06:18",
    "tag": "mk",
@@ -3572,64 +3639,9 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUEZRbENheEM3S3F4aWhsa3BQdFRWNUljV0lDa1paOXc0S3hmTm1TN0puNU5CVTFwQW5HdkNESXFLUU1kdzJ6eGZpMktXLTBSSS1JYjlGSmxvWG5lbmdTclB1SG1kekdudnktcTNWSjZialhsNlNLY25tcmhpenZVSUtyd3RQUG8?oc=5",
    "source": "Yahoo!ファイナンス",
    "html": "<b>フジクラ</b> 古河電工やフジクラが大幅高、テキサス州でデータセンター計画の許認可発行再開と(ウエルスアドバイザー)"
-  },
-  {
-   "tm": "02:58",
-   "tag": "mk",
-   "hot": false,
-   "matched": [
-    "キオクシア"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TdGd5T3NVQlZPeTZJTlJ5M1Y3LWpESmNtU3RydnhUa05wOFlDdUwtSHctV0w5OG9hUVJmN21wbkNsSUt2SEUwSlFhNElXSE9KYTNnMnd2UXZHN2h3VXZHSXFRQmltOVhyTndhaQ?oc=5",
-   "source": "日本経済新聞",
-   "html": "<b>キオクシア</b> キオクシアHD株が一時10%高 信用売りの買い戻しが上げに拍車か"
-  },
-  {
-   "tm": "02:37",
-   "tag": "mk",
-   "hot": false,
-   "matched": [
-    "キオクシア"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QV0JvLTVJdGxBN1VWRWM4SDgzWTZXeDhaMThfV3BJRVdobHhfWlFGV0t6cFRoUC1WN1ZHTTJ0azhLMVpuSkVzNExOMHRIckJDQ3E0SDNmcERZaDRjVUkteg?oc=5",
-   "source": "株探",
-   "html": "<b>キオクシア</b> 話題株ピックアップ【昼刊】：ＭＡＲＵＷＡ、古河電、キオクシア"
-  },
-  {
-   "tm": "22:00",
-   "tag": "mk",
-   "hot": false,
-   "matched": [
-    "フジクラ"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mamhIbGdkbGJ0V3Z4VS1MeHRMT3JPNENRZXFZVlFweXhiR3YwT3BuXzR2MXFESGNWVHg1dWJoTFlsbTNxWTJDdGluSkJLUjB6Wl9UMFZLYw?oc=5",
-   "source": "四季報オンライン",
-   "html": "<b>フジクラ</b> フジクラほぼ半値！｢電線･ケーブル｣11社割安度ランキング"
-  },
-  {
-   "tm": "22:00",
-   "tag": "mk",
-   "hot": false,
-   "matched": [
-    "キオクシア"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lX0ZoQndWYThhVW1FVF9MQW91STRPaUJvZ0tOdW1rVWhYcnNoMEVmNkUzTENuN0JWN0pzWHBvaUF3eGNiTVR3aEtyWFpLeFk4TFRXOE05TQ?oc=5",
-   "source": "四季報オンライン",
-   "html": "<b>キオクシア</b> キオクシア､フジクラ｢AI関連｣好業績でも株価が\"上向かない\"理由"
-  },
-  {
-   "tm": "20:02",
-   "tag": "mk",
-   "hot": false,
-   "matched": [
-    "フジクラ"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRd2RXR3J6X21mUUpTTWtOU3NOdkxCdHdwNXVfNlZCQ01tTnotU2FkNzVhWlpsS2RQOVMtdTNPcVdfWVlfLW5YZWZNbTVCN1E?oc=5",
-   "source": "現代ビジネス",
-   "html": "<b>フジクラ</b> 利益2.6倍でも株価7割安…NISAで人気のフジクラ、“AI特需”のウラに潜む落とし穴"
   }
  ],
- "tdnet_status": "直近に開示なし",
+ "tdnet_status": "ok",
  "news_status": "ok",
  "fx": null,
  "fx_status": "算出不可（1時間足が揃っていない日があり、その日の確定足を組めない: 2026-10-30（21本、最終 10-31 05:00 JST））",
@@ -3661,34 +3673,45 @@
  "econ_status": null,
  "impact_news": [
   {
-   "headline": "日本株続伸へ、AI関連買戻し継続－米半導体…",
-   "score": 65,
-   "level": "🟡",
+   "headline": "今買うべきは米国株、来年の金融政策は緩和的な…",
+   "score": 90,
+   "level": "🔴",
    "kind": "反応済み",
-   "fact": "Bloomberg.com（11/30 07:53）:「日本株続伸へ、AI関連買戻し継続－米半導体株高や堅調な消費が支え」（※表記調整）",
+   "fact": "Bloomberg.com（11/30 20:36）:「今買うべきは米国株、来年の金融政策は緩和的な可能性－モルガンS」",
    "market_reaction": [
     {
-     "code": "8035.T",
-     "name": "東京エレクトロン",
-     "chg_pct": 4.43,
-     "as_of": "2026-11-27"
-    },
-    {
-     "code": "6857.T",
-     "name": "アドバンテスト",
-     "chg_pct": 7.07,
-     "as_of": "2026-11-27"
+     "code": "NVDA",
+     "name": "NVIDIA",
+     "chg_pct": 1.37,
+     "as_of": "2026-11-30"
     },
     {
      "code": "NIY=F",
      "name": "日経平均先物(CME円建)",
-     "chg_pct": 0.57,
-     "as_of": "2026-11-29"
+     "chg_pct": 2.0,
+     "as_of": "2026-11-30"
+    },
+    {
+     "code": "^IXIC",
+     "name": "NASDAQ",
+     "chg_pct": 1.45,
+     "as_of": "2026-11-30"
+    },
+    {
+     "code": "^SOX",
+     "name": "SOX指数",
+     "chg_pct": 2.74,
+     "as_of": "2026-11-30"
+    },
+    {
+     "code": "^GSPC",
+     "name": "S&P500",
+     "chg_pct": 0.65,
+     "as_of": "2026-11-30"
     }
    ],
    "affected": [
-    "東京エレクトロン(8035.T)",
-    "アドバンテスト(6857.T)"
+    "NVIDIA(NVDA)"
    ],
    "affects_holdings": false,
    "prediction": null,
@@ -3696,114 +3719,304 @@
     {
      "media": "Bloomberg.com",
      "layer": "B",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDJKdW5UR0FoYUk3QVRPem1aLXhBRFpvVURMdkRiMFpacUhWSzVIWk5PVWRGZFV5VUl5NVJYS0RNalpsdTVkN2pjaHlqVFFBc0N6UlpnNDNyTFZta3VBbmFwdWhlSWQ3NlY5cG1RN2ZRazVZclc2SVR0akRmZHRmdWxuRFp6LUltc3U1aGRn?oc=5",
-     "title": "日本株続伸へ、AI関連買戻し継続－米半導体株高や堅調な消費が支え",
-     "when": "11/30 07:53"
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFBsblVmdlJmZktDN21pemhGS0RhbVQzX0cwYjk5bzktZG5pNkowYTNyNC1LS2lQNnZNRjFkY2lWaV9lUjVMNjEyX0I4WThsZVdYNDkzcG52REpFbVZGbFR2ZXMxQzhGal9UWmllOGhFMVhzay14eWZuVnhmZFFNVTJwVzBxNUNmdDlORQ?oc=5",
+     "title": "今買うべきは米国株、来年の金融政策は緩和的な可能性－モルガンS",
+     "when": "11/30 20:36"
     },
     {
      "media": "日本経済新聞",
      "layer": "B",
-     "url": "https://www.nikkei.com/article/DGXZQOUB263L00W6A121C2000000/",
-     "title": "日経平均6万円回復試す　円の下値余地は限定的",
-     "when": "11/28 04:00"
+     "url": "https://www.nikkei.com/article/DGXZQOFL30B1D0Q6A131C2000000/",
+     "title": "NYダウ続伸で始まる、一時200ドル高　AI関連の一角に見直し買付",
+     "when": "12/01 00:26"
     },
     {
      "media": "日本経済新聞",
      "layer": "B",
-     "url": "https://www.nikkei.com/article/DGXZQOFL27C5P0X21C26A1000000/",
-     "title": "シカゴ日本株先物概況・27日　日経平均先物は1625円高の5万8970円",
-     "when": "11/28 05:33"
+     "url": "https://www.nikkei.com/article/DGXZQOFL0103P0R01C26A2000000/",
+     "title": "NYダウ小幅続伸、48ドル高　AI関連株に見直し買付続く",
+     "when": "12/01 06:24"
+    },
+    {
+     "media": "日経新聞 速報",
+     "layer": "B",
+     "url": "https://www.nikkei.com/article/DGXZQOFL30AZT0Q6A131C2000000/",
+     "title": "NY債券、長期債続落　10年債利回り4.95%　米株高や利上げ観測",
+     "when": "12/01 07:08"
+    },
+    {
+     "media": "Bloomberg.com",
+     "layer": "B",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15VlZoQW5PT2tKUXV0ZTEzWmVsU0U4YzJfNkNqX2d5NHJvOWhOeUJZel9vZmkyWXlwSDRMd2stdzdsUEJvMDhSQWpXSHFQeDdpY2xVVzhUZndGc0hZX0I3M1FBQ2NUNk1NNE5xeExMYTZEZWhoeXpV?oc=5",
+     "title": "米株先物は買付優勢、テック主導の反発続く－ホリデー商戦も好調",
+     "when": "11/30 22:56"
+    },
+    {
+     "media": "Bloomberg",
+     "layer": "B",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkJGRFZabm1jcWFrempROF9JcUZUZUswOFNLamM0ZTAyUWZyMGRXU1R4RkMxVFBQSjBVSXVsWnRfV09OZHB1V0NhNm94UDhWX0dOdmJnb19qOE4tR1FYZWxSY29HanIyUF9ST2lybEMtUjJPM0lBbjV4MW5icDYtLTlyN09EeFg4d2I4bWl3?oc=5",
+     "title": "ヘッジファンド、先週1カ月ぶりに米国株買越し－ゴールドマン",
+     "when": "12/01 01:32"
     },
     {
      "media": "日本経済新聞",
      "layer": "B",
-     "url": "https://www.nikkei.com/article/DGXZQOFL27C5Q0X21C26A1000000/",
-     "title": "日経平均先物、大取の夜間取引で上昇　140円高の5万8970円",
-     "when": "11/28 06:12"
+     "url": "https://www.nikkei.com/article/DGXZQOUB240Y70U6A121C2000000/",
+     "title": "米国株、よぎるクリスマスショックの記憶　2018年株安と共通項多く",
+     "when": "12/01 05:00"
+    },
+    {
+     "media": "日経新聞 速報",
+     "layer": "B",
+     "url": "https://www.nikkei.com/article/DGXZQOFL30AZV0Q6A131C2000000/",
+     "title": "NY円相場、小幅続落　1ドル=159円55〜65銭　米株上昇で下値堅い",
+     "when": "12/01 07:39"
     },
     {
      "media": "株探",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oOGpkZU00MEl1ajQyb1JBNnB3bjdveWFtZ1cwVV9Oamp0eWJRYnJkdzB3eWJuUHNXM2w2X0JyRHZlQTZYZnBUS2kyQkVaYnNJRlFNMFpiYkVXWUFoclI5NA?oc=5",
-     "title": "日経平均27日大引け＝続伸、1211円高の5万8711円",
-     "when": "11/27 15:32"
-    },
-    {
-     "media": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51SjlzUlFMWFM3M0xDWF9SbTRWeWRucWtneEJVTmdfNmhhajZfWmtxMWdER0FNZTJXdXpoWHp1ajV2VjF4SEt6SUItR2poM1JDaU9BeWZQb19pU3VPVHN2VEdDS0stcmc?oc=5",
-     "title": "日経平均大引け：前日比1211.95円高の58711.11円 執筆 Fisco - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "when": "11/27 15:45"
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5US3dhdWVBN2dqdmpsX3hUQURBdzZJZVpsd3pUN3ktWnlrUVJ6Ymg0LWFoTmc3eHFsY0d4VnhnSktmUlpUcGlHdE1PZmV6MURPNEltOGVsTjk1RlZlYzFIUTdn?oc=5",
+     "title": "ダウ平均は５日続伸 ナスダックは大幅高 アンソロピックが大幅高＝米国株概況",
+     "when": "12/01 06:32"
     },
     {
      "media": "株探",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CcjBhT1BpRXBmQ0lMTFRRZ2ZUbnRXMTJDZHJzUUh5aU5fdWdoSEZmNXBwSHlBcjFYckhBQjlnQmgwWUFzVTlMM2RJOERWZ250aEZIaGotdnh5NERhZTRtUQ?oc=5",
-     "title": "【↑】日経平均 大引け｜ 大幅続伸、ハイテク株を中心に見直し買付 (11月27日)",
-     "when": "11/27 16:25"
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44VFJPdDRzMmtHOTJCSUFaLTdZd3ZiWXFWcXlLRmZlYlBWdkxHMFRXN1d6cGE3anhuN0ZFRGR6ZVB2MVJRR2hheWNCam1jV2dyTnZqZWg1Y1BjS3NZZVVhZw?oc=5",
+     "title": "米国株式市場は続伸、AI・半導体株の買戻しが支援／海外市場動向",
+     "when": "12/01 08:05"
+    },
+    {
+     "media": "Investing.com日本版",
+     "layer": "C",
+     "url": "https://jp.investing.com/news/stock-market-news/article-1773988",
+     "title": "米国株式市場は続伸、AI・半導体株の買戻しが支援",
+     "when": "12/01 08:15"
+    },
+    {
+     "media": "株探米国株",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdzZpbjZpZG1IZy1GSlJrZWNIQVlaS2UzLUxRTjZVdkVnNjVfTVZ6Y0pUOEtOSkpfT0hOLUlvejdVX1BjV3RqVHRoYjhDaVgyMWc?oc=5",
+     "title": "米株価指数先物 時間外取引 堅調、ナスダック先物１．２６％高",
+     "when": "11/30 17:08"
     },
     {
      "media": "株探",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnblpiSnU3SXU0QmNlTlFwcjI5S1BtQnhvS2t3UkNZUnI4WEJLSUR6Nk1lWklZX3hQcVA5bXplNGNhLW1JWVZtMU5yUVRDN3NuNXJQRHhoQ2NhNS1obWpRUw?oc=5",
-     "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅続伸、アドバンテストや東エレクが2銘柄で約555円分押し上げ",
-     "when": "11/27 16:56"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LYjh2QnNkS2FycE1JZlhCaHJzbWNKek1WVG5XQTZzQ3A1NjBWdDk3RUo2Mlk5SFpJcjNOSjVPMGwzeHIweE1TZWJ6cmRqb2JmQXc?oc=5",
+     "title": "ダウ平均は上昇して始まる １９７ドル高＝米国株オープン",
+     "when": "11/30 23:32"
     },
     {
      "media": "株探",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRSUg1YkFDaHBIRFZzQ1JFVzdlZ0NybndlSU1WQWt0dkRDQTRkVmVaWm42NlllTWk1Ry1pSk5LTUoxVHY2Um4tWTh5dVVmZC10WUpTdzFXYUs2WDZXYWczcw?oc=5",
-     "title": "日経平均テクニカル：大幅続伸、2週間ぶりに終値5日線突破",
-     "when": "11/27 18:15"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sd3p3V0hnaXR5LUkzdWVQblA2aF9VZTVkbHAydXItRVNuVkRiSlVGNkRmR3UzODNnZmdDeVNZbmpwZWxqdERqVFRYUlprRzNOT0E?oc=5",
+     "title": "リンドブラッドが大幅高 アドバンスが同社買収で合意＝米国株個別",
+     "when": "11/30 23:53"
     },
     {
-     "media": "みんかぶ",
+     "media": "株探米国株",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fZDdYdWp1QjFrTHVUemJaZ2dpZEJSQXdsQVRSQm94c2c3Z2FjZFJwZU1CQ0FEZzNEQ3Vkd21CWklCRnRyQmc?oc=5",
-     "title": "シカゴ日経平均先物 大取終値比 140円高 （11月27日） 投稿日時： 2026/11/28 07:45[株探]",
-     "when": "11/28 07:45"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mbHlHWVFWaWZfdFVpUWZRZHlfZGgwRklmYlJtTTZOYjNDVXRoRndrN1VIWDhuYjVVTWF6U3hZa2x6VzNnc2ZDTTFqOEhtNWNvQXc?oc=5",
+     "title": "キネティックが下落 タルガが１株５６ドルで買収 評価が先週末終値よりも低い水準＝米国株個別",
+     "when": "12/01 00:07"
     },
     {
      "media": "株探",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sMDRVY2s0Q1BFS2hqWXh1RFVwT0VaLUM4OTkyeDQ1S0kxNE1wdG8tNkJRRXNFTDkwbkFTaWF0ZlYxdmExQWRMbmRtc0U2enpCVnc1aVI3c2dPTGlZaFBGRQ?oc=5",
-     "title": "シカゴ日経平均先物 大取終値比 140円高 （11月27日）",
-     "when": "11/30 06:55"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhUHloUWNkSUVwZU1ITlFIMTI1M2xRNG5NaXM4UEVja0ZJZ1BlQ2VYa0xYWk1tNzVqS3VONjg0LVM5THpZaHRzODhZYnlLd01hQlE?oc=5",
+     "title": "ＮＹ各市場 ２時台 ダウ平均は６９ドル高 ナスダックもプラス圏での推移",
+     "when": "12/01 02:17"
     },
     {
      "media": "株探",
      "layer": "C",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HZ2g3clpKeUVHQVppb3A1SHZUbGNyNzVqaFZVdHdERmRqWXJfM3Z5SVRxakl1Y1lLR2h6YnBQSTQwVFlBZy1tdmZnNlVrMkxYVGxFaTN3enRkYXN0cTJKMA?oc=5",
-     "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (11月30日記）",
-     "when": "11/30 08:16"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FNTROYU5XVERXZ2FlalR0SGc4NGhiaURWdzV5ZXBOQmJZUDVqdWVFcjFHbWtxRnBwOHdmRGJ0N2I2OW1NLVZmdGpUVm5hSE1ENXc?oc=5",
+     "title": "ＮＹ各市場 ３時台 ダウ平均は１８８ドル高 ナスダックは１．５％の大幅高",
+     "when": "12/01 03:13"
     },
     {
-     "media": "みんかぶ",
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Tbm02Qkg5Z3Z0enlPVzFnSzJ1M0pyd3VZY1VhUmhQcDU5SEhIeTZubTF0WEVsLXhuZ3BkNkZSUmd1VzBtWWh3U1dpbHV6cUlnTWc?oc=5",
+     "title": "ＮＹ各市場 ４時台 ダウ平均は１４０ドル高 ナスダックは１．３％の大幅高",
+     "when": "12/01 04:33"
+    },
+    {
+     "media": "財経新聞",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83bGlheTd4ZGdRZlA3MW5UY3Z0MnY1Q0NOQlFWOFRDUHl3S0VRajY5d084UHVWTjdmQWQzaU5sV2h6cWlVVTNHdUVMVDJqaUNnVUZUUlV1dE92cTlET3VlZ1RJNNIBaEFVX3lxTE9EQUZlTFV0ZjV6cFdqbDQ0czdYVEpONkFNRnJLZW81UHNGTUdjRHhDQTduV2w1RUlKZ1pZUXd2b3QwY2UwZzhzMEMzMUx2UTd2UjZLcndaYV8xYUVfUUgxbmlCVWREVUVj?oc=5",
+     "title": "11月30日の米国株、ハイテク主導で続伸―ナスダック1.45%高、アンソロピック15%超上昇",
+     "when": "12/01 06:53"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uYS1DanBsTkpHOXNmd1k0ZHZqbXltdXJLbTRtODFCWTVKUjFTdS1Hc0thc3pKX2xOLUZpU080QjNZOGdwci02MmdoYXZDNGVhbVpISXpiVHl2T25Vbk9fZw?oc=5",
+     "title": "NY株式：NYダウは48.79ドル高、AI・半導体株の買戻しが支援",
+     "when": "12/01 07:16"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqOHMyYjhrZmljeGdIWnk4Qko4eWY5U2pCU3MyS1pTVkx4YlVaejl6RnZCWWh4LUsyMjdDelNvMEEyazhVckM4Z2xPNzRRVTlHSFE?oc=5",
+     "title": "テスラが時間外で上昇の一方、スペースＸが下落＝米国株個別",
+     "when": "11/30 22:27"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xcGRscmhCaV9FRWRJaGI1R3MtUGpOamtxZ1pnenZhbWxPcVNUQjFScWRPMkJaSXpEYjV6ckxORlF3LVlfd19kWlRRdHhFNFVMNEE?oc=5",
+     "title": "リンドブラッド、時間外で２４％高＝米国株個別",
+     "when": "11/30 22:33"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUnpmeGhmOVIzZUxXdlhMeDY4THduZTZrYjZNOWZ3c2RCZjlsNkFLZ1JmYjRoMi1nMGJDbDFYX2tUWHZRN0NudWZmanBDejVub1E?oc=5",
+     "title": "サミット、時間外で６８％急騰＝米国株個別",
+     "when": "11/30 22:37"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZXlyaFB6T1lEVW04TWJlOVZYd3BhTWNsTFRXbjFTRTF5anVBcVJ1aUVDQnE2MTM1UzIwaXFBV25PakFwUUx1WDljclZBdkRqR1E?oc=5",
+     "title": "ＪＰモルガン、アナリストが目標株価を３９０ドルでカバレッジ開始 株価は小幅高＝米国株個別",
+     "when": "12/01 00:10"
+    },
+    {
+     "media": "株探米国株",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OWXptZDJvcGFCeUZiLVhscXlBdzFRUHJvOXZTbmxYM1Npakdwb3p4b3BIWmFyRnUxc1NreTZLMi1RZVBDUk5RQXJRaThaQVlJUUE?oc=5",
+     "title": "ビアサットが上昇 アナリストが目標株価を１００ドルに大幅に引き上げ＝米国株個別",
+     "when": "12/01 00:50"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zdEt4WTkxVE1qdG1oTHJEamJRNXNYV2ZsYTkyejEySkFBaW9nUEhkZDZLTG1tLTk5QkpQdTJWU0VKR1Y0Q2JGbzd0WF9hSDU1cGc?oc=5",
+     "title": "プログレッシブが下落 アナリストが投資判断を「売却」に引き下げ＝米国株個別",
+     "when": "12/01 01:19"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6eDlBb0didGE4eTVMa0VreHZKdGtvQTMxUEMxOUhpZzRFZVJvUWFXazN0MUJIdlF3WXFqSHQ4NG41aWpqSFFxWHlTNnFoNTI5aXdBUXJtLVlxOElpZ092VmFn?oc=5",
+     "title": "Ｐ＆Ｇ、アナリストが投資判断を「買付」に引き上げ 株価は軟調＝米国株個別",
+     "when": "12/01 01:31"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43dTl5U0dwNHRpNU1hT0hHYlZ5N3V3M043RmQ5dERRNFRfTEdLMkluTzNzeWdJaFRBaF82NFN5Rm81Z0FxOElad3ExZHdGbzVTd2c?oc=5",
+     "title": "グローバス・メディカル アナリストが投資判断を「買付」に引き上げ 株価は小幅高＝米国株個別",
+     "when": "12/01 01:44"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qSzVEMnk0ck93TDAyRGpTUzdqTlRUemtxU3pBX2d5N0RKcElPa2oycnRzcG0zLVUtMEVBR0p2QjE2Y0xxalIwb2I2aTZ4eFlJSVE?oc=5",
+     "title": "エヌビディア、取締役会の大幅刷新を検討と伝わる＝米国株個別",
+     "when": "12/01 02:06"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hTVBrR3BHbldzNEpuOHluX3Mxakt3UXo4aHBRZ1JtbmxfbWhLMkRxdlAxSUFza0FtQks5VUZYZkpVZ3VLUWdxaS1IVHNTeEEySVE?oc=5",
+     "title": "アンソロピック、次世代ＡＩモデルの開発延期＝米国株個別",
+     "when": "12/01 02:28"
+    },
+    {
+     "media": "株探米国株",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sN3RaT3FFa2JOcnF4M245QklmbzdjQmNhZ3RSYURFNHdTM0V4b2tkenF3SkFxUlhXRmMwUjdjU0txZWtYNUdsT0tKNDRtVXdDaFE?oc=5",
+     "title": "アバクロンビーが上昇 ブラックフライデーの販売好調 年末商戦への期待も＝米国株個別",
+     "when": "12/01 03:10"
+    },
+    {
+     "media": "株探",
+     "layer": "C",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FWVg0U2s2UjVrNUF2TGwzMzl2aWlGMnFGZmpvWkZEUFRMTUtvOGczS0NybTh3X05jcHp5eDZ3RXhkNWdyOW9CQnhlR05RWnVFeFE?oc=5",
+     "title": "スノーフレイクが上昇 決算前に複数のアナリストから強気な見方＝米国株個別",
+     "when": "12/01 03:33"
+    },
+    {
+     "media": "https://kabu-ir.com/",
      "layer": "other",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YRFcyUW82Z1dLYWplVks2SHVCUUJlZlpjdHRjQkh0NUdEU3FPNTZqcVhtVTNUZUNNYmFsQ1YwQnNfRVRjQVE?oc=5",
-     "title": "東京株式（大引け）＝１２１１円高と大幅続伸、ＡＩ・半導体関連に見直し買付流入",
-     "when": "11/27 16:13"
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zNTAyYk1tTW1TWDItUmVManhBQVZMX0VaMlJ0NjVxYWJLQnhCY3gtRFRwSlpWLUhuX1RTN3NzUklQMjBxMFowWnM2OUY5Uk5xenhZTA?oc=5",
+     "title": "【米国株式】主要３指数が続伸、ナスダック３４９ポイント高、ＡＩ・半導体株に買戻し",
+     "when": "12/01 06:50"
+    },
+    {
+     "media": "TradingView",
+     "layer": "other",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LS3hSRXJpQjUzdWFoZ3BJWTRnNE9jWElzNGJ3ZHBEU2NBbjdHaU9ocGhIaFRkQUpWS3V4dVVWOC1UcHVvSVhXTjJBM0JlM1JKOWR1dWQ2TlRKNEtocmRxbi1RWnFfWEhDMnJZUTZXdw?oc=5",
+     "title": "米国株相場、上値重い ダウ平均は下げに転じる・ナスダックは0.50％高",
+     "when": "12/01 00:33"
+    },
+    {
+     "media": "みんかぶ FX/為替",
+     "layer": "other",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMjJjcWJERnp5a2RZVUxuU1dJLXc2aVpROE81ZjVhV2NDYU1CRmp0dlg0QVRxdkc2dC16blNnRUMzSHduT1ozOA?oc=5",
+     "title": "ダウ平均は５日続伸 ナスダックは大幅高 アンソロピックが大幅高＝米国株概況",
+     "when": "12/01 06:23"
     },
     {
      "media": "Yahoo!ファイナンス",
      "layer": "other",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUtuUUtaZ0Zyb1ZXaG56VnNZWVpZemFRWUhBYXAzUG1NYlpRcXBSdXNMMmtzdlBrcTUzdi1iR1NKSkMzR200Q0QyRFFoaFhIQ29LaEJEMGFhVEUwb29XT0xYYzlDU1BBMWE1UklBZ2JqUmJSZDJvdkJhbmpsMl9xTlhDUTRJVHc?oc=5",
-     "title": "２７日大引けの日経平均株価＝１２１１円９５銭高の５万８７１１円１１銭と大幅続伸(ウエルスアドバイザー)",
-     "when": "11/27 15:31"
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2s0XzQ1QWNmWFgydE80RU8tamxBcERaRHZyMDhzbm1wNjdaRU5MZWpaYWVnSW9jOGFnWUJGT0xwcEFVRWlocWp0NWs4X3FQV2pKRksxdmJUQXhicGpHTS1HV1hqSWxDUUEzMHZTSTJkWVppQTNXNGVYTHlQdC1wTzVxS2xja0k?oc=5",
+     "title": "米国株式市場、ＡＩ株買付根強くナスダック続伸、ＮＹダウは５連騰(ウエルスアドバイザー)",
+     "when": "12/01 07:47"
     },
     {
      "media": "Yahoo!ファイナンス",
      "layer": "other",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1dhSUZpVUpYcU1KaDFGZFlMQzZ2ZWdOYnlDbkMzVEVuaHd6RXNsQW5DSW5rTmNxQS1xWjI5RVdrQXR3Z3JKV2J6UzFVamtpNzBaVC1yZEJqTlotQWFJb1M1QWpESTh1OTUxaHd5U0EyVXFPcW5qS1duWWt5OW9VTnFwUTkyTjQ?oc=5",
-     "title": "大引け概況－日経平均は大幅続伸 後場に上げ幅を4桁に広げる(トレーダーズ・ウェブ)",
-     "when": "11/27 15:51"
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2JiT185cVVVbWtLa21pSl9oRlR1ak5HdnNZZkQtaklVZFJ4MndRZkNRTWpJTndWdkcwTGVtNEVMcHJWSWlVQllIc2F1X2QzUlN1U2xlNFoxMG91M3NnMktfVnBOb0dpelFINXNVQlZJc2ZvMERWc3BVODhybGVQZ3Rkamk0YW8?oc=5",
+     "title": "米国株式市場は続伸、AI・半導体株の買戻しが支援／海外市場動向(フィスコ)",
+     "when": "12/01 08:05"
     },
     {
-     "media": "Yahoo!ファイナンス",
+     "media": "Vietnam.vn",
      "layer": "other",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRklFREVmOHpUMF9kaENGWFlNS1U0LVVlc1g1MUtHR0g4bTR1SFZCOVo5Y2F6LVcyM2o2MU9KbXI3R2xsWEdXOUgyQmk5MjBWU0lYMDZDMGNKS05DYjY3ZDlxVFAxVFZGSGs0QlZ0QUJmdUlleWJ2ZDUyNXo2RXkxbGpTemVsZUU?oc=5",
-     "title": "日経平均は大幅続伸、５万８０００円台を回復＝２７日大引け(ウエルスアドバイザー)",
-     "when": "11/27 15:53"
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVotVHphTnZ2UW9CYUh0d1lVZ0ptUzlJMUd1RUVIN19VYm5JUUNhTm4wcWl6dGJ3TWZUWks5QVQ0NHBZMUFHMjlLaS1CX1JYaEFrVnl3cml3NjBjS3RkMXc1RVBWeUdpU3pFSmk0UFdkS1I3YnB2emZxYzBfaTNFYnkwSWg?oc=5",
+     "title": "米国株式市場は12月から1日23時間取引されるようになる。",
+     "when": "11/30 20:02"
+    }
+   ]
+  },
+  {
+   "headline": "フジクラ 従業員持株会向け譲渡制限付株式イン…",
+   "score": 65,
+   "level": "🟡",
+   "kind": "反応済み",
+   "fact": "TDnet（11/30 16:30）:「フジクラ 従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分の払込完了及び一部失権に関するお知らせ」",
+   "market_reaction": [
+    {
+     "code": "5803.T",
+     "name": "フジクラ",
+     "chg_pct": 9.21,
+     "as_of": "2026-11-30"
+    }
+   ],
+   "affected": [
+    "フジクラ(5803.T・保有)"
+   ],
+   "affects_holdings": true,
+   "prediction": null,
+   "sources": [
+    {
+     "media": "TDnet",
+     "layer": "A",
+     "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588370.pdf",
+     "title": "フジクラ 従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分の払込完了及び一部失権に関するお知らせ",
+     "when": "11/30 16:30"
+    },
+    {
+     "media": "日本経済新聞",
+     "layer": "B",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN256Zjlhc2lEOTJaa0JFak9CbEh5R1dDX1EteWJhY0lLRGlLeEZnaENyZ0hJRXdUWG5tUndGbndiUDBiY2JweElGb3R3cVJSMWtrQU5ZU21LUVl3S18zZkpibC00aEc2a3l0dUZzQm1Pc1lvZ3hSZm04d01OWmoxaDY0UG1JODZ2akJ4YjlURTU1N1RiRUFxNkdubnNwS0wyQTZRSHZKNUxrM0R5QzFQUDJ4WHNOM2hPR0E5RXJuMWczLS1DanB1bGtTOXM?oc=5",
+     "title": "フジクラ[5803]：従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分の払込完了及び一部失権に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+     "when": "11/30 16:30"
     }
    ]
   }
@@ -3811,23 +4024,65 @@
  "impact_status": "ok",
  "impact_board": [
   {
-   "headline": "日本株続伸へ、AI関連買戻し継続－米半導体株高や堅調な消費が支え",
-   "adjusted": true,
-   "score": 65,
+   "headline": "今買うべきは米国株、来年の金融政策は緩和的な可能性－モルガンS",
+   "adjusted": false,
+   "score": 90,
    "kind": "反応済み",
    "tags": [
+    "M&A・自社株",
     "市況",
+    "金融政策・指標",
     "保有・半導体"
    ],
    "media": [
     "Bloomberg.com",
     "日本経済新聞",
-    "株探",
-    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+    "日経新聞 速報",
+    "Bloomberg"
    ],
-   "n_media": 6,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDJKdW5UR0FoYUk3QVRPem1aLXhBRFpvVURMdkRiMFpacUhWSzVIWk5PVWRGZFV5VUl5NVJYS0RNalpsdTVkN2pjaHlqVFFBc0N6UlpnNDNyTFZta3VBbmFwdWhlSWQ3NlY5cG1RN2ZRazVZclc2SVR0akRmZHRmdWxuRFp6LUltc3U1aGRn?oc=5",
-   "when": "11/30 07:53",
+   "n_media": 13,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFBsblVmdlJmZktDN21pemhGS0RhbVQzX0cwYjk5bzktZG5pNkowYTNyNC1LS2lQNnZNRjFkY2lWaV9lUjVMNjEyX0I4WThsZVdYNDkzcG52REpFbVZGbFR2ZXMxQzhGal9UWmllOGhFMVhzay14eWZuVnhmZFFNVTJwVzBxNUNmdDlORQ?oc=5",
+   "when": "11/30 20:36",
+   "capped": false,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "イベント種類:monetary_macro",
+     "points": 25
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    },
+    {
+     "rule": "異なる層/媒体で確認",
+     "points": 10
+    }
+   ],
+   "indicator": {
+    "name": "日経平均先物(CME円建)",
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "フジクラ 従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分の払込完了及び一部失権に関するお知らせ",
+   "adjusted": false,
+   "score": 65,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "TDnet",
+    "日本経済新聞"
+   ],
+   "n_media": 2,
+   "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588370.pdf",
+   "when": "11/30 16:30",
    "capped": false,
    "breakdown": [
     {
@@ -3844,27 +4099,29 @@
     }
    ],
    "indicator": {
-    "name": "アドバンテスト",
-    "chg_pct": 7.07,
-    "as_of": "2026-11-27"
+    "name": "フジクラ",
+    "chg_pct": 9.21,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "キオクシアに迫るメモリー価格の下落　市場に利益予想引き下げの動き",
-   "adjusted": false,
+   "headline": "東証大引け 日経平均、6万円台を回復 AI半導体に買付",
+   "adjusted": true,
    "score": 55,
    "kind": "反応済み",
    "tags": [
+    "市況",
     "保有・半導体"
    ],
    "media": [
     "日本経済新聞",
+    "日経新聞 速報",
     "株探",
-    "四季報オンライン"
+    "Yahoo!ファイナンス"
    ],
-   "n_media": 3,
-   "url": "https://www.nikkei.com/article/DGXZQOUB26BBB0W6A121C2000000/",
-   "when": "11/30 04:00",
+   "n_media": 7,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HUjNIM2RILTRDZURyREg2TWh5cmdGQXZnS0hja25DUHJkMl85NkR2eXNtT1QyN1R4RkFRZm9JcUhaVU1UT2N0X2hpel92NkwyMDFCLWVBcndtQXlLWld6YUQtRlZ2QXo0WU83Yg?oc=5",
+   "when": "11/30 16:06",
    "capped": false,
    "breakdown": [
     {
@@ -3878,12 +4135,12 @@
    ],
    "indicator": {
     "name": "キオクシアHD",
-    "chg_pct": 8.86,
-    "as_of": "2026-11-27"
+    "chg_pct": 12.38,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "利益2.6倍でも株価7割安…NISAで人気のフジクラ、“AI特需”のウラに潜む落とし穴",
+   "headline": "前日に動いた銘柄 part1 MARUWA、キオクシアHD、古河電気工業など 執筆 Fisco - Investing…",
    "adjusted": false,
    "score": 55,
    "kind": "反応済み",
@@ -3891,75 +4148,13 @@
     "保有・半導体"
    ],
    "media": [
-    "現代ビジネス",
-    "四季報オンライン"
+    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "Yahoo!ファイナンス"
    ],
    "n_media": 2,
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRd2RXR3J6X21mUUpTTWtOU3NOdkxCdHdwNXVfNlZCQ01tTnotU2FkNzVhWlpsS2RQOVMtdTNPcVdfWVlfLW5YZWZNbTVCN1E?oc=5",
-   "when": "11/30 05:02",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zLThxcC1qN2VVTklvNElnQWg2cTR3U3hoM0JuQ2hKeGNJVlFtQlZiczMzRWhMV1FlRy1VWWRkRzlfNnRMXzlYMk5SSEx0alJxOVUzejJsMnNJdDNoXzJBNmxlbXg4RGE2NW82Tko4Z0I?oc=5",
+   "when": "12/01 07:15",
    "capped": false,
-   "breakdown": [
-    {
-     "rule": "市場の反応",
-     "points": 40
-    },
-    {
-     "rule": "保有・半導体に直結",
-     "points": 15
-    }
-   ],
-   "indicator": {
-    "name": "フジクラ",
-    "chg_pct": 5.9,
-    "as_of": "2026-11-27"
-   }
-  },
-  {
-   "headline": "チノー、フジクラから酸素センサー生産設備を取得",
-   "adjusted": false,
-   "score": 50,
-   "kind": "反応済み",
-   "tags": [
-    "保有・半導体"
-   ],
-   "media": [
-    "化学工業日報 電子版"
-   ],
-   "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XaVVERWhGR3NNMjdIT2phX1Z6cnh6YzlMTlVKeDdQTXBoMENrU2RmOFZZUDB6Rm11bUZRVGx6eFh6N3pNYTM1NEJlamFoUFVyN0hN?oc=5",
-   "when": "11/30 05:14",
-   "capped": true,
-   "breakdown": [
-    {
-     "rule": "市場の反応",
-     "points": 40
-    },
-    {
-     "rule": "保有・半導体に直結",
-     "points": 15
-    }
-   ],
-   "indicator": {
-    "name": "フジクラ",
-    "chg_pct": 5.9,
-    "as_of": "2026-11-27"
-   }
-  },
-  {
-   "headline": "読み出し速度2倍のSSD新製品…キオクシア、HBM拡張",
-   "adjusted": false,
-   "score": 50,
-   "kind": "反応済み",
-   "tags": [
-    "保有・半導体"
-   ],
-   "media": [
-    "ニュースイッチ by 日刊工業新聞社"
-   ],
-   "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1RWFhnWFF6NmRqT3dnY1pjWGZBVk9CRVFDRUQ2Zk0zNEhSRF9sb09iOVBuZ0loN0xIejJpT0FQVGF2dw?oc=5",
-   "when": "11/30 06:00",
-   "capped": true,
    "breakdown": [
     {
      "rule": "市場の反応",
@@ -3972,25 +4167,26 @@
    ],
    "indicator": {
     "name": "キオクシアHD",
-    "chg_pct": 8.86,
-    "as_of": "2026-11-27"
+    "chg_pct": 12.38,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "AI時代に半導体製造装置の役割はどう変わる？―SCREEN SPE 岡本社長が描く「Go Beyond！」の未来とは",
+   "headline": "キオクシア+12.38％高、フジクラ+9.21％高など「半導体・AI関連株7選」30日の終値・騰落まとめ（11月30日）",
    "adjusted": false,
-   "score": 50,
+   "score": 55,
    "kind": "反応済み",
    "tags": [
     "保有・半導体"
    ],
    "media": [
-    "マイナビニュース"
+    "LIMO | くらしとお金の経済メディア",
+    "トウシル"
    ],
-   "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwYVdGaHhYTk5YczlzTElweVRmZjc3ZUY1U0lTRDJnV1ViQ1J1b2VSSjZYeHVoQTkwbDZRRW5WdEFKaW1wOUVUU0I2UTE5SkJWX1RDSC1xME8wTFIzZTY2aWNJa29zeW8?oc=5",
-   "when": "11/30 08:00",
-   "capped": true,
+   "n_media": 2,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55SkpseTlDTFlfV1NrUmV4c25VS1VHemdlWDZocFU2cm9sdVlHQm42QzJ6X094NmNURUhRMjFhMmxzS3QwVktQVTdfbW8?oc=5",
+   "when": "11/30 17:00",
+   "capped": false,
    "breakdown": [
     {
      "rule": "市場の反応",
@@ -4002,31 +4198,31 @@
     }
    ],
    "indicator": {
-    "name": "SCREEN",
-    "chg_pct": 8.7,
-    "as_of": "2026-11-27"
+    "name": "キオクシアHD",
+    "chg_pct": 12.38,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "対中強硬に傾く米議会　半導体規制強化の公算、「貿易休戦」には暗雲",
+   "headline": "【比較】ASML超え利益率…アドバンテスト・東エレら日米欧5社、「AI装置」特需の明暗 ｜Seizo Trend",
    "adjusted": false,
-   "score": 40,
-   "kind": "これから効く",
+   "score": 55,
+   "kind": "反応済み",
    "tags": [
-    "政治・地政学",
     "保有・半導体"
    ],
    "media": [
-    "産経新聞 経済"
+    "ビジネス+IT",
+    "Yahoo!ニュース"
    ],
-   "n_media": 1,
-   "url": "https://www.sankei.com/article/20261129-5B62UJQ43JJLXK74PKQUG67SMM/",
-   "when": "11/29 17:00",
+   "n_media": 2,
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jUkFzaDktSVJ1RkZtMk5KQm5xdExzZWQtSjNXMldPdHUzOUJTeERFTFRkdWpFWC1BbHAzMHhFSU1aRzVEWDhFWUdvUzRhM3M?oc=5",
+   "when": "12/01 06:20",
    "capped": false,
    "breakdown": [
     {
-     "rule": "イベント種類:politics_geo",
-     "points": 25
+     "rule": "市場の反応",
+     "points": 40
     },
     {
      "rule": "保有・半導体に直結",
@@ -4034,71 +4230,16 @@
     }
    ],
    "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月24日）について掲載しました。",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "政治・地政学"
-   ],
-   "media": [
-    "金融庁",
-    "財務省"
-   ],
-   "n_media": 2,
-   "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261124-1.html",
-   "when": "11/27 16:28",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:politics_geo",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部…",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "政治・地政学"
-   ],
-   "media": [
-    "金融庁"
-   ],
-   "n_media": 1,
-   "url": "https://www.fsa.go.jp/news/r8/shouken/20261127/20261127.html",
-   "when": "11/27 17:00",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:politics_geo",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "name": "アドバンテスト",
+    "chg_pct": 6.0,
+    "as_of": "2026-11-30"
    }
   },
   {
    "headline": "米雇用統計（11月分）（2026-12-04 22:30 JST予定）",
    "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
+   "score": 50,
+   "kind": "反応済み",
    "tags": [
     "金融政策・指標"
    ],
@@ -4108,8 +4249,12 @@
    "n_media": 1,
    "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "when": "日時不明",
-   "capped": false,
+   "capped": true,
    "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
     {
      "rule": "イベント種類:monetary_macro",
      "points": 25
@@ -4117,42 +4262,15 @@
    ],
    "indicator": {
     "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "金上昇、一時3685ドル－テック株の反発が利上げ懸念を相殺",
+   "headline": "日銀 植田総裁 利上げは“次回含め毎回の会合で適切に判断”",
    "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "金融政策・指標"
-   ],
-   "media": [
-    "Bloomberg"
-   ],
-   "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oUzZCS0dpd0hBVm5LZlN6M1J0Z3Q2RGpUUXVYeEROU1I5WU1CaHZIZDRlcFVKTW1xWmtqQ0hPdFpES0VHck9yMjBsVGRYcnZsNWU3YjBrUE8wYWJjenpLeWhVNmRGb3Q5bmdlZElBckQtdE1ESkdn?oc=5",
-   "when": "11/27 18:59",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "東京23区 11月消費者物価指数上昇 物価高でクリスマスケーキは",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
+   "score": 50,
+   "kind": "反応済み",
    "tags": [
     "金融政策・指標"
    ],
@@ -4160,10 +4278,14 @@
     "NHK"
    ],
    "n_media": 1,
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82195",
-   "when": "11/27 19:34",
-   "capped": false,
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83490",
+   "when": "11/30 16:22",
+   "capped": true,
    "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
     {
      "rule": "イベント種類:monetary_macro",
      "points": 25
@@ -4171,236 +4293,451 @@
    ],
    "indicator": {
     "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "欧州国債概況27日　独10年債利回り、横ばい圏　仏長期金利は低下",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "金融政策・指標"
-   ],
-   "media": [
-    "日本経済新聞"
-   ],
-   "n_media": 1,
-   "url": "https://www.nikkei.com/article/DGXZQOFL27BSU0X21C26A1000000/",
-   "when": "11/28 02:56",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "植田日銀、グリーンでパターを握れるか　利上げ加速の副作用に苦悩",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "金融政策・指標"
-   ],
-   "media": [
-    "日本経済新聞"
-   ],
-   "n_media": 1,
-   "url": "https://www.nikkei.com/article/DGXZQOUB256DG0V21C26A1000000/",
-   "when": "11/28 05:00",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "日銀の植田総裁が30日講演、「利上げ予告」あるか",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "金融政策・指標"
-   ],
-   "media": [
-    "日本経済新聞"
-   ],
-   "n_media": 1,
-   "url": "https://www.nikkei.com/article/DGXZQOFL2728NTX21C26A1000000/",
-   "when": "11/30 04:30",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "日本市場、値ごろ感から株続伸へ－円と債券は植田日銀総裁発言にらみ",
-   "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
-   "tags": [
-    "金融政策・指標"
-   ],
-   "media": [
-    "Bloomberg.com"
-   ],
-   "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmdwNDNfYkF5MHRzbkFQSHBTeGtQVzVzdUl3Vk52bDFzZS02N2lib1dvX18tS2g3d0gyT3lWVlFQNlNzN0FIY2xFcGFubHUxazk3Nk5FR0ZJa1FSM1ZWS09jV2VJQ3Z1clVXaWFOWk81Q00ydGRMdGlJa1RndFplV3VHdEZocHc1LTIxQlJn?oc=5",
-   "when": "11/30 08:00",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
-    }
-   ],
-   "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
-   }
-  },
-  {
-   "headline": "米国株は買付優勢、AI関連銘柄の反発に弾み－感謝祭明けの短縮取引",
+   "headline": "スペイン株に買付先行、安定政権の成立期待で　親企業政策の思惑",
    "adjusted": true,
-   "score": 25,
-   "kind": "これから効く",
+   "score": 50,
+   "kind": "反応済み",
    "tags": [
-    "市況",
+    "政治・地政学"
+   ],
+   "media": [
+    "日本経済新聞"
+   ],
+   "n_media": 1,
+   "url": "https://www.nikkei.com/article/DGXZQOCD3003G0Q6A131C2000000/",
+   "when": "11/30 19:14",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "イベント種類:politics_geo",
+     "points": 25
+    }
+   ],
+   "indicator": {
+    "name": "日経平均先物(CME円建)",
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "欧州国債概況30日　独10年債利回り、横ばい圏　仏長期金利は一時約2カ月ぶり低水準",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "金融政策・指標"
+   ],
+   "media": [
+    "日本経済新聞"
+   ],
+   "n_media": 1,
+   "url": "https://www.nikkei.com/article/DGXZQOFL30B4A0Q6A131C2000000/",
+   "when": "12/01 03:36",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "イベント種類:monetary_macro",
+     "points": 25
+    }
+   ],
+   "indicator": {
+    "name": "日経平均先物(CME円建)",
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "エヌビディアが輸出管理強化　中国念頭、半導体密輸防止　責任者新設、追及回避狙う",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "政治・地政学",
     "保有・半導体"
    ],
    "media": [
-    "Bloomberg.com",
-    "日本経済新聞",
-    "NHK",
-    "日経新聞 速報"
+    "産経新聞 経済"
    ],
-   "n_media": 10,
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTlNXTk12OXRIamxKNzB1OGk2b3NOMEU3M3Vjdmxwci03WUw3eDhoaGE2c2o3MEVmU093emdmMWh2dDdEV3pKanRsMS1zbS1BUVRtaWd6M0tQdUtBRXlLd2xraGdoMDJSQ2dzdGVlQkcxZjFPUHVj?oc=5",
-   "when": "11/28 00:05",
-   "capped": false,
+   "n_media": 1,
+   "url": "https://www.sankei.com/article/20261201-DWMG6FHPRVOZZNEGM3RR3LABUU/",
+   "when": "12/01 06:38",
+   "capped": true,
    "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "イベント種類:politics_geo",
+     "points": 25
+    },
     {
      "rule": "保有・半導体に直結",
      "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "日経平均先物(CME円建)",
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "AI開発減速へ法制化提案　米アンソロピックCEO　対中輸出規制に賛同",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "政治・地政学"
+   ],
+   "media": [
+    "産経新聞 経済"
+   ],
+   "n_media": 1,
+   "url": "https://www.sankei.com/article/20261201-VVER36X7XFNY7BUZAHVKOOXNK4/",
+   "when": "12/01 08:22",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
     },
     {
-     "rule": "異なる層/媒体で確認",
-     "points": 10
+     "rule": "イベント種類:politics_geo",
+     "points": 25
     }
    ],
    "indicator": {
     "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "chg_pct": 2.0,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "NY外為：ドル一段高、長期金利上昇に連れ",
+   "headline": "株価感応度高める債券市場　12月もAI株次第で荒い動きか",
    "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
+   "score": 50,
+   "kind": "反応済み",
    "tags": [
-    "金融政策・指標"
+    "保有・半導体"
+   ],
+   "media": [
+    "日本経済新聞"
+   ],
+   "n_media": 1,
+   "url": "https://www.nikkei.com/article/DGXZQOFL300SDTQ6A131C2000000/",
+   "when": "12/01 04:30",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "SOX指数",
+    "chg_pct": 2.74,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "NY株5日続伸、48ドル高　AI関連株買戻し　ゴールドマン・サックス上昇目立つ",
+   "adjusted": true,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "産経新聞 経済"
+   ],
+   "n_media": 1,
+   "url": "https://www.sankei.com/article/20261201-JGUGOIG44BMGJA2JQERP22FA7Q/",
+   "when": "12/01 07:23",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "SOX指数",
+    "chg_pct": 2.74,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "NY株ハイライト　半導体株、高まる底入れ機運　「買付ためらうな」の声",
+   "adjusted": true,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "日経新聞 速報"
+   ],
+   "n_media": 1,
+   "url": "https://www.nikkei.com/article/DGXZQOFL30B0I0Q6A131C2000000/",
+   "when": "12/01 08:01",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "SOX指数",
+    "chg_pct": 2.74,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "話題株ピックアップ【夕刊】（1）：ＭＡＲＵＷＡ、キオクシア、古河電",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
    ],
    "media": [
     "株探"
    ],
    "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPSjB2bFowMEZNSTZGS1NDUmoxbEJQbUVLcGlHUlFfbWp6UWlBNWhUNGlQSjZLcXNBQk9nUlpxMDJGS3dnNV9uOVJ1MGZkNnAwRFFVcXdfNXJ2LXpPZm83aQ?oc=5",
-   "when": "11/28 01:25",
-   "capped": false,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NeG9vci1OdEUzS2RPSFQxOUcxTzViaFlLeUNsZlpQcDFCZVNBaXRDd3VPVzk2cFdLZ0ZYNmM1ZEtudWZHNE15emJFbmNKQzlKZlFqU2hQczBkdEhibFNPcg?oc=5",
+   "when": "11/30 15:41",
+   "capped": true,
    "breakdown": [
     {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
     }
    ],
    "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "name": "キオクシアHD",
+    "chg_pct": 12.38,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "ユーロ週間見通し：弱含みか、為替介入や株式市場の混乱に警戒感",
+   "headline": "明日の株式相場に向けて＝ＡＩ・半導体株逆襲の号砲は現（うつつ）か幻か",
    "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
+   "score": 50,
+   "kind": "反応済み",
    "tags": [
-    "金融政策・指標"
+    "保有・半導体"
    ],
    "media": [
     "株探"
    ],
    "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XRkVGXzZSSFFjdXc1X1pBY24tVU9aVFhWS0U0SHFma0VFVkZPS2ZWdmRobHB6MUw2UGNwX2UxSUpReUd1RElBVi1pVXQ2dV92Z3c?oc=5",
-   "when": "11/28 12:28",
-   "capped": false,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWXhOdWlrM2w0RlhnX0xCUnM3b1F6c0N4VjAtWEdSUmkzakxta1kzRUxlcldEOWhadW53OGUtWmhjNVNET2J2OE53RDJnd01OLVFsN29rdG93YnpndHptdQ?oc=5",
+   "when": "11/30 17:40",
+   "capped": true,
    "breakdown": [
     {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
     }
    ],
    "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "name": "SOX指数",
+    "chg_pct": 2.74,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "NYの視点：【今週の注目イベント】OECD経済見通し、各国PMI、米雇用統計、ISM製造業・非製造業景況指数など",
+   "headline": "大塚竜太氏【AI関連株は完全復活？ 師走相場を大展望】 ＜相場観特集＞",
    "adjusted": false,
-   "score": 25,
-   "kind": "これから効く",
+   "score": 50,
+   "kind": "反応済み",
    "tags": [
-    "金融政策・指標"
+    "保有・半導体"
    ],
    "media": [
-    "Investing.com日本版"
+    "株探"
    ],
    "n_media": 1,
-   "url": "https://jp.investing.com/news/stock-market-news/article-1772671",
-   "when": "11/30 07:45",
-   "capped": false,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtMzRmekU4VWdFQWR5UXpDR3A5MGpDbk1EMkh1ZGtuN2pySnBwcGd6MDdOYlJ3b1pySzYtOTBTclpTVmY5MmlkZmhrRGhJTEVrNlN1NDRtQ18zbUFpNjdtUA?oc=5",
+   "when": "11/30 18:32",
+   "capped": true,
    "breakdown": [
     {
-     "rule": "イベント種類:monetary_macro",
-     "points": 25
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
     }
    ],
    "indicator": {
-    "name": "日経平均先物(CME円建)",
-    "chg_pct": 0.57,
-    "as_of": "2026-11-29"
+    "name": "SOX指数",
+    "chg_pct": 2.74,
+    "as_of": "2026-11-30"
    }
   },
   {
-   "headline": "日経新聞社 個人情報約540万件漏えい 委託先に不正アクセス",
+   "headline": "１日の株式相場見通し＝上昇一服か、米半導体株高もファンＣＥＯの聴取を前に様子見",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "株探米国株"
+   ],
+   "n_media": 1,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tcW1ac0dqZFc2SEVYdEUxSDJCckJRSVptLUw0YUkxdlJvVnB4ZVJac04tTWdUZmY4UzNRTkpITDJkbGtTNW9CM21FeXNkazE3ckE?oc=5",
+   "when": "12/01 08:00",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "SOX指数",
+    "chg_pct": 2.74,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "キオクシア：当社技術者が2026年度「JWEF女性技術者に贈る奨励賞」を受賞",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "下野新聞社"
+   ],
+   "n_media": 1,
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBteG5jcTd2Q2FxUzBLWTlaaUk3ZmpJRXR5T1FZeURJUDNnelFwOExnc2ozWEo1UUdLdFVOaWE1bkpjT3dfa0tITnJXUmRkdjhZR2JWQklRNzBoYWc?oc=5",
+   "when": "11/30 15:43",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "キオクシアHD",
+    "chg_pct": 12.38,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "【ブラックフライデーセール】キオクシアのPCIe 5.0 SSD「EXCERIA PRO G2」の1TBが32％オフ",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "エルミタージュ秋葉原"
+   ],
+   "n_media": 1,
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94NW96NFd1U3RuYktxZDZFV0pvb3R1cEQ2VHZ3dU9rbERvSDlyb2g4eUpoU2hCY1kwTWdYYkVnYWJrcGxaekFZdVFWVEdFS2htemp3Q204Vl9SZlBDbTQ3OA?oc=5",
+   "when": "11/30 20:15",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "キオクシアHD",
+    "chg_pct": 12.38,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "３０日の動意株＞住友電工(ウエルスアドバイザー)",
+   "adjusted": false,
+   "score": 50,
+   "kind": "反応済み",
+   "tags": [
+    "保有・半導体"
+   ],
+   "media": [
+    "Yahoo!ファイナンス"
+   ],
+   "n_media": 1,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPckV6WW1yQTVlUTJ2QUZ4anI0UHY5T1RIajJRVUVOZ1dQWHZrQVhMMExjV2RpVEJycng1TDhSSFdJenBOY25wNVREQkNEaTZDNnBsNHU1WEtmM3N6SWs3V1Q5TjRTWGhEYjZiYWVOWkxyTm9lUnBPSU1XMkstdzRPdTVJN05DeDA?oc=5",
+   "when": "12/01 07:33",
+   "capped": true,
+   "breakdown": [
+    {
+     "rule": "市場の反応",
+     "points": 40
+    },
+    {
+     "rule": "保有・半導体に直結",
+     "points": 15
+    }
+   ],
+   "indicator": {
+    "name": "住友電工",
+    "chg_pct": 5.85,
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "headline": "株式会社プレナスに対する行政処分について公表しました。",
    "adjusted": false,
    "score": 20,
    "kind": "これから効く",
@@ -4408,84 +4745,15 @@
     "不祥事・訴訟"
    ],
    "media": [
-    "NHK"
+    "金融庁"
    ],
    "n_media": 1,
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82772",
-   "when": "11/27 20:36",
+   "url": "https://www.fsa.go.jp/news/r8/shouken/20261130/20261130.html",
+   "when": "11/30 15:30",
    "capped": false,
    "breakdown": [
     {
      "rule": "イベント種類:scandal",
-     "points": 20
-    }
-   ],
-   "indicator": null
-  },
-  {
-   "headline": "ミンカブ 不正アクセス受け一部顧客の資産額など漏えい可能性",
-   "adjusted": false,
-   "score": 20,
-   "kind": "これから効く",
-   "tags": [
-    "不祥事・訴訟"
-   ],
-   "media": [
-    "NHK"
-   ],
-   "n_media": 1,
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82769",
-   "when": "11/27 21:06",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:scandal",
-     "points": 20
-    }
-   ],
-   "indicator": null
-  },
-  {
-   "headline": "三菱造船所じん肺集団訴訟 第3陣 賠償命令が確定 最高裁",
-   "adjusted": false,
-   "score": 20,
-   "kind": "これから効く",
-   "tags": [
-    "不祥事・訴訟"
-   ],
-   "media": [
-    "NHK"
-   ],
-   "n_media": 1,
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82821",
-   "when": "11/28 05:19",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:scandal",
-     "points": 20
-    }
-   ],
-   "indicator": null
-  },
-  {
-   "headline": "今週の通期【業績上方修正】銘柄一覧 (11/24～11/27 発表分)",
-   "adjusted": false,
-   "score": 20,
-   "kind": "これから効く",
-   "tags": [
-    "決算修正"
-   ],
-   "media": [
-    "株探"
-   ],
-   "n_media": 1,
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jWUs3TWNnMXFBaWc4M0oyR1ItdmZXTWFxSC1DbTk0VU1XQW9UV3lTT1hyRm85V3U4WWNkZGRDQlNUMDlRVkpmSXJoYnktX0NlQlZCMlh6bWlxc3MxQl9nSA?oc=5",
-   "when": "11/28 20:30",
-   "capped": false,
-   "breakdown": [
-    {
-     "rule": "イベント種類:earnings_revision",
      "points": 20
     }
    ],
