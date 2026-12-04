@@ -1,0 +1,155 @@
+//@version=6
+// トレンド寿命フォーキャスト
+// ---------------------------------------------------------------------------
+// HMA(ハル移動平均)の傾きでトレンドを判定し、
+//   緑 = 上昇トレンド / オレンジ = 下降トレンド
+// 過去に終わったトレンドの継続本数を方向別に記録して、
+//   Real Length     … 今のトレンドが何本目か
+//   Probable Length … 過去N本の平均(または中央値)= 「このくらいで終わりやすい」本数
+// をチャート上とテーブルに出す。
+//
+// 注意
+// - Probable Length は過去N本の単純な平均/中央値であって予測モデルではない。
+//   テーブルの「標準偏差」が平均に近いほど、その本数は当てにならない。
+// - 確定足で判定する。未確定足ではHMAの傾きが反転→戻ることがある(アラートは足確定で使う)。
+// - 最初のトレンドはデータ開始前から続いている可能性があるので集計に入れない。
+// ---------------------------------------------------------------------------
+indicator("トレンド寿命フォーキャスト", "TLF", overlay = true, max_labels_count = 500, max_lines_count = 500)
+
+// ---- 入力 ------------------------------------------------------------------
+grpT = "トレンド判定"
+src  = input.source(close, "ソース", group = grpT)
+len  = input.int(50, "平滑化期間 (HMA)", minval = 2, group = grpT, tooltip = "大きいほどトレンドが長く・少なくなる")
+
+grpS      = "統計"
+nHist     = input.int(10, "集計するトレンド数", minval = 2, maxval = 50, group = grpS)
+useMedian = input.bool(false, "平均ではなく中央値を使う", group = grpS, tooltip = "外れ値(極端に長いトレンド)に引っ張られにくい")
+
+grpV      = "表示"
+showTable = input.bool(true, "履歴テーブル", group = grpV)
+tblPos    = input.string("右下", "テーブル位置", options = ["右上", "右下", "左上", "左下"], group = grpV)
+showProj  = input.bool(true, "予測本数の投影線", group = grpV)
+showLbl   = input.bool(true, "トレンド開始ラベル", group = grpV)
+upCol     = input.color(#26A69A, "上昇色", group = grpV)
+dnCol     = input.color(#F57C00, "下降色", group = grpV)
+
+// ---- トレンド判定 ----------------------------------------------------------
+float ma = ta.hma(src, len)
+
+var int   dir        = 0      // 1=上昇 / -1=下降 / 0=未確定
+var int   startBar   = na
+var float startPrice = na
+var bool  startReal  = false  // 本物の転換から始まったトレンドか(データ先頭の途中参加はfalse)
+var array<int> upHist = array.new<int>()
+var array<int> dnHist = array.new<int>()
+
+int prevDir = dir
+if not na(ma) and not na(ma[1])
+    if ma > ma[1]
+        dir := 1
+    else if ma < ma[1]
+        dir := -1
+bool flipped = dir != prevDir and dir != 0
+
+var label lbNow = na
+if flipped
+    // 終わったトレンドの本数を記録(転換した足は新トレンド側に数える)
+    if prevDir != 0 and startReal
+        int done = bar_index - startBar
+        if prevDir == 1
+            upHist.push(done)
+            if upHist.size() > nHist
+                upHist.shift()
+        else
+            dnHist.push(done)
+            if dnHist.size() > nHist
+                dnHist.shift()
+    startReal  := prevDir != 0
+    startBar   := bar_index
+    startPrice := ma
+    if showLbl
+        lbNow := label.new(bar_index, ma, "", style = dir == 1 ? label.style_label_up : label.style_label_down,
+                           color = color(na), textcolor = dir == 1 ? upCol : dnCol, size = size.small)
+
+// ---- 統計 ------------------------------------------------------------------
+f_center(array<int> a) =>
+    float r = na
+    if a.size() > 0
+        r := useMedian ? float(a.median()) : a.avg()
+    r
+
+f_sd(array<int> a) =>
+    a.size() > 1 ? a.stdev() : na
+
+float upC  = f_center(upHist)
+float dnC  = f_center(dnHist)
+float curC = dir == 1 ? upC : dir == -1 ? dnC : na
+int   prob    = na(curC) ? na : math.round(curC)
+int   elapsed = na(startBar) ? na : bar_index - startBar + 1
+
+// ---- 描画 ------------------------------------------------------------------
+color lineCol = dir == 1 ? upCol : dir == -1 ? dnCol : color.gray
+plot(ma, "トレンドライン", color = lineCol, linewidth = 3)
+
+if showLbl and not na(lbNow) and not na(elapsed)
+    string head = dir == 1 ? "Trend ↑" : "Trend ↓"
+    string tail = na(prob) ? "" : " / " + str.tostring(prob)
+    lbNow.set_text(head + "\nReal Length: " + str.tostring(elapsed) + tail)
+
+var line  lnProj = na
+var label lbProj = na
+if barstate.islast
+    line.delete(lnProj)
+    label.delete(lbProj)
+    if showProj and not na(prob) and not na(startBar)
+        color c      = dir == 1 ? upCol : dnCol
+        int   endBar = math.min(startBar + prob - 1, bar_index + 499)
+        int   remain = prob - elapsed
+        string rest  = remain > 0 ? "残り " + str.tostring(remain) + " 本" : "予測超過 +" + str.tostring(-remain) + " 本"
+        lnProj := line.new(startBar, startPrice, endBar, startPrice, color = c, style = line.style_dashed, width = 2)
+        lbProj := label.new(endBar, startPrice, "Probable Length " + str.tostring(prob) + "\n" + rest,
+                            style = label.style_label_left, color = c, textcolor = color.white, size = size.small)
+
+// ---- テーブル ---------------------------------------------------------------
+tPos = switch tblPos
+    "右上" => position.top_right
+    "左上" => position.top_left
+    "左下" => position.bottom_left
+    => position.bottom_right
+
+color tBg   = #131722
+color tTxt  = #D1D4DC
+color tSub  = #787B86
+var table tb = table.new(tPos, 3, 54, bgcolor = tBg, border_color = #2A2E39, border_width = 1)
+
+f_cell(int col, int row, string txt, color tc) =>
+    tb.cell(col, row, txt, text_color = tc, text_size = size.small, bgcolor = tBg)
+
+f_num(float x) =>
+    na(x) ? "-" : str.tostring(x, "#.0")
+
+if showTable and barstate.islast
+    f_cell(0, 0, "#", tSub)
+    f_cell(1, 0, "Trend ↑", upCol)
+    f_cell(2, 0, "Trend ↓", dnCol)
+    for i = 0 to nHist - 1
+        int iu = upHist.size() - 1 - i   // 1行目=直近
+        int id = dnHist.size() - 1 - i
+        f_cell(0, i + 1, str.tostring(i + 1), tSub)
+        f_cell(1, i + 1, iu >= 0 ? str.tostring(upHist.get(iu)) : "-", tTxt)
+        f_cell(2, i + 1, id >= 0 ? str.tostring(dnHist.get(id)) : "-", tTxt)
+    int r = nHist + 1
+    f_cell(0, r, useMedian ? "中央値" : "平均", tTxt)
+    f_cell(1, r, f_num(upC), upCol)
+    f_cell(2, r, f_num(dnC), dnCol)
+    f_cell(0, r + 1, "標準偏差", tSub)
+    f_cell(1, r + 1, f_num(f_sd(upHist)), tSub)
+    f_cell(2, r + 1, f_num(f_sd(dnHist)), tSub)
+    f_cell(0, r + 2, "現在", tTxt)
+    f_cell(1, r + 2, dir == 1 ? str.tostring(elapsed) + (na(prob) ? "" : " / " + str.tostring(prob)) : "", upCol)
+    f_cell(2, r + 2, dir == -1 ? str.tostring(elapsed) + (na(prob) ? "" : " / " + str.tostring(prob)) : "", dnCol)
+
+// ---- アラート ---------------------------------------------------------------
+alertcondition(flipped and dir == 1, "上昇トレンド開始", "TLF: 上昇トレンドに転換")
+alertcondition(flipped and dir == -1, "下降トレンド開始", "TLF: 下降トレンドに転換")
+alertcondition(not na(prob) and elapsed == prob, "予測本数に到達", "TLF: 経過本数がProbable Lengthに到達")
