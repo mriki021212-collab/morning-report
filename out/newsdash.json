@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T07:30:04+09:00",
+  "generated_at": "2026-12-11T16:10:03+09:00",
   "markets": [
     {
       "name": "日経平均",
       "code": "^N225",
-      "close": 59354.9883,
-      "chg_pct": -1.0953,
-      "as_of": "2026-12-09",
-      "age_bdays": 2,
-      "stale": true,
-      "stale_warning": "最新確定値が2営業日前(2026-12-09)。yfinance無料データの欠損/未確定のため、直近の実勢と乖離する場合がある。"
+      "close": 57564.6094,
+      "chg_pct": -3.7607,
+      "as_of": "2026-12-11",
+      "age_bdays": 0,
+      "stale": false,
+      "stale_warning": null
     },
     {
       "name": "TOPIX",
@@ -23,10 +23,10 @@
     {
       "name": "ドル円",
       "code": "JPY=X",
-      "close": 161.542,
-      "chg_pct": 0.5027,
-      "as_of": "2026-12-10",
-      "age_bdays": 1,
+      "close": 161.374,
+      "chg_pct": 0.1738,
+      "as_of": "2026-12-11",
+      "age_bdays": 0,
       "stale": false,
       "stale_warning": null
     },
@@ -63,8 +63,8 @@
     {
       "name": "SOX指数",
       "code": "^SOX",
-      "close": 8794.9453,
-      "chg_pct": -4.6943,
+      "close": 8794.9502,
+      "chg_pct": -4.6942,
       "as_of": "2026-12-10",
       "age_bdays": 1,
       "stale": false,
@@ -73,10 +73,10 @@
     {
       "name": "WTI原油",
       "code": "CL=F",
-      "close": 81.37,
-      "chg_pct": -0.7804,
-      "as_of": "2026-12-10",
-      "age_bdays": 1,
+      "close": 79.0,
+      "chg_pct": -3.5527,
+      "as_of": "2026-12-11",
+      "age_bdays": 0,
       "stale": false,
       "stale_warning": null
     },
@@ -92,14 +92,14 @@
     }
   ],
   "jgb": {
-    "base_date": "2026-12-09",
-    "age_days": 2,
+    "base_date": "2026-12-10",
+    "age_days": 1,
     "curve": {
-      "2年": 1.822,
-      "5年": 2.088,
-      "10年": 2.694,
-      "20年": 3.623,
-      "30年": 3.951,
+      "2年": 1.823,
+      "5年": 2.086,
+      "10年": 2.681,
+      "20年": 3.61,
+      "30年": 3.947,
       "40年": 4.006
     },
     "stale": false
@@ -107,6 +107,97 @@
   "headlines": {
     "status": "ok",
     "items": [
+      {
+        "title": "台湾株11日　大幅反落　米半導体株安を嫌気　TSMCは5%弱下落",
+        "link": "https://www.nikkei.com/article/DGXZQOFL115AS0R11C26A2000000/",
+        "source": "日経 速報",
+        "category": "主要・速報",
+        "published": "2026-12-11T14:45",
+        "tier": "高",
+        "score": 7,
+        "hits": [
+          "TSMC",
+          "半導体"
+        ]
+      },
+      {
+        "title": "日経平均株価 一時2000円以上値下がり AI関連などに売り注文",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+        "source": "NHK 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T13:24",
+        "tier": "高",
+        "score": 13,
+        "hits": [
+          "日経平均",
+          "株価",
+          "半導体",
+          "AI",
+          "市場",
+          "投資"
+        ]
+      },
+      {
+        "title": "日銀 17日から金融政策決定会合 利上げの方向で議論へ",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90032",
+        "source": "NHK 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T12:08",
+        "tier": "高",
+        "score": 16,
+        "hits": [
+          "日銀",
+          "利上げ",
+          "政策金利",
+          "金利",
+          "物価",
+          "金融"
+        ]
+      },
+      {
+        "title": "日経平均株価、一時２０００円超下落…米国でＡＩ関連投資滞るとの懸念強まる",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00113/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T11:51",
+        "tier": "高",
+        "score": 7,
+        "hits": [
+          "日経平均",
+          "株価",
+          "投資"
+        ]
+      },
+      {
+        "title": "日経平均株価、一時２０００円超下落…５万７８００円台で推移",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00074/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T09:22",
+        "tier": "高",
+        "score": 6,
+        "hits": [
+          "日経平均",
+          "株価"
+        ]
+      },
+      {
+        "title": "エヌビディアが出資するネオクラウド企業､資金難でアンソロピック向けデータセンターの建設を一時停止 | 政治・経済・投資 | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/967335?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T08:30",
+        "tier": "高",
+        "score": 10,
+        "hits": [
+          "出資",
+          "AI",
+          "データセンター",
+          "クラウド",
+          "経済",
+          "企業"
+        ]
+      },
       {
         "title": "円相場 一時1ドル＝161円台後半に 約4か月半ぶり円安水準",
         "link": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
@@ -127,8 +218,8 @@
       {
         "title": "ダウ平均5万ドル割れ 約2週間ぶり FRB早期追加利上げ警戒",
         "link": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
-        "source": "NHK 主要",
-        "category": "主要・速報",
+        "source": "NHK 経済",
+        "category": "マーケット・経済",
         "published": "2026-12-11T07:17",
         "tier": "高",
         "score": 13,
@@ -139,46 +230,6 @@
           "AI",
           "市場",
           "投資"
-        ]
-      },
-      {
-        "title": "米物価、年明けに迫る「価格改定ショック」　インフレ高止まりの公算",
-        "link": "https://www.nikkei.com/article/DGXZQOGN110190R11C26A2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T07:05",
-        "tier": "高",
-        "score": 6,
-        "hits": [
-          "インフレ",
-          "物価"
-        ]
-      },
-      {
-        "title": "NVIDIA、「半導体レンタル」で密輸防止　海外企業を想定か",
-        "link": "https://www.nikkei.com/article/DGXZQOGN10D3S0Q6A211C2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:12",
-        "tier": "高",
-        "score": 8,
-        "hits": [
-          "NVIDIA",
-          "半導体",
-          "企業"
-        ]
-      },
-      {
-        "title": "日経平均先物、大取の夜間取引で下落　1730円安の5万8300円",
-        "link": "https://www.nikkei.com/article/DGXZQOFL1102L0R11C26A2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:11",
-        "tier": "高",
-        "score": 6,
-        "hits": [
-          "円安",
-          "日経平均"
         ]
       },
       {
@@ -198,48 +249,6 @@
         ]
       },
       {
-        "title": "東エレクCFO、27年の半導体装置市場「自律型AI普及などで3割増」",
-        "link": "https://www.nikkei.com/article/DGXZQOUB086GC0Y6A201C2000000/",
-        "source": "日経 ビジネス",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T05:00",
-        "tier": "高",
-        "score": 6,
-        "hits": [
-          "半導体",
-          "AI",
-          "市場"
-        ]
-      },
-      {
-        "title": "「住宅」は8年ぶりに首位交代、日建設計が新たな王者へ",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03809/102700012/",
-        "source": "日経クロステック",
-        "category": "テクノロジー",
-        "published": "2026-12-11T05:00",
-        "tier": "高",
-        "score": 6,
-        "hits": [
-          "決算",
-          "上場",
-          "企業"
-        ]
-      },
-      {
-        "title": "工作機械再編はどうなるのか、DMG森・牧野・ニデック系のトップに聞く",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03829/112000005/",
-        "source": "日経クロステック",
-        "category": "テクノロジー",
-        "published": "2026-12-11T05:00",
-        "tier": "高",
-        "score": 6,
-        "hits": [
-          "TOB",
-          "再編",
-          "受注"
-        ]
-      },
-      {
         "title": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
         "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/",
         "source": "日経クロステック",
@@ -254,20 +263,16 @@
         ]
       },
       {
-        "title": "米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89884",
-        "source": "NHK 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-11T02:19",
+        "title": "ラピダス小池社長、NVIDIAと「自律型半導体工場」　製品に近い後工程品も",
+        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120900007/",
+        "source": "日経クロステック",
+        "category": "テクノロジー",
+        "published": "2026-12-11T05:00",
         "tier": "高",
-        "score": 19,
+        "score": 7,
         "hits": [
-          "FRB",
-          "利上げ",
-          "為替",
-          "株価",
-          "相場",
-          "物価"
+          "NVIDIA",
+          "半導体"
         ]
       },
       {
@@ -284,122 +289,149 @@
         ]
       },
       {
-        "title": "１１月の米消費者物価指数、３・７％上昇…インフレ率の高止まりに懸念",
-        "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00457/",
-        "source": "読売 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T22:54",
-        "tier": "高",
-        "score": 6,
+        "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+        "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
+        "source": "日経クロステック",
+        "category": "テクノロジー",
+        "published": "2026-12-11T15:30",
+        "tier": "中",
+        "score": 4,
         "hits": [
-          "インフレ",
-          "物価"
+          "提携",
+          "AI"
         ]
       },
       {
-        "title": "東北企業の10〜12月景況感、2期連続プラス　AI・半導体関連堅調",
-        "link": "https://www.nikkei.com/article/DGXZQOCC107I70Q6A211C2000000/",
-        "source": "日経 政治・経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T18:00",
-        "tier": "高",
-        "score": 6,
+        "title": "ツルハHD株が一段高　JPモルガン証券は目標株価引き上げ",
+        "link": "https://www.nikkei.com/article/DGXZQOFL114IY0R11C26A2000000/",
+        "source": "日経 速報",
+        "category": "主要・速報",
+        "published": "2026-12-11T14:49",
+        "tier": "中",
+        "score": 4,
+        "hits": [
+          "株価",
+          "証券"
+        ]
+      },
+      {
+        "title": "韓国、半導体分野で日本企業の投資誘致　都内で説明会",
+        "link": "https://www.nikkei.com/article/DGXZQOGM111NK0R11C26A2000000/",
+        "source": "日経 ビジネス",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T13:34",
+        "tier": "中",
+        "score": 5,
         "hits": [
           "半導体",
-          "AI",
-          "企業"
-        ]
-      },
-      {
-        "title": "防衛費60兆円台後半 2031年度にGDP3％程度の案を軸に調整",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
-        "source": "NHK 主要",
-        "category": "主要・速報",
-        "published": "2026-12-11T07:26",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "GDP",
-          "政府"
-        ]
-      },
-      {
-        "title": "「友人がみんな家を買ってるけど、これから値下がりするから損ですよね？だから買わないほうがいいですよね？」 - インフレ時代は家を買え",
-        "link": "https://diamond.jp/articles/-/405570",
-        "source": "ダイヤモンド",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T07:25",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "インフレ",
+          "企業",
           "投資"
         ]
       },
       {
-        "title": "社長に｢みそ汁の具｣を聞かれた社員が\"リストラの前兆\"と大騒ぎ…だが真相は　漫画｢クールなふたりは見かけによらない｣ | ライフ | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/966910?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T07:00",
+        "title": "中国のWTO加盟25年　米高関税政策で自由貿易の擁護者強調、巨額貿易黒字が摩擦の火種",
+        "link": "https://www.sankei.com/article/20261211-BUP5RCR42NOWPAKNVTW7SV6EME/",
+        "source": "産経 国際",
+        "category": "国際・政治",
+        "published": "2026-12-11T12:09",
         "tier": "中",
-        "score": 3,
+        "score": 5,
         "hits": [
-          "リストラ",
-          "経済"
+          "関税",
+          "税",
+          "貿易"
         ]
       },
       {
-        "title": "NY株売買交錯、3ドル安　米利上げめぐり「売り注文」と「買い注文」評価分かれる",
-        "link": "https://www.sankei.com/article/20261211-P5EZ3OR6KVPN5KOKHVM22GKOUA/",
+        "title": "「事業の在り方変える」米エヌビディアCEO AI半導体提供を貸し出し式、対中流出防止",
+        "link": "https://www.sankei.com/article/20261211-52CQIMX6C5NZ7BKPDH6BO3SC5Y/",
         "source": "産経 経済",
         "category": "マーケット・経済",
-        "published": "2026-12-11T06:53",
+        "published": "2026-12-11T11:51",
         "tier": "中",
-        "score": 3,
+        "score": 5,
         "hits": [
-          "利上げ"
+          "半導体",
+          "AI"
         ]
       },
       {
-        "title": "Netflix｢日本への投資拡大｣も､手放しで喜べないワケ…『イカゲーム』大ヒットの韓国では\"深刻なジレンマ\"が起きていた | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967282?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "title": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
+        "source": "NHK 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T11:30",
+        "tier": "中",
+        "score": 3,
+        "hits": [
+          "半導体"
+        ]
+      },
+      {
+        "title": "〈エヌビディア事件の深淵〉アリス･フアン夫婦が築いたメガスピード帝国の落日､社内抗争の果てに｢第3の男｣が経営奪う | 政治・経済・投資 | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/967330?utm_source=rss&utm_medium=http&utm_campaign=link_back",
         "source": "東洋経済",
         "category": "企業・ビジネス",
-        "published": "2026-12-11T06:45",
+        "published": "2026-12-11T11:30",
         "tier": "中",
         "score": 3,
         "hits": [
           "経済",
-          "産業",
-          "投資"
+          "投資",
+          "輸出"
         ]
       },
       {
-        "title": "楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？ - 今週もナナメに考えた　鈴木貴博",
-        "link": "https://diamond.jp/articles/-/405576",
-        "source": "ダイヤモンド",
+        "title": "｢金融､自動車､電子部品の動きは?｣｢情報はどう得てる?｣東洋経済の記者･編集者6人が明かすニュースの裏側･記者の視点 | キャリア・教育 | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966642?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
         "category": "企業・ビジネス",
-        "published": "2026-12-11T06:30",
+        "published": "2026-12-11T09:00",
         "tier": "中",
         "score": 3,
         "hits": [
           "経済",
           "市場",
-          "証券"
+          "金融"
         ]
       },
       {
-        "title": "NYダウ急落1586ドル安　データセンター建設停止、キャタピラー8%安",
-        "link": "https://www.nikkei.com/article/DGXZQOGN10CTI0Q6A211C2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:24",
+        "title": "米タイム誌「ことしの人」にアンソロピックのアモデイCEO",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
+        "source": "NHK 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T07:57",
         "tier": "中",
-        "score": 5,
+        "score": 3,
         "hits": [
-          "ダウ",
-          "データセンター"
+          "AI",
+          "企業"
+        ]
+      },
+      {
+        "title": "オルカンで「分散投資しているつもり」の人が陥る落とし穴 - すごい分散投資",
+        "link": "https://diamond.jp/articles/-/405277",
+        "source": "ダイヤモンド",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T07:35",
+        "tier": "中",
+        "score": 3,
+        "hits": [
+          "投資",
+          "金融",
+          "銀行"
+        ]
+      },
+      {
+        "title": "ＮＹダウ終値、１５８６ドル安の４万９１４８ドル…約３週間ぶりの安値水準",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00063/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T06:50",
+        "tier": "中",
+        "score": 3,
+        "hits": [
+          "ダウ"
         ]
       },
       {
@@ -413,101 +445,6 @@
         "hits": [
           "AI",
           "経済"
-        ]
-      },
-      {
-        "title": "NVIDIA、CEO報酬1ドルの奇策　過去の導入企業は株安の傾向",
-        "link": "https://www.nikkei.com/article/DGXZQOGN10CPJ0Q6A211C2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:21",
-        "tier": "中",
-        "score": 5,
-        "hits": [
-          "NVIDIA",
-          "企業"
-        ]
-      },
-      {
-        "title": "｢若手はデジタルネイティブだから大丈夫｣は大間違い…《議事録もメールもAI任せ》では\"判断できる中堅社員\"が育たない | ライフ | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967045?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:15",
-        "tier": "中",
-        "score": 3,
-        "hits": [
-          "AI",
-          "経済"
-        ]
-      },
-      {
-        "title": "NVIDIA密輸疑惑、相関図から浮かぶ抜け道　深まる謎を総ざらい",
-        "link": "https://www.nikkei.com/article/DGXZQOGN094IE0Z01C26A2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:05",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "NVIDIA"
-        ]
-      },
-      {
-        "title": "エヌビディアのジェンスン･フアンが隠していた｢税金逃れ｣　メタのマーク･ザッカーバーグも頼る手法の中身 | 政治・経済・投資 | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967294?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "中",
-        "score": 5,
-        "hits": [
-          "AI",
-          "経済",
-          "投資",
-          "税"
-        ]
-      },
-      {
-        "title": "〈スニーカー戦国時代〉戦略ミスの裏で加速した｢ナイキ離れ｣の実態…業界ピラミッドに変化？王者はシェア奪還なるか | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967084?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "中",
-        "score": 5,
-        "hits": [
-          "シェア",
-          "経済",
-          "市場",
-          "投資"
-        ]
-      },
-      {
-        "title": "生命保険トップに聞く メットライフ生命 ディルク･オステイン社長｢最高の人材を獲得し力を引き出す環境を作る｣ | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/966878?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "中",
-        "score": 3,
-        "hits": [
-          "経済",
-          "保険",
-          "税"
-        ]
-      },
-      {
-        "title": "スペースX・テスラ統合破談が問う「創業者至上主義」　市場が一線",
-        "link": "https://www.nikkei.com/article/DGXZQOGN08CMN0Y6A201C2000000/",
-        "source": "日経 ビジネス",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T05:15",
-        "tier": "中",
-        "score": 3,
-        "hits": [
-          "統合",
-          "市場"
         ]
       },
       {
@@ -537,28 +474,29 @@
         ]
       },
       {
-        "title": "EC支援のACROVE荒井俊亮社長「AIは連続M&Aの追い風に」",
-        "link": "https://www.nikkei.com/article/DGXZQOUC027YD0S6A101C2000000/",
-        "source": "日経 ビジネス",
-        "category": "企業・ビジネス",
+        "title": "AWS、Claudeを顧客データセンターで利用可能に　AI基盤を構築・運用",
+        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
+        "source": "日経クロステック",
+        "category": "テクノロジー",
         "published": "2026-12-11T05:00",
         "tier": "中",
         "score": 4,
         "hits": [
-          "M&A",
-          "AI"
+          "AI",
+          "データセンター"
         ]
       },
       {
-        "title": "インフィニオン、次世代パワー半導体GaNの車載用途を開拓　「充電器から攻める」",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/120900055/",
+        "title": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
+        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/",
         "source": "日経クロステック",
         "category": "テクノロジー",
         "published": "2026-12-11T05:00",
         "tier": "中",
         "score": 3,
         "hits": [
-          "半導体"
+          "AI",
+          "規制"
         ]
       },
       {
@@ -575,16 +513,17 @@
         ]
       },
       {
-        "title": "事業承継税制の特例措置 10年間延長で調整",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89869",
-        "source": "NHK 経済",
+        "title": "中国共産党・政府、２７年の経済運営方針示す…欧米との貿易摩擦念頭に「輸入を適切に拡大」",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00015/",
+        "source": "読売 経済",
         "category": "マーケット・経済",
-        "published": "2026-12-10T22:29",
+        "published": "2026-12-11T00:42",
         "tier": "中",
-        "score": 3,
+        "score": 4,
         "hits": [
-          "企業",
-          "税",
+          "経済",
+          "貿易",
+          "輸入",
           "政府"
         ]
       },
@@ -603,74 +542,6 @@
         ]
       },
       {
-        "title": "防衛費5年70兆円視野　安保関連80兆円超、13年度GDP比3％　11日にも首相指示",
-        "link": "https://www.sankei.com/article/20261210-JHSLLO7JJZOVPE5DV67KWUKIKA/",
-        "source": "産経 政治",
-        "category": "国際・政治",
-        "published": "2026-12-10T21:04",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "GDP",
-          "首相"
-        ]
-      },
-      {
-        "title": "中国、AI実装を「深く推進」　党・政府が来年の経済方針　米国のハイテク規制に対抗姿勢",
-        "link": "https://www.sankei.com/article/20261210-6SODJ27Q5BJFFGTHJQC52FJ34Y/?outputType=asynd",
-        "source": "産経 国際",
-        "category": "国際・政治",
-        "published": "2026-12-10T20:37",
-        "tier": "中",
-        "score": 5,
-        "hits": [
-          "AI",
-          "経済",
-          "政府",
-          "規制"
-        ]
-      },
-      {
-        "title": "EVに追加課税、重量別で年4000円台から　2028年導入へ政府案",
-        "link": "https://www.nikkei.com/article/DGXZQOUA290XF0Z21C26A1000000/",
-        "source": "日経 政治・経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T20:16",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "EV",
-          "税",
-          "政府"
-        ]
-      },
-      {
-        "title": "維新、防衛費70兆円確保を高市首相に要望　「安保関連経費」はGDP比3％程度に",
-        "link": "https://www.sankei.com/article/20261210-WQRPVOMOBZK65G5CVCPKQBZ2DA/?outputType=asynd-theme_defence-and-security",
-        "source": "産経 政治",
-        "category": "国際・政治",
-        "published": "2026-12-10T20:11",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "GDP",
-          "首相"
-        ]
-      },
-      {
-        "title": "「防衛国債」高市首相は決断を　年5兆円で防衛費増額に対応可能　客員編集委員・田村秀男",
-        "link": "https://www.sankei.com/article/20261210-KJMFDBJ3LBKGHBAEHFSRJLA42M/?outputType=asynd",
-        "source": "産経 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T19:38",
-        "tier": "中",
-        "score": 4,
-        "hits": [
-          "国債",
-          "首相"
-        ]
-      },
-      {
         "title": "自民経済安保推進本部が提言とりまとめ、データセンターやクラウド事業者の安全審査制度創設も訴え",
         "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00327/",
         "source": "読売 政治",
@@ -685,132 +556,59 @@
         ]
       },
       {
-        "title": "読売３３３終値、３８２円高の５万１７８８円…２日連続で上昇",
-        "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00310/",
-        "source": "読売 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T18:28",
-        "tier": "中",
-        "score": 3,
-        "hits": [
-          "円高"
-        ]
-      },
-      {
-        "title": "東建コーポレーション サイバー攻撃受け今月の決算発表を延期",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89650",
-        "source": "NHK 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T17:39",
-        "tier": "中",
-        "score": 3,
-        "hits": [
-          "決算"
-        ]
-      },
-      {
-        "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+        "title": "【ライブ】楽天証券 社長会見 顧客の資産情報漏えい発覚後初",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
         "source": "NHK 主要",
         "category": "主要・速報",
-        "published": "2026-12-11T07:15",
+        "published": "2026-12-11T16:01",
         "tier": "低",
         "score": 1,
         "hits": [
-          "税"
+          "証券"
         ]
       },
       {
-        "title": "《永野芽郁》\"配信の女王\"戦略で再ブレイクの兆し…ネトフリ主演作が国内1位の好発進､元テレビ局社員が見る｢再起の道｣ | ライフ | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967180?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T07:15",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "経済"
-        ]
-      },
-      {
-        "title": "NY債券、長期債続伸　10年債利回り4.91%　AI株安で安全資産需要",
-        "link": "https://www.nikkei.com/article/DGXZQOFL110470R11C26A2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T07:08",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "AI"
-        ]
-      },
-      {
-        "title": "米主要小売り、AIやヒット玩具でつかの間の春　先行き不安根強く",
-        "link": "https://www.nikkei.com/article/DGXZQOGN100BQ0Q6A211C2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T07:02",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "AI"
-        ]
-      },
-      {
-        "title": "深夜3時に鳴ったチャイム…突然の訪問者が差し出してきたノートの中身 漫画｢夢なし先生の進路指導｣（第9集 第76話） | ライフ | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/965704?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T07:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "経済"
-        ]
-      },
-      {
-        "title": "「AIに仕事を奪われる」…就活中の子どもが口に出したら、親がまっ先にやるべきこと - 親と子の「就活最前線」",
-        "link": "https://diamond.jp/articles/-/404584",
-        "source": "ダイヤモンド",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T07:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "AI"
-        ]
-      },
-      {
-        "title": "世界一流がトラブル対処のときに使う言葉とは？【世界一流の口癖＃17】 - その仕事、スケールするの？",
-        "link": "https://diamond.jp/articles/-/403485",
-        "source": "ダイヤモンド",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T07:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "企業"
-        ]
-      },
-      {
-        "title": "EU首脳会議が1月に延期　スペイン首相の退陣見通しで、中期予算案の年内合意先送り",
-        "link": "https://www.sankei.com/article/20261211-DIRZILIQ3FJ73GQZZFQMWC7O2A/",
-        "source": "産経 国際",
+        "title": "韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90170",
+        "source": "NHK 国際",
         "category": "国際・政治",
-        "published": "2026-12-11T06:55",
+        "published": "2026-12-11T15:41",
         "tier": "低",
-        "score": 2,
+        "score": 1,
         "hits": [
-          "予算",
+          "大統領"
+        ]
+      },
+      {
+        "title": "群馬県議会、12月補正予算案を可決　クマ対策など4億円追加",
+        "link": "https://www.nikkei.com/article/DGXZQOCC10ABQ0Q6A211C2000000/",
+        "source": "日経 速報",
+        "category": "主要・速報",
+        "published": "2026-12-11T15:16",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "予算"
+        ]
+      },
+      {
+        "title": "アイゼンコット新首相“ガザ和平計画を尊重し完全に実施する”",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
+        "source": "NHK 国際",
+        "category": "国際・政治",
+        "published": "2026-12-11T15:09",
+        "tier": "低",
+        "score": 1,
+        "hits": [
           "首相"
         ]
       },
       {
-        "title": "中国外相「対話と協議で意見の違いを処理」　フランス外相に、EUとの貿易摩擦を念頭",
-        "link": "https://www.sankei.com/article/20261211-UBCMH65W7JOYPNHCGP3YWYD7PI/",
-        "source": "産経 国際",
-        "category": "国際・政治",
-        "published": "2026-12-11T06:54",
+        "title": "対中貿易休戦「延長する」…トランプ氏、期間が焦点",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00132/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T15:00",
         "tier": "低",
         "score": 1,
         "hits": [
@@ -818,15 +616,384 @@
         ]
       },
       {
-        "title": "スペースX成長のカギは?　モーサテNY市場リポートでポイント整理",
-        "link": "https://www.nikkei.com/article/DGXZQODL101L90Q6A211C2000000/",
-        "source": "日経 速報",
+        "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+        "source": "NHK 主要",
         "category": "主要・速報",
-        "published": "2026-12-11T06:51",
+        "published": "2026-12-11T14:56",
         "tier": "低",
         "score": 1,
         "hits": [
-          "市場"
+          "税"
+        ]
+      },
+      {
+        "title": "十文字チキン四国、26年度末に阿波尾鶏撤退で調整　シェア3〜4割",
+        "link": "https://www.nikkei.com/article/DGXZQOCC112Z50R11C26A2000000/",
+        "source": "日経 速報",
+        "category": "主要・速報",
+        "published": "2026-12-11T14:40",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "シェア"
+        ]
+      },
+      {
+        "title": "楽天証券情報漏洩で楠社長が午後会見　原因や経緯を説明か",
+        "link": "https://www.sankei.com/article/20261211-VP3DA6IPPZPZDJ7IIJ4B2PCNQU/",
+        "source": "産経 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T13:39",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "証券"
+        ]
+      },
+      {
+        "title": "高市首相 来週G20サミット出席で“経済成長など取り組み訴え”",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de90100",
+        "source": "NHK 国際",
+        "category": "国際・政治",
+        "published": "2026-12-11T13:20",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "経済",
+          "首相"
+        ]
+      },
+      {
+        "title": "高市首相「文科相真摯に説明」　小泉防衛相「戦争を起こさせない防衛力整備」参院本会議",
+        "link": "https://www.sankei.com/article/20261211-KR2POVPOJVL2XHO3FP6OYN2A4E/",
+        "source": "産経 政治",
+        "category": "国際・政治",
+        "published": "2026-12-11T12:57",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "首相"
+        ]
+      },
+      {
+        "title": "「首相は顔洗い出直しを」立民の辻元清美氏　野党が政府・与党の会期延長方針を批判",
+        "link": "https://www.sankei.com/article/20261211-BUVSJTCEJFLAHEFB6MTFXMLRGU/",
+        "source": "産経 政治",
+        "category": "国際・政治",
+        "published": "2026-12-11T12:53",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "政府",
+          "首相"
+        ]
+      },
+      {
+        "title": "量子産業とは　次世代計算機を素材や創薬に応用",
+        "link": "https://www.nikkei.com/article/DGXZQOUC112HA0R11C26A2000000/",
+        "source": "日経 ビジネス",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T12:48",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "産業"
+        ]
+      },
+      {
+        "title": "楽天証券、情報漏洩巡り午後4時に記者会見　楠社長が原因や補償説明",
+        "link": "https://www.nikkei.com/article/DGXZQOUB110GP0R11C26A2000000/",
+        "source": "日経 ビジネス",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T12:45",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "証券"
+        ]
+      },
+      {
+        "title": "「素晴らしい仕事するだろう」トランプ氏　イスラエル新首相に祝意、ホワイトハウスへ招待",
+        "link": "https://www.sankei.com/article/20261211-3NWXBVUVSNOMBBSJMC6JQZ72MQ/",
+        "source": "産経 国際",
+        "category": "国際・政治",
+        "published": "2026-12-11T12:43",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "首相"
+        ]
+      },
+      {
+        "title": "【きょうのおはBiz 12/11】ホンダ新社長 49歳の開発部門出身者",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89956",
+        "source": "NHK 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T12:30",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "経済",
+          "企業"
+        ]
+      },
+      {
+        "title": "伊藤忠など4社、東南ア海運を1000億円で買収　エネルギー輸送網拡大",
+        "link": "https://www.nikkei.com/article/DGXZQOUC0447D0U6A201C2000000/",
+        "source": "日経 ビジネス",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T12:30",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "買収"
+        ]
+      },
+      {
+        "title": "「ガザの人道危機終息に期待」英バーナム首相　イスラエルのアイゼンコット新政権に声明",
+        "link": "https://www.sankei.com/article/20261211-POKRBRWVFVIBNKVJWBD2B4RZRI/",
+        "source": "産経 国際",
+        "category": "国際・政治",
+        "published": "2026-12-11T12:26",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "首相"
+        ]
+      },
+      {
+        "title": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/965412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T12:00",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "経済",
+          "企業"
+        ]
+      },
+      {
+        "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89963",
+        "source": "NHK 国際",
+        "category": "国際・政治",
+        "published": "2026-12-11T11:35",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "首相"
+        ]
+      },
+      {
+        "title": "2027年度税制改正、マンションの投機的取引抑制へ　最新記事まとめ",
+        "link": "https://www.nikkei.com/article/DGXZQOUA136P30T11C26A1000000/",
+        "source": "日経 政治・経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T11:10",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "税"
+        ]
+      },
+      {
+        "title": "子育ての悩みを相談する「現代の井戸端会議」　富国生命保険、複数企業のコミュニティ連携…",
+        "link": "https://www.sankei.com/article/20261211-SN2NPKBH4VBTXATFTYWICQLVNM/",
+        "source": "産経 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T11:00",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "企業",
+          "保険"
+        ]
+      },
+      {
+        "title": "〈ルポ〉日本の巨額ODAで開発が進むバングラデシュの漁村･･･｢我々はどうなるのか｣暮らしを失った住民たちの声 | 政治・経済・投資 | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/967270?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T11:00",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "経済",
+          "投資"
+        ]
+      },
+      {
+        "title": "骨太方針に｢近視予防｣が明記 眼科医･窪田良が語る､日本の近視対策が一歩前進した意味とは？ | キャリア・教育 | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966550?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T11:00",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "東京・世田谷区長選、4人目出馬表明　区議の桃野芳文氏、民泊規制公約　「反保坂」混戦か",
+        "link": "https://www.sankei.com/article/20261211-JJSLCGV6IJGZTNIR6E35AYGS7A/?outputType=asynd",
+        "source": "産経 政治",
+        "category": "国際・政治",
+        "published": "2026-12-11T10:42",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "規制"
+        ]
+      },
+      {
+        "title": "｢この工場はひどいですね｣と言われたマネジャーがトヨタ生産方式の達人に救いを求めたときに起きたこと | ビジネス | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966801?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T10:30",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "ＳＯＭＰＯホールディングス、田尻克至グループＣＦＯが社長昇格へ…傘下の損害保険ジャパンで企業風土改革",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00081/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T10:10",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "企業",
+          "保険"
+        ]
+      },
+      {
+        "title": "医療の現場でも週休3日制は機能するのか？　看護師や医師を悩ませる燃え尽きや退職への特効薬 | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966777?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T10:00",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "YouTubeで予習した人ほど…タイパ時代の｢車の買い方｣が9000人超の調査データで浮き彫りに | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966894?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T09:30",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "Amazonとは稼ぎ方が根本から違う…NetflixがWBCに150億円投じ､アメリカでは新規会員の獲得にこだわらないワケ | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966228?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T09:00",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "経済",
+          "企業"
+        ]
+      },
+      {
+        "title": "【実例】｢認知症グレーゾーン｣と認定された3人の患者が正常な状態へのUターンを成功させた\"それぞれのきっかけ\" | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/965188?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T08:45",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "｢古文なんて社会に出て何の役に立つ？｣と聞かれたら　実は現代の人間関係にも直結する､親も思わず納得の理由 | キャリア・教育 | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966612?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T08:30",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "\"コスメ屋のおばぁ達\"が伝授！若々しく見られるポイントメイク3カ条《ハイライトの入れ方･基本と応用》大人のメイク術 | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966574?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T08:15",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "中国車輸出、初の１０００万台突破…輸出先の貿易摩擦に懸念",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00004/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T08:05",
+        "tier": "低",
+        "score": 2,
+        "hits": [
+          "貿易",
+          "輸出"
+        ]
+      },
+      {
+        "title": "50代からの薄毛は｢加齢のせい｣だけではない…毎日しっかり洗っている人が見落としている｢NGヘアケア｣の正体 | ライフ | 東洋経済オンライン",
+        "link": "https://toyokeizai.net/articles/-/966431?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+        "source": "東洋経済",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T08:00",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "経済"
+        ]
+      },
+      {
+        "title": "「自分なんて、まだまだです…」仕事ができる人ほど自信を持てない、意外な理由 - 冷えた組織を熱くする リーダーの切り札",
+        "link": "https://diamond.jp/articles/-/405469",
+        "source": "ダイヤモンド",
+        "category": "企業・ビジネス",
+        "published": "2026-12-11T07:50",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "企業"
+        ]
+      },
+      {
+        "title": "消費税減税、外食割引クーポン発行…小規模農家には売上高の５・４％分を給付",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00033/",
+        "source": "読売 経済",
+        "category": "マーケット・経済",
+        "published": "2026-12-11T07:46",
+        "tier": "低",
+        "score": 1,
+        "hits": [
+          "税"
         ]
       },
       {
@@ -843,214 +1010,6 @@
         ]
       },
       {
-        "title": "イスラエル政権交代、新首相にアイゼンコット氏　ネタニヤフ氏は退陣",
-        "link": "https://www.nikkei.com/article/DGXZQOGR09CO60Z01C26A2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:34",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "首相"
-        ]
-      },
-      {
-        "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
-        "source": "NHK 主要",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:31",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "首相"
-        ]
-      },
-      {
-        "title": "｢ちいかわ｣はなぜ海外でも愛される？ グッズや映画に韓国人も熱狂…\"ファンタジー化した現実\"が現代人の心に響くワケ | ライフ | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967093?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:30",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "経済"
-        ]
-      },
-      {
-        "title": "NY商品、原油続落　エネルギー需要の鈍化を懸念　金反落",
-        "link": "https://www.nikkei.com/article/DGXZQOFL10CK50Q6A211C2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T06:21",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "原油"
-        ]
-      },
-      {
-        "title": "中国WTO加盟25年 拡大する貿易黒字で各国と摩擦も",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89872",
-        "source": "NHK 国際",
-        "category": "国際・政治",
-        "published": "2026-12-11T06:20",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "貿易"
-        ]
-      },
-      {
-        "title": "1泊30万円超にもなる《世界屈指の高級ホテル》を1500円で満喫できる！？…大阪･梅田で味わった｢庶民の贅沢｣ | ライフ | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/966941?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:05",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "経済"
-        ]
-      },
-      {
-        "title": "SMBC日興､ジェフリーズと挑む｢日本株事業ナンバーワン｣の野望･･･収益1000億円へ､吉岡社長が語る明確な勝ち筋 | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967122?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "経済"
-        ]
-      },
-      {
-        "title": "オリックス､髙橋CEOが語る｢1兆円目標｣に込めた想い…権限移譲で｢鵜飼｣経営に別れ､｢大企業病｣にも処方箋 | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/967087?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "経済",
-          "企業"
-        ]
-      },
-      {
-        "title": "〈戦後遺産のジレンマ〉国内で屈指｢巨大水力発電所｣丸ごと刷新プロジェクトの裏側　J-POWERが稼働70年施設を増強へ | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/966883?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "経済"
-        ]
-      },
-      {
-        "title": "保険代理店が本音で語る 顧客本位ですすめる生命保険ランキング | ビジネス | 東洋経済オンライン",
-        "link": "https://toyokeizai.net/articles/-/966882?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-        "source": "東洋経済",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T06:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "経済",
-          "保険"
-        ]
-      },
-      {
-        "title": "米当局、「バーゼル3」の米国版規則を最終決定　規制緩和に方向転換",
-        "link": "https://www.nikkei.com/article/DGXZQOGN0504G0V01C26A2000000/",
-        "source": "日経 速報",
-        "category": "主要・速報",
-        "published": "2026-12-11T05:44",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "規制"
-        ]
-      },
-      {
-        "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-        "source": "NHK 国際",
-        "category": "国際・政治",
-        "published": "2026-12-11T05:19",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "大統領"
-        ]
-      },
-      {
-        "title": "消費税減税　外食クーポン発行　支援…農家の減収　穴埋め給付",
-        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00033/",
-        "source": "読売 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "税"
-        ]
-      },
-      {
-        "title": "中国車輸出　初の１０００万台…国内冷え込み　貿易摩擦に懸念",
-        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00004/",
-        "source": "読売 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "貿易",
-          "輸出"
-        ]
-      },
-      {
-        "title": "ホンダCFO「四輪事業の投資、収入の範囲内で」　二輪収入使わず",
-        "link": "https://www.nikkei.com/article/DGXZQOUB02AKR0S6A201C2000000/",
-        "source": "日経 ビジネス",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "投資"
-        ]
-      },
-      {
-        "title": "日野自動車のアーリャ社長「三菱ふそうとの統合で規模を生かす」",
-        "link": "https://www.nikkei.com/article/DGXZQOUC168JU0W6A111C2000000/",
-        "source": "日経 ビジネス",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "統合"
-        ]
-      },
-      {
-        "title": "三井不動産、日本橋に量子産業拠点　企業や研究者集め事業化後押し",
-        "link": "https://www.nikkei.com/article/DGXZQOUC085Q00Y6A201C2000000/",
-        "source": "日経 ビジネス",
-        "category": "企業・ビジネス",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "企業",
-          "産業"
-        ]
-      },
-      {
         "title": "NTT、IOWN構想を月まで延長　量子コンピューターやロボにも光",
         "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01819/00055/",
         "source": "日経クロステック",
@@ -1063,8 +1022,8 @@
         ]
       },
       {
-        "title": "休眠工場を次の事業に変える中国、求められる日系サプライヤーの視点とは",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02967/120700028/",
+        "title": "CO2吸収・固定コンクリート、JIS制定で定量評価　クレジット取得に弾み",
+        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02854/",
         "source": "日経クロステック",
         "category": "テクノロジー",
         "published": "2026-12-11T05:00",
@@ -1075,39 +1034,27 @@
         ]
       },
       {
-        "title": "日本が賭けるペロブスカイト太陽電池、期待先行で過熱も",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02443/120700191/",
+        "title": "フリーソフトで必要機能を「ちょい足し」　ポータブル版はインストール不要",
+        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03821/110600001/",
         "source": "日経クロステック",
         "category": "テクノロジー",
         "published": "2026-12-11T05:00",
         "tier": "低",
         "score": 2,
         "hits": [
-          "電池"
+          "統合"
         ]
       },
       {
-        "title": "ホンダ、中国仕様「アヴァンシア」にモメンタ初採用　日産も「NX7」で",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03367/120800056/",
-        "source": "日経クロステック",
-        "category": "テクノロジー",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "EV"
-        ]
-      },
-      {
-        "title": "韓国・仁川空港、第3ターミナルと第5滑走路の建設を検討…全国の空港開発に16兆4000億ウォン",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02407/120900109/",
+        "title": "約40自治体でマイナカード署名用証明書が意図せず失効、本人確認に影響",
+        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00989/120700226/",
         "source": "日経クロステック",
         "category": "テクノロジー",
         "published": "2026-12-11T05:00",
         "tier": "低",
         "score": 1,
         "hits": [
-          "政府"
+          "税"
         ]
       },
       {
@@ -1148,31 +1095,6 @@
         ]
       },
       {
-        "title": "参院自民　野党崩せず　国会２３日まで調整…消費税減税法案　採決難航",
-        "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00512/",
-        "source": "読売 政治",
-        "category": "国際・政治",
-        "published": "2026-12-11T05:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "税"
-        ]
-      },
-      {
-        "title": "トランプ大統領 中国との貿易摩擦「休戦」延長の意向",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261211de89918",
-        "source": "NHK 国際",
-        "category": "国際・政治",
-        "published": "2026-12-11T04:43",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "貿易",
-          "大統領"
-        ]
-      },
-      {
         "title": "全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ",
         "link": "https://news.web.nhk/newsweb/na/nd-20261210de89901",
         "source": "NHK 経済",
@@ -1197,111 +1119,15 @@
         ]
       },
       {
-        "title": "「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
-        "source": "NHK 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T23:40",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "銀行"
-        ]
-      },
-      {
-        "title": "全国銀行個人信用情報センターで情報漏えいか、一部は借り入れ情報も漏れた可能性",
-        "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00452/",
+        "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい",
+        "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00013/",
         "source": "読売 経済",
         "category": "マーケット・経済",
-        "published": "2026-12-10T22:45",
+        "published": "2026-12-11T00:15",
         "tier": "低",
         "score": 1,
         "hits": [
-          "銀行"
-        ]
-      },
-      {
-        "title": "極右AfD州首相出席に冷淡　独会議で各州トップ　準備会合への参加も認められず",
-        "link": "https://www.sankei.com/article/20261210-XLNQUHSGXJL2DOPBKERTZC3XFI/",
-        "source": "産経 国際",
-        "category": "国際・政治",
-        "published": "2026-12-10T22:29",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "首相"
-        ]
-      },
-      {
-        "title": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89847",
-        "source": "NHK 国際",
-        "category": "国際・政治",
-        "published": "2026-12-10T22:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "産業"
-        ]
-      },
-      {
-        "title": "維新・藤田氏、部品の国産化「方向性示して」　安保3文書改定で継戦能力強化を首相に要望",
-        "link": "https://www.sankei.com/article/20261210-RHUS7L4SRNN5RNIBMLDGKQ6MFY/?outputType=asynd-theme_defence-and-security",
-        "source": "産経 政治",
-        "category": "国際・政治",
-        "published": "2026-12-10T21:52",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "首相"
-        ]
-      },
-      {
-        "title": "政府の人口総合戦略、来年3月末に策定先送り　外国人受け入れ基本方針との整合性図る",
-        "link": "https://www.sankei.com/article/20261210-P3OYDPM6G5IBTPM3EM4V67XXGE/?outputType=asynd",
-        "source": "産経 政治",
-        "category": "国際・政治",
-        "published": "2026-12-10T21:41",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "政府"
-        ]
-      },
-      {
-        "title": "スルガ銀行の不正融資問題、ＡＤＲ活用し早期「全面解決」へ…債務残る５００物件が対象",
-        "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00368/",
-        "source": "読売 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T21:25",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "銀行"
-        ]
-      },
-      {
-        "title": "防衛費総額「86兆、70兆、67兆円」…与党から増額要求相次ぐ　迫る首相判断",
-        "link": "https://www.sankei.com/article/20261210-LY345H7MBVPBZOQLN52WUV2IHQ/?outputType=theme_defence-and-security",
-        "source": "産経 政治",
-        "category": "国際・政治",
-        "published": "2026-12-10T21:22",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "首相"
-        ]
-      },
-      {
-        "title": "緊迫度増す終盤国会、消費減税法案「出口」見えず　会期延長で14日成立？　定数削減は…",
-        "link": "https://www.sankei.com/article/20261210-DTMMDFLJUFP25HKHAOUJQ4LGQY/",
-        "source": "産経 政治",
-        "category": "国際・政治",
-        "published": "2026-12-10T21:19",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "税"
+          "証券"
         ]
       },
       {
@@ -1318,51 +1144,15 @@
         ]
       },
       {
-        "title": "インターネット広告 利用者の個人情報など50万件近く漏えいか",
-        "link": "https://news.web.nhk/newsweb/na/nd-20261210de89824",
-        "source": "NHK 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T20:32",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "企業"
-        ]
-      },
-      {
-        "title": "中部電、規制委に意見せず　浜岡原発の耐震データ不正「最悪」評価が確定",
-        "link": "https://www.sankei.com/article/20261210-BI4J5GXH6RMABAAQLOFRWTN2FQ/",
-        "source": "産経 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T19:59",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "規制"
-        ]
-      },
-      {
-        "title": "外食1500円で7％分割引券　農家には給付金　消費税減税の支援、総額3000億円規模",
-        "link": "https://www.sankei.com/article/20261210-66FYHUUL7FL4NF6GNEXRM32KCA/?outputType=asynd",
-        "source": "産経 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T19:33",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "税"
-        ]
-      },
-      {
-        "title": "道新記者の勾留延長は「極めて遺憾」と高市首相　家族の手記読み「心痛めている」",
-        "link": "https://www.sankei.com/article/20261210-7WVUZH55IBKLFA5X4G3VWPDV2M/?outputType=asynd",
-        "source": "産経 国際",
+        "title": "北朝鮮が２日連続で弾道ミサイル発射、日本のＥＥＺ外に落下か…政府は厳重抗議",
+        "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00334/",
+        "source": "読売 政治",
         "category": "国際・政治",
-        "published": "2026-12-10T19:29",
+        "published": "2026-12-10T19:36",
         "tier": "低",
         "score": 1,
         "hits": [
-          "首相"
+          "政府"
         ]
       },
       {
@@ -1377,82 +1167,147 @@
           "政府",
           "首相"
         ]
-      },
-      {
-        "title": "出社回帰や労働環境整備でオフィス需要高まる　賃料上昇や空室率低下で「シェア」に注目",
-        "link": "https://www.sankei.com/article/20261210-PUV4CWY5ZNL45J4LGFJJUMH5SY/?outputType=asynd",
-        "source": "産経 経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T18:33",
-        "tier": "低",
-        "score": 2,
-        "hits": [
-          "シェア"
-        ]
-      },
-      {
-        "title": "就活内定は10月→7月に、政府新指針　早期選考の歯止め難しく",
-        "link": "https://www.nikkei.com/article/DGXZQOUA118SY0R11C26A1000000/",
-        "source": "日経 政治・経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T18:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "政府"
-        ]
-      },
-      {
-        "title": "消費減税の農家・外食支援は3000億円台　減収補塡や割引券発行後押し",
-        "link": "https://www.nikkei.com/article/DGXZQOUA102OR0Q6A211C2000000/",
-        "source": "日経 政治・経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T17:49",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "税"
-        ]
-      },
-      {
-        "title": "中東の日系企業の黒字割合、8.5ポイント低下　ホルムズ危機が影響",
-        "link": "https://www.nikkei.com/article/DGXZQOUA103HK0Q6A211C2000000/",
-        "source": "日経 政治・経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T16:31",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "企業"
-        ]
-      },
-      {
-        "title": "政府の人口戦略、策定を3月に延期へ　外国人政策めぐる調整に遅れ",
-        "link": "https://www.nikkei.com/article/DGXZQOUA09AKW0Z01C26A2000000/",
-        "source": "日経 政治・経済",
-        "category": "マーケット・経済",
-        "published": "2026-12-10T15:54",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "政府"
-        ]
-      },
-      {
-        "title": "オーストラリア、ＳＮＳ禁止法巡り初の制裁金…「ティックトック」運営企業が資料提出応じず",
-        "link": "https://www.yomiuri.co.jp/world/20261210-GYT1T00181/",
-        "source": "読売 国際",
-        "category": "国際・政治",
-        "published": "2026-12-10T12:00",
-        "tier": "低",
-        "score": 1,
-        "hits": [
-          "企業"
-        ]
       }
     ],
     "by_category": {
+      "主要・速報": [
+        {
+          "title": "台湾株11日　大幅反落　米半導体株安を嫌気　TSMCは5%弱下落",
+          "link": "https://www.nikkei.com/article/DGXZQOFL115AS0R11C26A2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:45",
+          "tier": "高",
+          "score": 7,
+          "hits": [
+            "TSMC",
+            "半導体"
+          ]
+        },
+        {
+          "title": "ツルハHD株が一段高　JPモルガン証券は目標株価引き上げ",
+          "link": "https://www.nikkei.com/article/DGXZQOFL114IY0R11C26A2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:49",
+          "tier": "中",
+          "score": 4,
+          "hits": [
+            "株価",
+            "証券"
+          ]
+        },
+        {
+          "title": "【ライブ】楽天証券 社長会見 顧客の資産情報漏えい発覚後初",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
+          "source": "NHK 主要",
+          "category": "主要・速報",
+          "published": "2026-12-11T16:01",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "証券"
+          ]
+        },
+        {
+          "title": "群馬県議会、12月補正予算案を可決　クマ対策など4億円追加",
+          "link": "https://www.nikkei.com/article/DGXZQOCC10ABQ0Q6A211C2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T15:16",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "予算"
+          ]
+        },
+        {
+          "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+          "source": "NHK 主要",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:56",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "税"
+          ]
+        },
+        {
+          "title": "十文字チキン四国、26年度末に阿波尾鶏撤退で調整　シェア3〜4割",
+          "link": "https://www.nikkei.com/article/DGXZQOCC112Z50R11C26A2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:40",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "シェア"
+          ]
+        }
+      ],
       "マーケット・経済": [
+        {
+          "title": "日経平均株価 一時2000円以上値下がり AI関連などに売り注文",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T13:24",
+          "tier": "高",
+          "score": 13,
+          "hits": [
+            "日経平均",
+            "株価",
+            "半導体",
+            "AI",
+            "市場",
+            "投資"
+          ]
+        },
+        {
+          "title": "日銀 17日から金融政策決定会合 利上げの方向で議論へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90032",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T12:08",
+          "tier": "高",
+          "score": 16,
+          "hits": [
+            "日銀",
+            "利上げ",
+            "政策金利",
+            "金利",
+            "物価",
+            "金融"
+          ]
+        },
+        {
+          "title": "日経平均株価、一時２０００円超下落…米国でＡＩ関連投資滞るとの懸念強まる",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00113/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T11:51",
+          "tier": "高",
+          "score": 7,
+          "hits": [
+            "日経平均",
+            "株価",
+            "投資"
+          ]
+        },
+        {
+          "title": "日経平均株価、一時２０００円超下落…５万７８００円台で推移",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00074/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T09:22",
+          "tier": "高",
+          "score": 6,
+          "hits": [
+            "日経平均",
+            "株価"
+          ]
+        },
         {
           "title": "円相場 一時1ドル＝161円台後半に 約4か月半ぶり円安水準",
           "link": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
@@ -1468,6 +1323,23 @@
             "円安",
             "相場",
             "市場"
+          ]
+        },
+        {
+          "title": "ダウ平均5万ドル割れ 約2週間ぶり FRB早期追加利上げ警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T07:17",
+          "tier": "高",
+          "score": 13,
+          "hits": [
+            "FRB",
+            "利上げ",
+            "ダウ",
+            "AI",
+            "市場",
+            "投資"
           ]
         },
         {
@@ -1487,23 +1359,6 @@
           ]
         },
         {
-          "title": "米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89884",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-11T02:19",
-          "tier": "高",
-          "score": 19,
-          "hits": [
-            "FRB",
-            "利上げ",
-            "為替",
-            "株価",
-            "相場",
-            "物価"
-          ]
-        },
-        {
           "title": "米消費者物価、11月3.7%上昇　ホテルなどサービスにインフレ圧力",
           "link": "https://www.nikkei.com/article/DGXZQOGN0805S0Y6A201C2000000/",
           "source": "日経 政治・経済",
@@ -1517,42 +1372,53 @@
           ]
         },
         {
-          "title": "１１月の米消費者物価指数、３・７％上昇…インフレ率の高止まりに懸念",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00457/",
-          "source": "読売 経済",
+          "title": "「事業の在り方変える」米エヌビディアCEO AI半導体提供を貸し出し式、対中流出防止",
+          "link": "https://www.sankei.com/article/20261211-52CQIMX6C5NZ7BKPDH6BO3SC5Y/",
+          "source": "産経 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T22:54",
-          "tier": "高",
-          "score": 6,
+          "published": "2026-12-11T11:51",
+          "tier": "中",
+          "score": 5,
           "hits": [
-            "インフレ",
-            "物価"
+            "半導体",
+            "AI"
           ]
         },
         {
-          "title": "東北企業の10〜12月景況感、2期連続プラス　AI・半導体関連堅調",
-          "link": "https://www.nikkei.com/article/DGXZQOCC107I70Q6A211C2000000/",
-          "source": "日経 政治・経済",
+          "title": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
+          "source": "NHK 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T18:00",
-          "tier": "高",
-          "score": 6,
+          "published": "2026-12-11T11:30",
+          "tier": "中",
+          "score": 3,
           "hits": [
-            "半導体",
+            "半導体"
+          ]
+        },
+        {
+          "title": "米タイム誌「ことしの人」にアンソロピックのアモデイCEO",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T07:57",
+          "tier": "中",
+          "score": 3,
+          "hits": [
             "AI",
             "企業"
           ]
         },
         {
-          "title": "NY株売買交錯、3ドル安　米利上げめぐり「売り注文」と「買い注文」評価分かれる",
-          "link": "https://www.sankei.com/article/20261211-P5EZ3OR6KVPN5KOKHVM22GKOUA/",
-          "source": "産経 経済",
+          "title": "ＮＹダウ終値、１５８６ドル安の４万９１４８ドル…約３週間ぶりの安値水準",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00063/",
+          "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-11T06:53",
+          "published": "2026-12-11T06:50",
           "tier": "中",
           "score": 3,
           "hits": [
-            "利上げ"
+            "ダウ"
           ]
         },
         {
@@ -1608,16 +1474,17 @@
           ]
         },
         {
-          "title": "事業承継税制の特例措置 10年間延長で調整",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89869",
-          "source": "NHK 経済",
+          "title": "中国共産党・政府、２７年の経済運営方針示す…欧米との貿易摩擦念頭に「輸入を適切に拡大」",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00015/",
+          "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T22:29",
+          "published": "2026-12-11T00:42",
           "tier": "中",
-          "score": 3,
+          "score": 4,
           "hits": [
-            "企業",
-            "税",
+            "経済",
+            "貿易",
+            "輸入",
             "政府"
           ]
         },
@@ -1636,62 +1503,48 @@
           ]
         },
         {
-          "title": "EVに追加課税、重量別で年4000円台から　2028年導入へ政府案",
-          "link": "https://www.nikkei.com/article/DGXZQOUA290XF0Z21C26A1000000/",
-          "source": "日経 政治・経済",
+          "title": "対中貿易休戦「延長する」…トランプ氏、期間が焦点",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00132/",
+          "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T20:16",
-          "tier": "中",
-          "score": 4,
+          "published": "2026-12-11T15:00",
+          "tier": "低",
+          "score": 1,
           "hits": [
-            "EV",
-            "税",
-            "政府"
+            "貿易"
           ]
         },
         {
-          "title": "「防衛国債」高市首相は決断を　年5兆円で防衛費増額に対応可能　客員編集委員・田村秀男",
-          "link": "https://www.sankei.com/article/20261210-KJMFDBJ3LBKGHBAEHFSRJLA42M/?outputType=asynd",
+          "title": "楽天証券情報漏洩で楠社長が午後会見　原因や経緯を説明か",
+          "link": "https://www.sankei.com/article/20261211-VP3DA6IPPZPZDJ7IIJ4B2PCNQU/",
           "source": "産経 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T19:38",
-          "tier": "中",
-          "score": 4,
+          "published": "2026-12-11T13:39",
+          "tier": "低",
+          "score": 1,
           "hits": [
-            "国債",
-            "首相"
+            "証券"
           ]
         },
         {
-          "title": "読売３３３終値、３８２円高の５万１７８８円…２日連続で上昇",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00310/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:28",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "円高"
-          ]
-        },
-        {
-          "title": "東建コーポレーション サイバー攻撃受け今月の決算発表を延期",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89650",
+          "title": "【きょうのおはBiz 12/11】ホンダ新社長 49歳の開発部門出身者",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89956",
           "source": "NHK 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T17:39",
-          "tier": "中",
-          "score": 3,
+          "published": "2026-12-11T12:30",
+          "tier": "低",
+          "score": 2,
           "hits": [
-            "決算"
+            "経済",
+            "企業"
           ]
         },
         {
-          "title": "消費税減税　外食クーポン発行　支援…農家の減収　穴埋め給付",
-          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00033/",
-          "source": "読売 経済",
+          "title": "2027年度税制改正、マンションの投機的取引抑制へ　最新記事まとめ",
+          "link": "https://www.nikkei.com/article/DGXZQOUA136P30T11C26A1000000/",
+          "source": "日経 政治・経済",
           "category": "マーケット・経済",
-          "published": "2026-12-11T05:00",
+          "published": "2026-12-11T11:10",
           "tier": "低",
           "score": 1,
           "hits": [
@@ -1699,16 +1552,54 @@
           ]
         },
         {
-          "title": "中国車輸出　初の１０００万台…国内冷え込み　貿易摩擦に懸念",
+          "title": "子育ての悩みを相談する「現代の井戸端会議」　富国生命保険、複数企業のコミュニティ連携…",
+          "link": "https://www.sankei.com/article/20261211-SN2NPKBH4VBTXATFTYWICQLVNM/",
+          "source": "産経 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T11:00",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "企業",
+            "保険"
+          ]
+        },
+        {
+          "title": "ＳＯＭＰＯホールディングス、田尻克至グループＣＦＯが社長昇格へ…傘下の損害保険ジャパンで企業風土改革",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00081/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T10:10",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "企業",
+            "保険"
+          ]
+        },
+        {
+          "title": "中国車輸出、初の１０００万台突破…輸出先の貿易摩擦に懸念",
           "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00004/",
           "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-11T05:00",
+          "published": "2026-12-11T08:05",
           "tier": "低",
           "score": 2,
           "hits": [
             "貿易",
             "輸出"
+          ]
+        },
+        {
+          "title": "消費税減税、外食割引クーポン発行…小規模農家には売上高の５・４％分を給付",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00033/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T07:46",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "税"
           ]
         },
         {
@@ -1736,39 +1627,15 @@
           ]
         },
         {
-          "title": "「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T23:40",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "銀行"
-          ]
-        },
-        {
-          "title": "全国銀行個人信用情報センターで情報漏えいか、一部は借り入れ情報も漏れた可能性",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00452/",
+          "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00013/",
           "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T22:45",
+          "published": "2026-12-11T00:15",
           "tier": "低",
           "score": 1,
           "hits": [
-            "銀行"
-          ]
-        },
-        {
-          "title": "スルガ銀行の不正融資問題、ＡＤＲ活用し早期「全面解決」へ…債務残る５００物件が対象",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00368/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T21:25",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "銀行"
+            "証券"
           ]
         },
         {
@@ -1783,552 +1650,124 @@
             "金融",
             "銀行"
           ]
-        },
-        {
-          "title": "インターネット広告 利用者の個人情報など50万件近く漏えいか",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89824",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T20:32",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
-        },
-        {
-          "title": "中部電、規制委に意見せず　浜岡原発の耐震データ不正「最悪」評価が確定",
-          "link": "https://www.sankei.com/article/20261210-BI4J5GXH6RMABAAQLOFRWTN2FQ/",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T19:59",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "規制"
-          ]
-        },
-        {
-          "title": "外食1500円で7％分割引券　農家には給付金　消費税減税の支援、総額3000億円規模",
-          "link": "https://www.sankei.com/article/20261210-66FYHUUL7FL4NF6GNEXRM32KCA/?outputType=asynd",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T19:33",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "出社回帰や労働環境整備でオフィス需要高まる　賃料上昇や空室率低下で「シェア」に注目",
-          "link": "https://www.sankei.com/article/20261210-PUV4CWY5ZNL45J4LGFJJUMH5SY/?outputType=asynd",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:33",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "シェア"
-          ]
-        },
-        {
-          "title": "就活内定は10月→7月に、政府新指針　早期選考の歯止め難しく",
-          "link": "https://www.nikkei.com/article/DGXZQOUA118SY0R11C26A1000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "政府"
-          ]
-        },
-        {
-          "title": "消費減税の農家・外食支援は3000億円台　減収補塡や割引券発行後押し",
-          "link": "https://www.nikkei.com/article/DGXZQOUA102OR0Q6A211C2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T17:49",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "中東の日系企業の黒字割合、8.5ポイント低下　ホルムズ危機が影響",
-          "link": "https://www.nikkei.com/article/DGXZQOUA103HK0Q6A211C2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T16:31",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
-        },
-        {
-          "title": "政府の人口戦略、策定を3月に延期へ　外国人政策めぐる調整に遅れ",
-          "link": "https://www.nikkei.com/article/DGXZQOUA09AKW0Z01C26A2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T15:54",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "政府"
-          ]
-        }
-      ],
-      "主要・速報": [
-        {
-          "title": "ダウ平均5万ドル割れ 約2週間ぶり FRB早期追加利上げ警戒",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
-          "source": "NHK 主要",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:17",
-          "tier": "高",
-          "score": 13,
-          "hits": [
-            "FRB",
-            "利上げ",
-            "ダウ",
-            "AI",
-            "市場",
-            "投資"
-          ]
-        },
-        {
-          "title": "米物価、年明けに迫る「価格改定ショック」　インフレ高止まりの公算",
-          "link": "https://www.nikkei.com/article/DGXZQOGN110190R11C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:05",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "インフレ",
-            "物価"
-          ]
-        },
-        {
-          "title": "NVIDIA、「半導体レンタル」で密輸防止　海外企業を想定か",
-          "link": "https://www.nikkei.com/article/DGXZQOGN10D3S0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:12",
-          "tier": "高",
-          "score": 8,
-          "hits": [
-            "NVIDIA",
-            "半導体",
-            "企業"
-          ]
-        },
-        {
-          "title": "日経平均先物、大取の夜間取引で下落　1730円安の5万8300円",
-          "link": "https://www.nikkei.com/article/DGXZQOFL1102L0R11C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:11",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "円安",
-            "日経平均"
-          ]
-        },
-        {
-          "title": "防衛費60兆円台後半 2031年度にGDP3％程度の案を軸に調整",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
-          "source": "NHK 主要",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:26",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "GDP",
-            "政府"
-          ]
-        },
-        {
-          "title": "NYダウ急落1586ドル安　データセンター建設停止、キャタピラー8%安",
-          "link": "https://www.nikkei.com/article/DGXZQOGN10CTI0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:24",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "ダウ",
-            "データセンター"
-          ]
-        },
-        {
-          "title": "NVIDIA、CEO報酬1ドルの奇策　過去の導入企業は株安の傾向",
-          "link": "https://www.nikkei.com/article/DGXZQOGN10CPJ0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:21",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "NVIDIA",
-            "企業"
-          ]
-        },
-        {
-          "title": "NVIDIA密輸疑惑、相関図から浮かぶ抜け道　深まる謎を総ざらい",
-          "link": "https://www.nikkei.com/article/DGXZQOGN094IE0Z01C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:05",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "NVIDIA"
-          ]
-        },
-        {
-          "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
-          "source": "NHK 主要",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:15",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "NY債券、長期債続伸　10年債利回り4.91%　AI株安で安全資産需要",
-          "link": "https://www.nikkei.com/article/DGXZQOFL110470R11C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:08",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "AI"
-          ]
-        },
-        {
-          "title": "米主要小売り、AIやヒット玩具でつかの間の春　先行き不安根強く",
-          "link": "https://www.nikkei.com/article/DGXZQOGN100BQ0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:02",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "AI"
-          ]
-        },
-        {
-          "title": "スペースX成長のカギは?　モーサテNY市場リポートでポイント整理",
-          "link": "https://www.nikkei.com/article/DGXZQODL101L90Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:51",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "市場"
-          ]
-        },
-        {
-          "title": "イスラエル政権交代、新首相にアイゼンコット氏　ネタニヤフ氏は退陣",
-          "link": "https://www.nikkei.com/article/DGXZQOGR09CO60Z01C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:34",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
-          "source": "NHK 主要",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:31",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "NY商品、原油続落　エネルギー需要の鈍化を懸念　金反落",
-          "link": "https://www.nikkei.com/article/DGXZQOFL10CK50Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:21",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "原油"
-          ]
-        },
-        {
-          "title": "米当局、「バーゼル3」の米国版規則を最終決定　規制緩和に方向転換",
-          "link": "https://www.nikkei.com/article/DGXZQOGN0504G0V01C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T05:44",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "規制"
-          ]
         }
       ],
       "企業・ビジネス": [
         {
-          "title": "東エレクCFO、27年の半導体装置市場「自律型AI普及などで3割増」",
-          "link": "https://www.nikkei.com/article/DGXZQOUB086GC0Y6A201C2000000/",
-          "source": "日経 ビジネス",
+          "title": "エヌビディアが出資するネオクラウド企業､資金難でアンソロピック向けデータセンターの建設を一時停止 | 政治・経済・投資 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/967335?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
+          "published": "2026-12-11T08:30",
           "tier": "高",
-          "score": 6,
+          "score": 10,
           "hits": [
-            "半導体",
+            "出資",
             "AI",
-            "市場"
+            "データセンター",
+            "クラウド",
+            "経済",
+            "企業"
           ]
         },
         {
-          "title": "「友人がみんな家を買ってるけど、これから値下がりするから損ですよね？だから買わないほうがいいですよね？」 - インフレ時代は家を買え",
-          "link": "https://diamond.jp/articles/-/405570",
-          "source": "ダイヤモンド",
+          "title": "韓国、半導体分野で日本企業の投資誘致　都内で説明会",
+          "link": "https://www.nikkei.com/article/DGXZQOGM111NK0R11C26A2000000/",
+          "source": "日経 ビジネス",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T07:25",
+          "published": "2026-12-11T13:34",
           "tier": "中",
-          "score": 4,
+          "score": 5,
           "hits": [
-            "インフレ",
+            "半導体",
+            "企業",
             "投資"
           ]
         },
         {
-          "title": "社長に｢みそ汁の具｣を聞かれた社員が\"リストラの前兆\"と大騒ぎ…だが真相は　漫画｢クールなふたりは見かけによらない｣ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966910?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "〈エヌビディア事件の深淵〉アリス･フアン夫婦が築いたメガスピード帝国の落日､社内抗争の果てに｢第3の男｣が経営奪う | 政治・経済・投資 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/967330?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "リストラ",
-            "経済"
-          ]
-        },
-        {
-          "title": "Netflix｢日本への投資拡大｣も､手放しで喜べないワケ…『イカゲーム』大ヒットの韓国では\"深刻なジレンマ\"が起きていた | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967282?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:45",
+          "published": "2026-12-11T11:30",
           "tier": "中",
           "score": 3,
           "hits": [
             "経済",
-            "産業",
-            "投資"
+            "投資",
+            "輸出"
           ]
         },
         {
-          "title": "楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？ - 今週もナナメに考えた　鈴木貴博",
-          "link": "https://diamond.jp/articles/-/405576",
-          "source": "ダイヤモンド",
+          "title": "｢金融､自動車､電子部品の動きは?｣｢情報はどう得てる?｣東洋経済の記者･編集者6人が明かすニュースの裏側･記者の視点 | キャリア・教育 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966642?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T06:30",
+          "published": "2026-12-11T09:00",
           "tier": "中",
           "score": 3,
           "hits": [
             "経済",
             "市場",
+            "金融"
+          ]
+        },
+        {
+          "title": "オルカンで「分散投資しているつもり」の人が陥る落とし穴 - すごい分散投資",
+          "link": "https://diamond.jp/articles/-/405277",
+          "source": "ダイヤモンド",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T07:35",
+          "tier": "中",
+          "score": 3,
+          "hits": [
+            "投資",
+            "金融",
+            "銀行"
+          ]
+        },
+        {
+          "title": "量子産業とは　次世代計算機を素材や創薬に応用",
+          "link": "https://www.nikkei.com/article/DGXZQOUC112HA0R11C26A2000000/",
+          "source": "日経 ビジネス",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T12:48",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "産業"
+          ]
+        },
+        {
+          "title": "楽天証券、情報漏洩巡り午後4時に記者会見　楠社長が原因や補償説明",
+          "link": "https://www.nikkei.com/article/DGXZQOUB110GP0R11C26A2000000/",
+          "source": "日経 ビジネス",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T12:45",
+          "tier": "低",
+          "score": 1,
+          "hits": [
             "証券"
           ]
         },
         {
-          "title": "｢若手はデジタルネイティブだから大丈夫｣は大間違い…《議事録もメールもAI任せ》では\"判断できる中堅社員\"が育たない | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967045?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:15",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "AI",
-            "経済"
-          ]
-        },
-        {
-          "title": "エヌビディアのジェンスン･フアンが隠していた｢税金逃れ｣　メタのマーク･ザッカーバーグも頼る手法の中身 | 政治・経済・投資 | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967294?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "AI",
-            "経済",
-            "投資",
-            "税"
-          ]
-        },
-        {
-          "title": "〈スニーカー戦国時代〉戦略ミスの裏で加速した｢ナイキ離れ｣の実態…業界ピラミッドに変化？王者はシェア奪還なるか | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967084?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "シェア",
-            "経済",
-            "市場",
-            "投資"
-          ]
-        },
-        {
-          "title": "生命保険トップに聞く メットライフ生命 ディルク･オステイン社長｢最高の人材を獲得し力を引き出す環境を作る｣ | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966878?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "経済",
-            "保険",
-            "税"
-          ]
-        },
-        {
-          "title": "スペースX・テスラ統合破談が問う「創業者至上主義」　市場が一線",
-          "link": "https://www.nikkei.com/article/DGXZQOGN08CMN0Y6A201C2000000/",
+          "title": "伊藤忠など4社、東南ア海運を1000億円で買収　エネルギー輸送網拡大",
+          "link": "https://www.nikkei.com/article/DGXZQOUC0447D0U6A201C2000000/",
           "source": "日経 ビジネス",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T05:15",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "統合",
-            "市場"
-          ]
-        },
-        {
-          "title": "EC支援のACROVE荒井俊亮社長「AIは連続M&Aの追い風に」",
-          "link": "https://www.nikkei.com/article/DGXZQOUC027YD0S6A101C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "M&A",
-            "AI"
-          ]
-        },
-        {
-          "title": "《永野芽郁》\"配信の女王\"戦略で再ブレイクの兆し…ネトフリ主演作が国内1位の好発進､元テレビ局社員が見る｢再起の道｣ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967180?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:15",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "深夜3時に鳴ったチャイム…突然の訪問者が差し出してきたノートの中身 漫画｢夢なし先生の進路指導｣（第9集 第76話） | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/965704?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "「AIに仕事を奪われる」…就活中の子どもが口に出したら、親がまっ先にやるべきこと - 親と子の「就活最前線」",
-          "link": "https://diamond.jp/articles/-/404584",
-          "source": "ダイヤモンド",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
+          "published": "2026-12-11T12:30",
           "tier": "低",
           "score": 2,
           "hits": [
-            "AI"
+            "買収"
           ]
         },
         {
-          "title": "世界一流がトラブル対処のときに使う言葉とは？【世界一流の口癖＃17】 - その仕事、スケールするの？",
-          "link": "https://diamond.jp/articles/-/403485",
-          "source": "ダイヤモンド",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
-        },
-        {
-          "title": "｢ちいかわ｣はなぜ海外でも愛される？ グッズや映画に韓国人も熱狂…\"ファンタジー化した現実\"が現代人の心に響くワケ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967093?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/965412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T06:30",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "1泊30万円超にもなる《世界屈指の高級ホテル》を1500円で満喫できる！？…大阪･梅田で味わった｢庶民の贅沢｣ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966941?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:05",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "SMBC日興､ジェフリーズと挑む｢日本株事業ナンバーワン｣の野望･･･収益1000億円へ､吉岡社長が語る明確な勝ち筋 | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967122?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "オリックス､髙橋CEOが語る｢1兆円目標｣に込めた想い…権限移譲で｢鵜飼｣経営に別れ､｢大企業病｣にも処方箋 | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967087?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
+          "published": "2026-12-11T12:00",
           "tier": "低",
           "score": 2,
           "hits": [
@@ -2337,11 +1776,24 @@
           ]
         },
         {
-          "title": "〈戦後遺産のジレンマ〉国内で屈指｢巨大水力発電所｣丸ごと刷新プロジェクトの裏側　J-POWERが稼働70年施設を増強へ | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966883?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "〈ルポ〉日本の巨額ODAで開発が進むバングラデシュの漁村･･･｢我々はどうなるのか｣暮らしを失った住民たちの声 | 政治・経済・投資 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/967270?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
+          "published": "2026-12-11T11:00",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "投資"
+          ]
+        },
+        {
+          "title": "骨太方針に｢近視予防｣が明記 眼科医･窪田良が語る､日本の近視対策が一歩前進した意味とは？ | キャリア・教育 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966550?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T11:00",
           "tier": "低",
           "score": 1,
           "hits": [
@@ -2349,85 +1801,116 @@
           ]
         },
         {
-          "title": "保険代理店が本音で語る 顧客本位ですすめる生命保険ランキング | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966882?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "｢この工場はひどいですね｣と言われたマネジャーがトヨタ生産方式の達人に救いを求めたときに起きたこと | ビジネス | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966801?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
+          "published": "2026-12-11T10:30",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "医療の現場でも週休3日制は機能するのか？　看護師や医師を悩ませる燃え尽きや退職への特効薬 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966777?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T10:00",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "YouTubeで予習した人ほど…タイパ時代の｢車の買い方｣が9000人超の調査データで浮き彫りに | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966894?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T09:30",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "Amazonとは稼ぎ方が根本から違う…NetflixがWBCに150億円投じ､アメリカでは新規会員の獲得にこだわらないワケ | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966228?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T09:00",
           "tier": "低",
           "score": 2,
           "hits": [
             "経済",
-            "保険"
+            "企業"
           ]
         },
         {
-          "title": "ホンダCFO「四輪事業の投資、収入の範囲内で」　二輪収入使わず",
-          "link": "https://www.nikkei.com/article/DGXZQOUB02AKR0S6A201C2000000/",
-          "source": "日経 ビジネス",
+          "title": "【実例】｢認知症グレーゾーン｣と認定された3人の患者が正常な状態へのUターンを成功させた\"それぞれのきっかけ\" | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/965188?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
+          "published": "2026-12-11T08:45",
           "tier": "低",
           "score": 1,
           "hits": [
-            "投資"
+            "経済"
           ]
         },
         {
-          "title": "日野自動車のアーリャ社長「三菱ふそうとの統合で規模を生かす」",
-          "link": "https://www.nikkei.com/article/DGXZQOUC168JU0W6A111C2000000/",
-          "source": "日経 ビジネス",
+          "title": "｢古文なんて社会に出て何の役に立つ？｣と聞かれたら　実は現代の人間関係にも直結する､親も思わず納得の理由 | キャリア・教育 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966612?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
+          "published": "2026-12-11T08:30",
           "tier": "低",
-          "score": 2,
+          "score": 1,
           "hits": [
-            "統合"
+            "経済"
           ]
         },
         {
-          "title": "三井不動産、日本橋に量子産業拠点　企業や研究者集め事業化後押し",
-          "link": "https://www.nikkei.com/article/DGXZQOUC085Q00Y6A201C2000000/",
-          "source": "日経 ビジネス",
+          "title": "\"コスメ屋のおばぁ達\"が伝授！若々しく見られるポイントメイク3カ条《ハイライトの入れ方･基本と応用》大人のメイク術 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966574?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
+          "published": "2026-12-11T08:15",
           "tier": "低",
-          "score": 2,
+          "score": 1,
           "hits": [
-            "企業",
-            "産業"
+            "経済"
+          ]
+        },
+        {
+          "title": "50代からの薄毛は｢加齢のせい｣だけではない…毎日しっかり洗っている人が見落としている｢NGヘアケア｣の正体 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966431?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T08:00",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "「自分なんて、まだまだです…」仕事ができる人ほど自信を持てない、意外な理由 - 冷えた組織を熱くする リーダーの切り札",
+          "link": "https://diamond.jp/articles/-/405469",
+          "source": "ダイヤモンド",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T07:50",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "企業"
           ]
         }
       ],
       "テクノロジー": [
-        {
-          "title": "「住宅」は8年ぶりに首位交代、日建設計が新たな王者へ",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03809/102700012/",
-          "source": "日経クロステック",
-          "category": "テクノロジー",
-          "published": "2026-12-11T05:00",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "決算",
-            "上場",
-            "企業"
-          ]
-        },
-        {
-          "title": "工作機械再編はどうなるのか、DMG森・牧野・ニデック系のトップに聞く",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03829/112000005/",
-          "source": "日経クロステック",
-          "category": "テクノロジー",
-          "published": "2026-12-11T05:00",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "TOB",
-            "再編",
-            "受注"
-          ]
-        },
         {
           "title": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
           "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/",
@@ -2443,15 +1926,55 @@
           ]
         },
         {
-          "title": "インフィニオン、次世代パワー半導体GaNの車載用途を開拓　「充電器から攻める」",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/120900055/",
+          "title": "ラピダス小池社長、NVIDIAと「自律型半導体工場」　製品に近い後工程品も",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120900007/",
+          "source": "日経クロステック",
+          "category": "テクノロジー",
+          "published": "2026-12-11T05:00",
+          "tier": "高",
+          "score": 7,
+          "hits": [
+            "NVIDIA",
+            "半導体"
+          ]
+        },
+        {
+          "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+          "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
+          "source": "日経クロステック",
+          "category": "テクノロジー",
+          "published": "2026-12-11T15:30",
+          "tier": "中",
+          "score": 4,
+          "hits": [
+            "提携",
+            "AI"
+          ]
+        },
+        {
+          "title": "AWS、Claudeを顧客データセンターで利用可能に　AI基盤を構築・運用",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
+          "source": "日経クロステック",
+          "category": "テクノロジー",
+          "published": "2026-12-11T05:00",
+          "tier": "中",
+          "score": 4,
+          "hits": [
+            "AI",
+            "データセンター"
+          ]
+        },
+        {
+          "title": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "中",
           "score": 3,
           "hits": [
-            "半導体"
+            "AI",
+            "規制"
           ]
         },
         {
@@ -2467,8 +1990,8 @@
           ]
         },
         {
-          "title": "休眠工場を次の事業に変える中国、求められる日系サプライヤーの視点とは",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02967/120700028/",
+          "title": "CO2吸収・固定コンクリート、JIS制定で定量評価　クレジット取得に弾み",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02854/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
@@ -2479,82 +2002,43 @@
           ]
         },
         {
-          "title": "日本が賭けるペロブスカイト太陽電池、期待先行で過熱も",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02443/120700191/",
+          "title": "フリーソフトで必要機能を「ちょい足し」　ポータブル版はインストール不要",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03821/110600001/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "低",
           "score": 2,
           "hits": [
-            "電池"
+            "統合"
           ]
         },
         {
-          "title": "ホンダ、中国仕様「アヴァンシア」にモメンタ初採用　日産も「NX7」で",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03367/120800056/",
-          "source": "日経クロステック",
-          "category": "テクノロジー",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "EV"
-          ]
-        },
-        {
-          "title": "韓国・仁川空港、第3ターミナルと第5滑走路の建設を検討…全国の空港開発に16兆4000億ウォン",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02407/120900109/",
+          "title": "約40自治体でマイナカード署名用証明書が意図せず失効、本人確認に影響",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00989/120700226/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "低",
           "score": 1,
           "hits": [
-            "政府"
+            "税"
           ]
         }
       ],
       "国際・政治": [
         {
-          "title": "防衛費5年70兆円視野　安保関連80兆円超、13年度GDP比3％　11日にも首相指示",
-          "link": "https://www.sankei.com/article/20261210-JHSLLO7JJZOVPE5DV67KWUKIKA/",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:04",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "GDP",
-            "首相"
-          ]
-        },
-        {
-          "title": "中国、AI実装を「深く推進」　党・政府が来年の経済方針　米国のハイテク規制に対抗姿勢",
-          "link": "https://www.sankei.com/article/20261210-6SODJ27Q5BJFFGTHJQC52FJ34Y/?outputType=asynd",
+          "title": "中国のWTO加盟25年　米高関税政策で自由貿易の擁護者強調、巨額貿易黒字が摩擦の火種",
+          "link": "https://www.sankei.com/article/20261211-BUP5RCR42NOWPAKNVTW7SV6EME/",
           "source": "産経 国際",
           "category": "国際・政治",
-          "published": "2026-12-10T20:37",
+          "published": "2026-12-11T12:09",
           "tier": "中",
           "score": 5,
           "hits": [
-            "AI",
-            "経済",
-            "政府",
-            "規制"
-          ]
-        },
-        {
-          "title": "維新、防衛費70兆円確保を高市首相に要望　「安保関連経費」はGDP比3％程度に",
-          "link": "https://www.sankei.com/article/20261210-WQRPVOMOBZK65G5CVCPKQBZ2DA/?outputType=asynd-theme_defence-and-security",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T20:11",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "GDP",
-            "首相"
+            "関税",
+            "税",
+            "貿易"
           ]
         },
         {
@@ -2572,28 +2056,113 @@
           ]
         },
         {
-          "title": "EU首脳会議が1月に延期　スペイン首相の退陣見通しで、中期予算案の年内合意先送り",
-          "link": "https://www.sankei.com/article/20261211-DIRZILIQ3FJ73GQZZFQMWC7O2A/",
-          "source": "産経 国際",
+          "title": "韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90170",
+          "source": "NHK 国際",
           "category": "国際・政治",
-          "published": "2026-12-11T06:55",
+          "published": "2026-12-11T15:41",
           "tier": "低",
-          "score": 2,
+          "score": 1,
           "hits": [
-            "予算",
+            "大統領"
+          ]
+        },
+        {
+          "title": "アイゼンコット新首相“ガザ和平計画を尊重し完全に実施する”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
+          "source": "NHK 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T15:09",
+          "tier": "低",
+          "score": 1,
+          "hits": [
             "首相"
           ]
         },
         {
-          "title": "中国外相「対話と協議で意見の違いを処理」　フランス外相に、EUとの貿易摩擦を念頭",
-          "link": "https://www.sankei.com/article/20261211-UBCMH65W7JOYPNHCGP3YWYD7PI/",
-          "source": "産経 国際",
+          "title": "高市首相 来週G20サミット出席で“経済成長など取り組み訴え”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90100",
+          "source": "NHK 国際",
           "category": "国際・政治",
-          "published": "2026-12-11T06:54",
+          "published": "2026-12-11T13:20",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "首相"
+          ]
+        },
+        {
+          "title": "高市首相「文科相真摯に説明」　小泉防衛相「戦争を起こさせない防衛力整備」参院本会議",
+          "link": "https://www.sankei.com/article/20261211-KR2POVPOJVL2XHO3FP6OYN2A4E/",
+          "source": "産経 政治",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:57",
           "tier": "低",
           "score": 1,
           "hits": [
-            "貿易"
+            "首相"
+          ]
+        },
+        {
+          "title": "「首相は顔洗い出直しを」立民の辻元清美氏　野党が政府・与党の会期延長方針を批判",
+          "link": "https://www.sankei.com/article/20261211-BUVSJTCEJFLAHEFB6MTFXMLRGU/",
+          "source": "産経 政治",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:53",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "政府",
+            "首相"
+          ]
+        },
+        {
+          "title": "「素晴らしい仕事するだろう」トランプ氏　イスラエル新首相に祝意、ホワイトハウスへ招待",
+          "link": "https://www.sankei.com/article/20261211-3NWXBVUVSNOMBBSJMC6JQZ72MQ/",
+          "source": "産経 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:43",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "「ガザの人道危機終息に期待」英バーナム首相　イスラエルのアイゼンコット新政権に声明",
+          "link": "https://www.sankei.com/article/20261211-POKRBRWVFVIBNKVJWBD2B4RZRI/",
+          "source": "産経 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:26",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89963",
+          "source": "NHK 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T11:35",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "東京・世田谷区長選、4人目出馬表明　区議の桃野芳文氏、民泊規制公約　「反保坂」混戦か",
+          "link": "https://www.sankei.com/article/20261211-JJSLCGV6IJGZTNIR6E35AYGS7A/?outputType=asynd",
+          "source": "産経 政治",
+          "category": "国際・政治",
+          "published": "2026-12-11T10:42",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "規制"
           ]
         },
         {
@@ -2607,30 +2176,6 @@
           "hits": [
             "予算",
             "政府"
-          ]
-        },
-        {
-          "title": "中国WTO加盟25年 拡大する貿易黒字で各国と摩擦も",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89872",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T06:20",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "貿易"
-          ]
-        },
-        {
-          "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T05:19",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "大統領"
           ]
         },
         {
@@ -2671,112 +2216,15 @@
           ]
         },
         {
-          "title": "参院自民　野党崩せず　国会２３日まで調整…消費税減税法案　採決難航",
-          "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00512/",
+          "title": "北朝鮮が２日連続で弾道ミサイル発射、日本のＥＥＺ外に落下か…政府は厳重抗議",
+          "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00334/",
           "source": "読売 政治",
           "category": "国際・政治",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "トランプ大統領 中国との貿易摩擦「休戦」延長の意向",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89918",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T04:43",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "貿易",
-            "大統領"
-          ]
-        },
-        {
-          "title": "極右AfD州首相出席に冷淡　独会議で各州トップ　準備会合への参加も認められず",
-          "link": "https://www.sankei.com/article/20261210-XLNQUHSGXJL2DOPBKERTZC3XFI/",
-          "source": "産経 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T22:29",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89847",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T22:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "産業"
-          ]
-        },
-        {
-          "title": "維新・藤田氏、部品の国産化「方向性示して」　安保3文書改定で継戦能力強化を首相に要望",
-          "link": "https://www.sankei.com/article/20261210-RHUS7L4SRNN5RNIBMLDGKQ6MFY/?outputType=asynd-theme_defence-and-security",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:52",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "政府の人口総合戦略、来年3月末に策定先送り　外国人受け入れ基本方針との整合性図る",
-          "link": "https://www.sankei.com/article/20261210-P3OYDPM6G5IBTPM3EM4V67XXGE/?outputType=asynd",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:41",
+          "published": "2026-12-10T19:36",
           "tier": "低",
           "score": 1,
           "hits": [
             "政府"
-          ]
-        },
-        {
-          "title": "防衛費総額「86兆、70兆、67兆円」…与党から増額要求相次ぐ　迫る首相判断",
-          "link": "https://www.sankei.com/article/20261210-LY345H7MBVPBZOQLN52WUV2IHQ/?outputType=theme_defence-and-security",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:22",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "緊迫度増す終盤国会、消費減税法案「出口」見えず　会期延長で14日成立？　定数削減は…",
-          "link": "https://www.sankei.com/article/20261210-DTMMDFLJUFP25HKHAOUJQ4LGQY/",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:19",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "道新記者の勾留延長は「極めて遺憾」と高市首相　家族の手記読み「心痛めている」",
-          "link": "https://www.sankei.com/article/20261210-7WVUZH55IBKLFA5X4G3VWPDV2M/?outputType=asynd",
-          "source": "産経 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T19:29",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
           ]
         },
         {
@@ -2790,18 +2238,6 @@
           "hits": [
             "政府",
             "首相"
-          ]
-        },
-        {
-          "title": "オーストラリア、ＳＮＳ禁止法巡り初の制裁金…「ティックトック」運営企業が資料提出応じず",
-          "link": "https://www.yomiuri.co.jp/world/20261210-GYT1T00181/",
-          "source": "読売 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T12:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
           ]
         }
       ]
@@ -2809,6 +2245,97 @@
     "by_tier": {
       "高": [
         {
+          "title": "台湾株11日　大幅反落　米半導体株安を嫌気　TSMCは5%弱下落",
+          "link": "https://www.nikkei.com/article/DGXZQOFL115AS0R11C26A2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:45",
+          "tier": "高",
+          "score": 7,
+          "hits": [
+            "TSMC",
+            "半導体"
+          ]
+        },
+        {
+          "title": "日経平均株価 一時2000円以上値下がり AI関連などに売り注文",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T13:24",
+          "tier": "高",
+          "score": 13,
+          "hits": [
+            "日経平均",
+            "株価",
+            "半導体",
+            "AI",
+            "市場",
+            "投資"
+          ]
+        },
+        {
+          "title": "日銀 17日から金融政策決定会合 利上げの方向で議論へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90032",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T12:08",
+          "tier": "高",
+          "score": 16,
+          "hits": [
+            "日銀",
+            "利上げ",
+            "政策金利",
+            "金利",
+            "物価",
+            "金融"
+          ]
+        },
+        {
+          "title": "日経平均株価、一時２０００円超下落…米国でＡＩ関連投資滞るとの懸念強まる",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00113/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T11:51",
+          "tier": "高",
+          "score": 7,
+          "hits": [
+            "日経平均",
+            "株価",
+            "投資"
+          ]
+        },
+        {
+          "title": "日経平均株価、一時２０００円超下落…５万７８００円台で推移",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00074/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T09:22",
+          "tier": "高",
+          "score": 6,
+          "hits": [
+            "日経平均",
+            "株価"
+          ]
+        },
+        {
+          "title": "エヌビディアが出資するネオクラウド企業､資金難でアンソロピック向けデータセンターの建設を一時停止 | 政治・経済・投資 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/967335?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T08:30",
+          "tier": "高",
+          "score": 10,
+          "hits": [
+            "出資",
+            "AI",
+            "データセンター",
+            "クラウド",
+            "経済",
+            "企業"
+          ]
+        },
+        {
           "title": "円相場 一時1ドル＝161円台後半に 約4か月半ぶり円安水準",
           "link": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
           "source": "NHK 経済",
@@ -2828,8 +2355,8 @@
         {
           "title": "ダウ平均5万ドル割れ 約2週間ぶり FRB早期追加利上げ警戒",
           "link": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
-          "source": "NHK 主要",
-          "category": "主要・速報",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
           "published": "2026-12-11T07:17",
           "tier": "高",
           "score": 13,
@@ -2840,46 +2367,6 @@
             "AI",
             "市場",
             "投資"
-          ]
-        },
-        {
-          "title": "米物価、年明けに迫る「価格改定ショック」　インフレ高止まりの公算",
-          "link": "https://www.nikkei.com/article/DGXZQOGN110190R11C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:05",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "インフレ",
-            "物価"
-          ]
-        },
-        {
-          "title": "NVIDIA、「半導体レンタル」で密輸防止　海外企業を想定か",
-          "link": "https://www.nikkei.com/article/DGXZQOGN10D3S0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:12",
-          "tier": "高",
-          "score": 8,
-          "hits": [
-            "NVIDIA",
-            "半導体",
-            "企業"
-          ]
-        },
-        {
-          "title": "日経平均先物、大取の夜間取引で下落　1730円安の5万8300円",
-          "link": "https://www.nikkei.com/article/DGXZQOFL1102L0R11C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:11",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "円安",
-            "日経平均"
           ]
         },
         {
@@ -2899,48 +2386,6 @@
           ]
         },
         {
-          "title": "東エレクCFO、27年の半導体装置市場「自律型AI普及などで3割増」",
-          "link": "https://www.nikkei.com/article/DGXZQOUB086GC0Y6A201C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "半導体",
-            "AI",
-            "市場"
-          ]
-        },
-        {
-          "title": "「住宅」は8年ぶりに首位交代、日建設計が新たな王者へ",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03809/102700012/",
-          "source": "日経クロステック",
-          "category": "テクノロジー",
-          "published": "2026-12-11T05:00",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "決算",
-            "上場",
-            "企業"
-          ]
-        },
-        {
-          "title": "工作機械再編はどうなるのか、DMG森・牧野・ニデック系のトップに聞く",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03829/112000005/",
-          "source": "日経クロステック",
-          "category": "テクノロジー",
-          "published": "2026-12-11T05:00",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "TOB",
-            "再編",
-            "受注"
-          ]
-        },
-        {
           "title": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
           "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/",
           "source": "日経クロステック",
@@ -2955,20 +2400,16 @@
           ]
         },
         {
-          "title": "米消費者物価指数 上昇率3.7％ 物価上昇の勢い抑制が焦点",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89884",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-11T02:19",
+          "title": "ラピダス小池社長、NVIDIAと「自律型半導体工場」　製品に近い後工程品も",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120900007/",
+          "source": "日経クロステック",
+          "category": "テクノロジー",
+          "published": "2026-12-11T05:00",
           "tier": "高",
-          "score": 19,
+          "score": 7,
           "hits": [
-            "FRB",
-            "利上げ",
-            "為替",
-            "株価",
-            "相場",
-            "物価"
+            "NVIDIA",
+            "半導体"
           ]
         },
         {
@@ -2983,126 +2424,153 @@
             "インフレ",
             "物価"
           ]
-        },
-        {
-          "title": "１１月の米消費者物価指数、３・７％上昇…インフレ率の高止まりに懸念",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00457/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T22:54",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "インフレ",
-            "物価"
-          ]
-        },
-        {
-          "title": "東北企業の10〜12月景況感、2期連続プラス　AI・半導体関連堅調",
-          "link": "https://www.nikkei.com/article/DGXZQOCC107I70Q6A211C2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:00",
-          "tier": "高",
-          "score": 6,
-          "hits": [
-            "半導体",
-            "AI",
-            "企業"
-          ]
         }
       ],
       "中": [
         {
-          "title": "防衛費60兆円台後半 2031年度にGDP3％程度の案を軸に調整",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
-          "source": "NHK 主要",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:26",
+          "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+          "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
+          "source": "日経クロステック",
+          "category": "テクノロジー",
+          "published": "2026-12-11T15:30",
           "tier": "中",
           "score": 4,
           "hits": [
-            "GDP",
-            "政府"
+            "提携",
+            "AI"
           ]
         },
         {
-          "title": "「友人がみんな家を買ってるけど、これから値下がりするから損ですよね？だから買わないほうがいいですよね？」 - インフレ時代は家を買え",
-          "link": "https://diamond.jp/articles/-/405570",
-          "source": "ダイヤモンド",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:25",
+          "title": "ツルハHD株が一段高　JPモルガン証券は目標株価引き上げ",
+          "link": "https://www.nikkei.com/article/DGXZQOFL114IY0R11C26A2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:49",
           "tier": "中",
           "score": 4,
           "hits": [
-            "インフレ",
+            "株価",
+            "証券"
+          ]
+        },
+        {
+          "title": "韓国、半導体分野で日本企業の投資誘致　都内で説明会",
+          "link": "https://www.nikkei.com/article/DGXZQOGM111NK0R11C26A2000000/",
+          "source": "日経 ビジネス",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T13:34",
+          "tier": "中",
+          "score": 5,
+          "hits": [
+            "半導体",
+            "企業",
             "投資"
           ]
         },
         {
-          "title": "社長に｢みそ汁の具｣を聞かれた社員が\"リストラの前兆\"と大騒ぎ…だが真相は　漫画｢クールなふたりは見かけによらない｣ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966910?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
+          "title": "中国のWTO加盟25年　米高関税政策で自由貿易の擁護者強調、巨額貿易黒字が摩擦の火種",
+          "link": "https://www.sankei.com/article/20261211-BUP5RCR42NOWPAKNVTW7SV6EME/",
+          "source": "産経 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:09",
           "tier": "中",
-          "score": 3,
+          "score": 5,
           "hits": [
-            "リストラ",
-            "経済"
+            "関税",
+            "税",
+            "貿易"
           ]
         },
         {
-          "title": "NY株売買交錯、3ドル安　米利上げめぐり「売り注文」と「買い注文」評価分かれる",
-          "link": "https://www.sankei.com/article/20261211-P5EZ3OR6KVPN5KOKHVM22GKOUA/",
+          "title": "「事業の在り方変える」米エヌビディアCEO AI半導体提供を貸し出し式、対中流出防止",
+          "link": "https://www.sankei.com/article/20261211-52CQIMX6C5NZ7BKPDH6BO3SC5Y/",
           "source": "産経 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-11T06:53",
+          "published": "2026-12-11T11:51",
           "tier": "中",
-          "score": 3,
+          "score": 5,
           "hits": [
-            "利上げ"
+            "半導体",
+            "AI"
           ]
         },
         {
-          "title": "Netflix｢日本への投資拡大｣も､手放しで喜べないワケ…『イカゲーム』大ヒットの韓国では\"深刻なジレンマ\"が起きていた | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967282?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T11:30",
+          "tier": "中",
+          "score": 3,
+          "hits": [
+            "半導体"
+          ]
+        },
+        {
+          "title": "〈エヌビディア事件の深淵〉アリス･フアン夫婦が築いたメガスピード帝国の落日､社内抗争の果てに｢第3の男｣が経営奪う | 政治・経済・投資 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/967330?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T06:45",
+          "published": "2026-12-11T11:30",
           "tier": "中",
           "score": 3,
           "hits": [
             "経済",
-            "産業",
-            "投資"
+            "投資",
+            "輸出"
           ]
         },
         {
-          "title": "楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？ - 今週もナナメに考えた　鈴木貴博",
-          "link": "https://diamond.jp/articles/-/405576",
-          "source": "ダイヤモンド",
+          "title": "｢金融､自動車､電子部品の動きは?｣｢情報はどう得てる?｣東洋経済の記者･編集者6人が明かすニュースの裏側･記者の視点 | キャリア・教育 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966642?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
           "category": "企業・ビジネス",
-          "published": "2026-12-11T06:30",
+          "published": "2026-12-11T09:00",
           "tier": "中",
           "score": 3,
           "hits": [
             "経済",
             "市場",
-            "証券"
+            "金融"
           ]
         },
         {
-          "title": "NYダウ急落1586ドル安　データセンター建設停止、キャタピラー8%安",
-          "link": "https://www.nikkei.com/article/DGXZQOGN10CTI0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:24",
+          "title": "米タイム誌「ことしの人」にアンソロピックのアモデイCEO",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T07:57",
           "tier": "中",
-          "score": 5,
+          "score": 3,
           "hits": [
-            "ダウ",
-            "データセンター"
+            "AI",
+            "企業"
+          ]
+        },
+        {
+          "title": "オルカンで「分散投資しているつもり」の人が陥る落とし穴 - すごい分散投資",
+          "link": "https://diamond.jp/articles/-/405277",
+          "source": "ダイヤモンド",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T07:35",
+          "tier": "中",
+          "score": 3,
+          "hits": [
+            "投資",
+            "金融",
+            "銀行"
+          ]
+        },
+        {
+          "title": "ＮＹダウ終値、１５８６ドル安の４万９１４８ドル…約３週間ぶりの安値水準",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00063/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T06:50",
+          "tier": "中",
+          "score": 3,
+          "hits": [
+            "ダウ"
           ]
         },
         {
@@ -3116,101 +2584,6 @@
           "hits": [
             "AI",
             "経済"
-          ]
-        },
-        {
-          "title": "NVIDIA、CEO報酬1ドルの奇策　過去の導入企業は株安の傾向",
-          "link": "https://www.nikkei.com/article/DGXZQOGN10CPJ0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:21",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "NVIDIA",
-            "企業"
-          ]
-        },
-        {
-          "title": "｢若手はデジタルネイティブだから大丈夫｣は大間違い…《議事録もメールもAI任せ》では\"判断できる中堅社員\"が育たない | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967045?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:15",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "AI",
-            "経済"
-          ]
-        },
-        {
-          "title": "NVIDIA密輸疑惑、相関図から浮かぶ抜け道　深まる謎を総ざらい",
-          "link": "https://www.nikkei.com/article/DGXZQOGN094IE0Z01C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:05",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "NVIDIA"
-          ]
-        },
-        {
-          "title": "エヌビディアのジェンスン･フアンが隠していた｢税金逃れ｣　メタのマーク･ザッカーバーグも頼る手法の中身 | 政治・経済・投資 | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967294?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "AI",
-            "経済",
-            "投資",
-            "税"
-          ]
-        },
-        {
-          "title": "〈スニーカー戦国時代〉戦略ミスの裏で加速した｢ナイキ離れ｣の実態…業界ピラミッドに変化？王者はシェア奪還なるか | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967084?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "シェア",
-            "経済",
-            "市場",
-            "投資"
-          ]
-        },
-        {
-          "title": "生命保険トップに聞く メットライフ生命 ディルク･オステイン社長｢最高の人材を獲得し力を引き出す環境を作る｣ | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966878?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "経済",
-            "保険",
-            "税"
-          ]
-        },
-        {
-          "title": "スペースX・テスラ統合破談が問う「創業者至上主義」　市場が一線",
-          "link": "https://www.nikkei.com/article/DGXZQOGN08CMN0Y6A201C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T05:15",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "統合",
-            "市場"
           ]
         },
         {
@@ -3240,28 +2613,29 @@
           ]
         },
         {
-          "title": "EC支援のACROVE荒井俊亮社長「AIは連続M&Aの追い風に」",
-          "link": "https://www.nikkei.com/article/DGXZQOUC027YD0S6A101C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
+          "title": "AWS、Claudeを顧客データセンターで利用可能に　AI基盤を構築・運用",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
+          "source": "日経クロステック",
+          "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "中",
           "score": 4,
           "hits": [
-            "M&A",
-            "AI"
+            "AI",
+            "データセンター"
           ]
         },
         {
-          "title": "インフィニオン、次世代パワー半導体GaNの車載用途を開拓　「充電器から攻める」",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/120900055/",
+          "title": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "中",
           "score": 3,
           "hits": [
-            "半導体"
+            "AI",
+            "規制"
           ]
         },
         {
@@ -3278,16 +2652,17 @@
           ]
         },
         {
-          "title": "事業承継税制の特例措置 10年間延長で調整",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89869",
-          "source": "NHK 経済",
+          "title": "中国共産党・政府、２７年の経済運営方針示す…欧米との貿易摩擦念頭に「輸入を適切に拡大」",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00015/",
+          "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T22:29",
+          "published": "2026-12-11T00:42",
           "tier": "中",
-          "score": 3,
+          "score": 4,
           "hits": [
-            "企業",
-            "税",
+            "経済",
+            "貿易",
+            "輸入",
             "政府"
           ]
         },
@@ -3306,74 +2681,6 @@
           ]
         },
         {
-          "title": "防衛費5年70兆円視野　安保関連80兆円超、13年度GDP比3％　11日にも首相指示",
-          "link": "https://www.sankei.com/article/20261210-JHSLLO7JJZOVPE5DV67KWUKIKA/",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:04",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "GDP",
-            "首相"
-          ]
-        },
-        {
-          "title": "中国、AI実装を「深く推進」　党・政府が来年の経済方針　米国のハイテク規制に対抗姿勢",
-          "link": "https://www.sankei.com/article/20261210-6SODJ27Q5BJFFGTHJQC52FJ34Y/?outputType=asynd",
-          "source": "産経 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T20:37",
-          "tier": "中",
-          "score": 5,
-          "hits": [
-            "AI",
-            "経済",
-            "政府",
-            "規制"
-          ]
-        },
-        {
-          "title": "EVに追加課税、重量別で年4000円台から　2028年導入へ政府案",
-          "link": "https://www.nikkei.com/article/DGXZQOUA290XF0Z21C26A1000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T20:16",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "EV",
-            "税",
-            "政府"
-          ]
-        },
-        {
-          "title": "維新、防衛費70兆円確保を高市首相に要望　「安保関連経費」はGDP比3％程度に",
-          "link": "https://www.sankei.com/article/20261210-WQRPVOMOBZK65G5CVCPKQBZ2DA/?outputType=asynd-theme_defence-and-security",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T20:11",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "GDP",
-            "首相"
-          ]
-        },
-        {
-          "title": "「防衛国債」高市首相は決断を　年5兆円で防衛費増額に対応可能　客員編集委員・田村秀男",
-          "link": "https://www.sankei.com/article/20261210-KJMFDBJ3LBKGHBAEHFSRJLA42M/?outputType=asynd",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T19:38",
-          "tier": "中",
-          "score": 4,
-          "hits": [
-            "国債",
-            "首相"
-          ]
-        },
-        {
           "title": "自民経済安保推進本部が提言とりまとめ、データセンターやクラウド事業者の安全審査制度創設も訴え",
           "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00327/",
           "source": "読売 政治",
@@ -3386,136 +2693,63 @@
             "クラウド",
             "経済"
           ]
-        },
-        {
-          "title": "読売３３３終値、３８２円高の５万１７８８円…２日連続で上昇",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00310/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:28",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "円高"
-          ]
-        },
-        {
-          "title": "東建コーポレーション サイバー攻撃受け今月の決算発表を延期",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89650",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T17:39",
-          "tier": "中",
-          "score": 3,
-          "hits": [
-            "決算"
-          ]
         }
       ],
       "低": [
         {
-          "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+          "title": "【ライブ】楽天証券 社長会見 顧客の資産情報漏えい発覚後初",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
           "source": "NHK 主要",
           "category": "主要・速報",
-          "published": "2026-12-11T07:15",
+          "published": "2026-12-11T16:01",
           "tier": "低",
           "score": 1,
           "hits": [
-            "税"
+            "証券"
           ]
         },
         {
-          "title": "《永野芽郁》\"配信の女王\"戦略で再ブレイクの兆し…ネトフリ主演作が国内1位の好発進､元テレビ局社員が見る｢再起の道｣ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967180?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:15",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "NY債券、長期債続伸　10年債利回り4.91%　AI株安で安全資産需要",
-          "link": "https://www.nikkei.com/article/DGXZQOFL110470R11C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:08",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "AI"
-          ]
-        },
-        {
-          "title": "米主要小売り、AIやヒット玩具でつかの間の春　先行き不安根強く",
-          "link": "https://www.nikkei.com/article/DGXZQOGN100BQ0Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T07:02",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "AI"
-          ]
-        },
-        {
-          "title": "深夜3時に鳴ったチャイム…突然の訪問者が差し出してきたノートの中身 漫画｢夢なし先生の進路指導｣（第9集 第76話） | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/965704?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "「AIに仕事を奪われる」…就活中の子どもが口に出したら、親がまっ先にやるべきこと - 親と子の「就活最前線」",
-          "link": "https://diamond.jp/articles/-/404584",
-          "source": "ダイヤモンド",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "AI"
-          ]
-        },
-        {
-          "title": "世界一流がトラブル対処のときに使う言葉とは？【世界一流の口癖＃17】 - その仕事、スケールするの？",
-          "link": "https://diamond.jp/articles/-/403485",
-          "source": "ダイヤモンド",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T07:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
-        },
-        {
-          "title": "EU首脳会議が1月に延期　スペイン首相の退陣見通しで、中期予算案の年内合意先送り",
-          "link": "https://www.sankei.com/article/20261211-DIRZILIQ3FJ73GQZZFQMWC7O2A/",
-          "source": "産経 国際",
+          "title": "韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90170",
+          "source": "NHK 国際",
           "category": "国際・政治",
-          "published": "2026-12-11T06:55",
+          "published": "2026-12-11T15:41",
           "tier": "低",
-          "score": 2,
+          "score": 1,
           "hits": [
-            "予算",
+            "大統領"
+          ]
+        },
+        {
+          "title": "群馬県議会、12月補正予算案を可決　クマ対策など4億円追加",
+          "link": "https://www.nikkei.com/article/DGXZQOCC10ABQ0Q6A211C2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T15:16",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "予算"
+          ]
+        },
+        {
+          "title": "アイゼンコット新首相“ガザ和平計画を尊重し完全に実施する”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
+          "source": "NHK 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T15:09",
+          "tier": "低",
+          "score": 1,
+          "hits": [
             "首相"
           ]
         },
         {
-          "title": "中国外相「対話と協議で意見の違いを処理」　フランス外相に、EUとの貿易摩擦を念頭",
-          "link": "https://www.sankei.com/article/20261211-UBCMH65W7JOYPNHCGP3YWYD7PI/",
-          "source": "産経 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T06:54",
+          "title": "対中貿易休戦「延長する」…トランプ氏、期間が焦点",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00132/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T15:00",
           "tier": "低",
           "score": 1,
           "hits": [
@@ -3523,15 +2757,384 @@
           ]
         },
         {
-          "title": "スペースX成長のカギは?　モーサテNY市場リポートでポイント整理",
-          "link": "https://www.nikkei.com/article/DGXZQODL101L90Q6A211C2000000/",
-          "source": "日経 速報",
+          "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+          "source": "NHK 主要",
           "category": "主要・速報",
-          "published": "2026-12-11T06:51",
+          "published": "2026-12-11T14:56",
           "tier": "低",
           "score": 1,
           "hits": [
-            "市場"
+            "税"
+          ]
+        },
+        {
+          "title": "十文字チキン四国、26年度末に阿波尾鶏撤退で調整　シェア3〜4割",
+          "link": "https://www.nikkei.com/article/DGXZQOCC112Z50R11C26A2000000/",
+          "source": "日経 速報",
+          "category": "主要・速報",
+          "published": "2026-12-11T14:40",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "シェア"
+          ]
+        },
+        {
+          "title": "楽天証券情報漏洩で楠社長が午後会見　原因や経緯を説明か",
+          "link": "https://www.sankei.com/article/20261211-VP3DA6IPPZPZDJ7IIJ4B2PCNQU/",
+          "source": "産経 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T13:39",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "証券"
+          ]
+        },
+        {
+          "title": "高市首相 来週G20サミット出席で“経済成長など取り組み訴え”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90100",
+          "source": "NHK 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T13:20",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "首相"
+          ]
+        },
+        {
+          "title": "高市首相「文科相真摯に説明」　小泉防衛相「戦争を起こさせない防衛力整備」参院本会議",
+          "link": "https://www.sankei.com/article/20261211-KR2POVPOJVL2XHO3FP6OYN2A4E/",
+          "source": "産経 政治",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:57",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "「首相は顔洗い出直しを」立民の辻元清美氏　野党が政府・与党の会期延長方針を批判",
+          "link": "https://www.sankei.com/article/20261211-BUVSJTCEJFLAHEFB6MTFXMLRGU/",
+          "source": "産経 政治",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:53",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "政府",
+            "首相"
+          ]
+        },
+        {
+          "title": "量子産業とは　次世代計算機を素材や創薬に応用",
+          "link": "https://www.nikkei.com/article/DGXZQOUC112HA0R11C26A2000000/",
+          "source": "日経 ビジネス",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T12:48",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "産業"
+          ]
+        },
+        {
+          "title": "楽天証券、情報漏洩巡り午後4時に記者会見　楠社長が原因や補償説明",
+          "link": "https://www.nikkei.com/article/DGXZQOUB110GP0R11C26A2000000/",
+          "source": "日経 ビジネス",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T12:45",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "証券"
+          ]
+        },
+        {
+          "title": "「素晴らしい仕事するだろう」トランプ氏　イスラエル新首相に祝意、ホワイトハウスへ招待",
+          "link": "https://www.sankei.com/article/20261211-3NWXBVUVSNOMBBSJMC6JQZ72MQ/",
+          "source": "産経 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:43",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "【きょうのおはBiz 12/11】ホンダ新社長 49歳の開発部門出身者",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89956",
+          "source": "NHK 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T12:30",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "企業"
+          ]
+        },
+        {
+          "title": "伊藤忠など4社、東南ア海運を1000億円で買収　エネルギー輸送網拡大",
+          "link": "https://www.nikkei.com/article/DGXZQOUC0447D0U6A201C2000000/",
+          "source": "日経 ビジネス",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T12:30",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "買収"
+          ]
+        },
+        {
+          "title": "「ガザの人道危機終息に期待」英バーナム首相　イスラエルのアイゼンコット新政権に声明",
+          "link": "https://www.sankei.com/article/20261211-POKRBRWVFVIBNKVJWBD2B4RZRI/",
+          "source": "産経 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T12:26",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/965412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T12:00",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "企業"
+          ]
+        },
+        {
+          "title": "カナダが国外情報収集体制を強化 アメリカ依存脱却の一環か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89963",
+          "source": "NHK 国際",
+          "category": "国際・政治",
+          "published": "2026-12-11T11:35",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "首相"
+          ]
+        },
+        {
+          "title": "2027年度税制改正、マンションの投機的取引抑制へ　最新記事まとめ",
+          "link": "https://www.nikkei.com/article/DGXZQOUA136P30T11C26A1000000/",
+          "source": "日経 政治・経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T11:10",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "税"
+          ]
+        },
+        {
+          "title": "子育ての悩みを相談する「現代の井戸端会議」　富国生命保険、複数企業のコミュニティ連携…",
+          "link": "https://www.sankei.com/article/20261211-SN2NPKBH4VBTXATFTYWICQLVNM/",
+          "source": "産経 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T11:00",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "企業",
+            "保険"
+          ]
+        },
+        {
+          "title": "〈ルポ〉日本の巨額ODAで開発が進むバングラデシュの漁村･･･｢我々はどうなるのか｣暮らしを失った住民たちの声 | 政治・経済・投資 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/967270?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T11:00",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "投資"
+          ]
+        },
+        {
+          "title": "骨太方針に｢近視予防｣が明記 眼科医･窪田良が語る､日本の近視対策が一歩前進した意味とは？ | キャリア・教育 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966550?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T11:00",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "東京・世田谷区長選、4人目出馬表明　区議の桃野芳文氏、民泊規制公約　「反保坂」混戦か",
+          "link": "https://www.sankei.com/article/20261211-JJSLCGV6IJGZTNIR6E35AYGS7A/?outputType=asynd",
+          "source": "産経 政治",
+          "category": "国際・政治",
+          "published": "2026-12-11T10:42",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "規制"
+          ]
+        },
+        {
+          "title": "｢この工場はひどいですね｣と言われたマネジャーがトヨタ生産方式の達人に救いを求めたときに起きたこと | ビジネス | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966801?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T10:30",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "ＳＯＭＰＯホールディングス、田尻克至グループＣＦＯが社長昇格へ…傘下の損害保険ジャパンで企業風土改革",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00081/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T10:10",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "企業",
+            "保険"
+          ]
+        },
+        {
+          "title": "医療の現場でも週休3日制は機能するのか？　看護師や医師を悩ませる燃え尽きや退職への特効薬 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966777?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T10:00",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "YouTubeで予習した人ほど…タイパ時代の｢車の買い方｣が9000人超の調査データで浮き彫りに | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966894?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T09:30",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "Amazonとは稼ぎ方が根本から違う…NetflixがWBCに150億円投じ､アメリカでは新規会員の獲得にこだわらないワケ | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966228?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T09:00",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "経済",
+            "企業"
+          ]
+        },
+        {
+          "title": "【実例】｢認知症グレーゾーン｣と認定された3人の患者が正常な状態へのUターンを成功させた\"それぞれのきっかけ\" | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/965188?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T08:45",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "｢古文なんて社会に出て何の役に立つ？｣と聞かれたら　実は現代の人間関係にも直結する､親も思わず納得の理由 | キャリア・教育 | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966612?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T08:30",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "\"コスメ屋のおばぁ達\"が伝授！若々しく見られるポイントメイク3カ条《ハイライトの入れ方･基本と応用》大人のメイク術 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966574?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T08:15",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "中国車輸出、初の１０００万台突破…輸出先の貿易摩擦に懸念",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00004/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T08:05",
+          "tier": "低",
+          "score": 2,
+          "hits": [
+            "貿易",
+            "輸出"
+          ]
+        },
+        {
+          "title": "50代からの薄毛は｢加齢のせい｣だけではない…毎日しっかり洗っている人が見落としている｢NGヘアケア｣の正体 | ライフ | 東洋経済オンライン",
+          "link": "https://toyokeizai.net/articles/-/966431?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T08:00",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "経済"
+          ]
+        },
+        {
+          "title": "「自分なんて、まだまだです…」仕事ができる人ほど自信を持てない、意外な理由 - 冷えた組織を熱くする リーダーの切り札",
+          "link": "https://diamond.jp/articles/-/405469",
+          "source": "ダイヤモンド",
+          "category": "企業・ビジネス",
+          "published": "2026-12-11T07:50",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "企業"
+          ]
+        },
+        {
+          "title": "消費税減税、外食割引クーポン発行…小規模農家には売上高の５・４％分を給付",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00033/",
+          "source": "読売 経済",
+          "category": "マーケット・経済",
+          "published": "2026-12-11T07:46",
+          "tier": "低",
+          "score": 1,
+          "hits": [
+            "税"
           ]
         },
         {
@@ -3548,214 +3151,6 @@
           ]
         },
         {
-          "title": "イスラエル政権交代、新首相にアイゼンコット氏　ネタニヤフ氏は退陣",
-          "link": "https://www.nikkei.com/article/DGXZQOGR09CO60Z01C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:34",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
-          "source": "NHK 主要",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:31",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "｢ちいかわ｣はなぜ海外でも愛される？ グッズや映画に韓国人も熱狂…\"ファンタジー化した現実\"が現代人の心に響くワケ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967093?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:30",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "NY商品、原油続落　エネルギー需要の鈍化を懸念　金反落",
-          "link": "https://www.nikkei.com/article/DGXZQOFL10CK50Q6A211C2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T06:21",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "原油"
-          ]
-        },
-        {
-          "title": "中国WTO加盟25年 拡大する貿易黒字で各国と摩擦も",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89872",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T06:20",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "貿易"
-          ]
-        },
-        {
-          "title": "1泊30万円超にもなる《世界屈指の高級ホテル》を1500円で満喫できる！？…大阪･梅田で味わった｢庶民の贅沢｣ | ライフ | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966941?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:05",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "SMBC日興､ジェフリーズと挑む｢日本株事業ナンバーワン｣の野望･･･収益1000億円へ､吉岡社長が語る明確な勝ち筋 | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967122?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "オリックス､髙橋CEOが語る｢1兆円目標｣に込めた想い…権限移譲で｢鵜飼｣経営に別れ､｢大企業病｣にも処方箋 | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/967087?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "経済",
-            "企業"
-          ]
-        },
-        {
-          "title": "〈戦後遺産のジレンマ〉国内で屈指｢巨大水力発電所｣丸ごと刷新プロジェクトの裏側　J-POWERが稼働70年施設を増強へ | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966883?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "経済"
-          ]
-        },
-        {
-          "title": "保険代理店が本音で語る 顧客本位ですすめる生命保険ランキング | ビジネス | 東洋経済オンライン",
-          "link": "https://toyokeizai.net/articles/-/966882?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T06:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "経済",
-            "保険"
-          ]
-        },
-        {
-          "title": "米当局、「バーゼル3」の米国版規則を最終決定　規制緩和に方向転換",
-          "link": "https://www.nikkei.com/article/DGXZQOGN0504G0V01C26A2000000/",
-          "source": "日経 速報",
-          "category": "主要・速報",
-          "published": "2026-12-11T05:44",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "規制"
-          ]
-        },
-        {
-          "title": "プーチン大統領 侵攻5年を前にウクライナ東部州掌握に自信示す",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89914",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T05:19",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "大統領"
-          ]
-        },
-        {
-          "title": "消費税減税　外食クーポン発行　支援…農家の減収　穴埋め給付",
-          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00033/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "中国車輸出　初の１０００万台…国内冷え込み　貿易摩擦に懸念",
-          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00004/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "貿易",
-            "輸出"
-          ]
-        },
-        {
-          "title": "ホンダCFO「四輪事業の投資、収入の範囲内で」　二輪収入使わず",
-          "link": "https://www.nikkei.com/article/DGXZQOUB02AKR0S6A201C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "投資"
-          ]
-        },
-        {
-          "title": "日野自動車のアーリャ社長「三菱ふそうとの統合で規模を生かす」",
-          "link": "https://www.nikkei.com/article/DGXZQOUC168JU0W6A111C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "統合"
-          ]
-        },
-        {
-          "title": "三井不動産、日本橋に量子産業拠点　企業や研究者集め事業化後押し",
-          "link": "https://www.nikkei.com/article/DGXZQOUC085Q00Y6A201C2000000/",
-          "source": "日経 ビジネス",
-          "category": "企業・ビジネス",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "企業",
-            "産業"
-          ]
-        },
-        {
           "title": "NTT、IOWN構想を月まで延長　量子コンピューターやロボにも光",
           "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01819/00055/",
           "source": "日経クロステック",
@@ -3768,8 +3163,8 @@
           ]
         },
         {
-          "title": "休眠工場を次の事業に変える中国、求められる日系サプライヤーの視点とは",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02967/120700028/",
+          "title": "CO2吸収・固定コンクリート、JIS制定で定量評価　クレジット取得に弾み",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02854/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
@@ -3780,39 +3175,27 @@
           ]
         },
         {
-          "title": "日本が賭けるペロブスカイト太陽電池、期待先行で過熱も",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02443/120700191/",
+          "title": "フリーソフトで必要機能を「ちょい足し」　ポータブル版はインストール不要",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03821/110600001/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "低",
           "score": 2,
           "hits": [
-            "電池"
+            "統合"
           ]
         },
         {
-          "title": "ホンダ、中国仕様「アヴァンシア」にモメンタ初採用　日産も「NX7」で",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03367/120800056/",
-          "source": "日経クロステック",
-          "category": "テクノロジー",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "EV"
-          ]
-        },
-        {
-          "title": "韓国・仁川空港、第3ターミナルと第5滑走路の建設を検討…全国の空港開発に16兆4000億ウォン",
-          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02407/120900109/",
+          "title": "約40自治体でマイナカード署名用証明書が意図せず失効、本人確認に影響",
+          "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00989/120700226/",
           "source": "日経クロステック",
           "category": "テクノロジー",
           "published": "2026-12-11T05:00",
           "tier": "低",
           "score": 1,
           "hits": [
-            "政府"
+            "税"
           ]
         },
         {
@@ -3853,31 +3236,6 @@
           ]
         },
         {
-          "title": "参院自民　野党崩せず　国会２３日まで調整…消費税減税法案　採決難航",
-          "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00512/",
-          "source": "読売 政治",
-          "category": "国際・政治",
-          "published": "2026-12-11T05:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "トランプ大統領 中国との貿易摩擦「休戦」延長の意向",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89918",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-11T04:43",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "貿易",
-            "大統領"
-          ]
-        },
-        {
           "title": "全国銀行協会 約8000人分の借入額の情報が漏えいのおそれ",
           "link": "https://news.web.nhk/newsweb/na/nd-20261210de89901",
           "source": "NHK 経済",
@@ -3902,111 +3260,15 @@
           ]
         },
         {
-          "title": "「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T23:40",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "銀行"
-          ]
-        },
-        {
-          "title": "全国銀行個人信用情報センターで情報漏えいか、一部は借り入れ情報も漏れた可能性",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00452/",
+          "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい",
+          "link": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00013/",
           "source": "読売 経済",
           "category": "マーケット・経済",
-          "published": "2026-12-10T22:45",
+          "published": "2026-12-11T00:15",
           "tier": "低",
           "score": 1,
           "hits": [
-            "銀行"
-          ]
-        },
-        {
-          "title": "極右AfD州首相出席に冷淡　独会議で各州トップ　準備会合への参加も認められず",
-          "link": "https://www.sankei.com/article/20261210-XLNQUHSGXJL2DOPBKERTZC3XFI/",
-          "source": "産経 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T22:29",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89847",
-          "source": "NHK 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T22:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "産業"
-          ]
-        },
-        {
-          "title": "維新・藤田氏、部品の国産化「方向性示して」　安保3文書改定で継戦能力強化を首相に要望",
-          "link": "https://www.sankei.com/article/20261210-RHUS7L4SRNN5RNIBMLDGKQ6MFY/?outputType=asynd-theme_defence-and-security",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:52",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "政府の人口総合戦略、来年3月末に策定先送り　外国人受け入れ基本方針との整合性図る",
-          "link": "https://www.sankei.com/article/20261210-P3OYDPM6G5IBTPM3EM4V67XXGE/?outputType=asynd",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:41",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "政府"
-          ]
-        },
-        {
-          "title": "スルガ銀行の不正融資問題、ＡＤＲ活用し早期「全面解決」へ…債務残る５００物件が対象",
-          "link": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00368/",
-          "source": "読売 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T21:25",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "銀行"
-          ]
-        },
-        {
-          "title": "防衛費総額「86兆、70兆、67兆円」…与党から増額要求相次ぐ　迫る首相判断",
-          "link": "https://www.sankei.com/article/20261210-LY345H7MBVPBZOQLN52WUV2IHQ/?outputType=theme_defence-and-security",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:22",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "首相"
-          ]
-        },
-        {
-          "title": "緊迫度増す終盤国会、消費減税法案「出口」見えず　会期延長で14日成立？　定数削減は…",
-          "link": "https://www.sankei.com/article/20261210-DTMMDFLJUFP25HKHAOUJQ4LGQY/",
-          "source": "産経 政治",
-          "category": "国際・政治",
-          "published": "2026-12-10T21:19",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
+            "証券"
           ]
         },
         {
@@ -4023,51 +3285,15 @@
           ]
         },
         {
-          "title": "インターネット広告 利用者の個人情報など50万件近く漏えいか",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89824",
-          "source": "NHK 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T20:32",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
-        },
-        {
-          "title": "中部電、規制委に意見せず　浜岡原発の耐震データ不正「最悪」評価が確定",
-          "link": "https://www.sankei.com/article/20261210-BI4J5GXH6RMABAAQLOFRWTN2FQ/",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T19:59",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "規制"
-          ]
-        },
-        {
-          "title": "外食1500円で7％分割引券　農家には給付金　消費税減税の支援、総額3000億円規模",
-          "link": "https://www.sankei.com/article/20261210-66FYHUUL7FL4NF6GNEXRM32KCA/?outputType=asynd",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T19:33",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "道新記者の勾留延長は「極めて遺憾」と高市首相　家族の手記読み「心痛めている」",
-          "link": "https://www.sankei.com/article/20261210-7WVUZH55IBKLFA5X4G3VWPDV2M/?outputType=asynd",
-          "source": "産経 国際",
+          "title": "北朝鮮が２日連続で弾道ミサイル発射、日本のＥＥＺ外に落下か…政府は厳重抗議",
+          "link": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00334/",
+          "source": "読売 政治",
           "category": "国際・政治",
-          "published": "2026-12-10T19:29",
+          "published": "2026-12-10T19:36",
           "tier": "低",
           "score": 1,
           "hits": [
-            "首相"
+            "政府"
           ]
         },
         {
@@ -4082,125 +3308,53 @@
             "政府",
             "首相"
           ]
-        },
-        {
-          "title": "出社回帰や労働環境整備でオフィス需要高まる　賃料上昇や空室率低下で「シェア」に注目",
-          "link": "https://www.sankei.com/article/20261210-PUV4CWY5ZNL45J4LGFJJUMH5SY/?outputType=asynd",
-          "source": "産経 経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:33",
-          "tier": "低",
-          "score": 2,
-          "hits": [
-            "シェア"
-          ]
-        },
-        {
-          "title": "就活内定は10月→7月に、政府新指針　早期選考の歯止め難しく",
-          "link": "https://www.nikkei.com/article/DGXZQOUA118SY0R11C26A1000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T18:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "政府"
-          ]
-        },
-        {
-          "title": "消費減税の農家・外食支援は3000億円台　減収補塡や割引券発行後押し",
-          "link": "https://www.nikkei.com/article/DGXZQOUA102OR0Q6A211C2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T17:49",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "税"
-          ]
-        },
-        {
-          "title": "中東の日系企業の黒字割合、8.5ポイント低下　ホルムズ危機が影響",
-          "link": "https://www.nikkei.com/article/DGXZQOUA103HK0Q6A211C2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T16:31",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
-        },
-        {
-          "title": "政府の人口戦略、策定を3月に延期へ　外国人政策めぐる調整に遅れ",
-          "link": "https://www.nikkei.com/article/DGXZQOUA09AKW0Z01C26A2000000/",
-          "source": "日経 政治・経済",
-          "category": "マーケット・経済",
-          "published": "2026-12-10T15:54",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "政府"
-          ]
-        },
-        {
-          "title": "オーストラリア、ＳＮＳ禁止法巡り初の制裁金…「ティックトック」運営企業が資料提出応じず",
-          "link": "https://www.yomiuri.co.jp/world/20261210-GYT1T00181/",
-          "source": "読売 国際",
-          "category": "国際・政治",
-          "published": "2026-12-10T12:00",
-          "tier": "低",
-          "score": 1,
-          "hits": [
-            "企業"
-          ]
         }
       ]
     },
-    "collected": 189,
-    "dropped": 84,
+    "collected": 184,
+    "dropped": 102,
     "feeds": [
       {
         "label": "日経 速報",
         "category": "主要・速報",
         "status": "ok",
-        "kept": 12
+        "kept": 4
       },
       {
         "label": "NHK 主要",
         "category": "主要・速報",
         "status": "ok",
-        "kept": 4
+        "kept": 2
       },
       {
         "label": "日経 政治・経済",
         "category": "マーケット・経済",
         "status": "ok",
-        "kept": 10
+        "kept": 5
       },
       {
         "label": "読売 経済",
         "category": "マーケット・経済",
         "status": "ok",
-        "kept": 8
+        "kept": 11
       },
       {
         "label": "産経 経済",
         "category": "マーケット・経済",
         "status": "ok",
-        "kept": 5
+        "kept": 3
       },
       {
         "label": "NHK 経済",
         "category": "マーケット・経済",
         "status": "ok",
-        "kept": 10
+        "kept": 11
       },
       {
         "label": "日経 ビジネス",
         "category": "企業・ビジネス",
         "status": "ok",
-        "kept": 6
+        "kept": 4
       },
       {
         "label": "東洋経済",
@@ -4212,7 +3366,7 @@
         "label": "ダイヤモンド",
         "category": "企業・ビジネス",
         "status": "ok",
-        "kept": 4
+        "kept": 2
       },
       {
         "label": "日経クロステック",
@@ -4224,13 +3378,13 @@
         "label": "読売 国際",
         "category": "国際・政治",
         "status": "ok",
-        "kept": 3
+        "kept": 2
       },
       {
         "label": "産経 国際",
         "category": "国際・政治",
         "status": "ok",
-        "kept": 5
+        "kept": 3
       },
       {
         "label": "NHK 国際",
@@ -4248,12 +3402,12 @@
         "label": "産経 政治",
         "category": "国際・政治",
         "status": "ok",
-        "kept": 6
+        "kept": 3
       }
     ],
     "errors": [],
     "window_hours": 24,
-    "total": 105,
+    "total": 82,
     "feeds_ok": 15,
     "feeds_total": 15
   },
